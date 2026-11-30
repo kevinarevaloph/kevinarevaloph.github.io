@@ -34,7 +34,7 @@
 <header class="topbar"><div class="container topbar-inner"><div class="brand"><div class="brand-mark" aria-hidden="true">🛒</div><div><h1>Budget Tracker</h1><p>Plan your list. Track every peny.</p><div class="cloud-status" id="cloudStatus" data-state="local" role="status" aria-live="polite"><span class="cloud-dot"></span><span id="cloudStatusText">Starting cloud connection…</span></div></div></div><div class="top-note">Your grocery spending, updated as you spend.</div></div></header>
 <main class="container">
 <section class="intro"><p class="eyebrow">Your spending companion</p><h2>Keep your money on track.</h2><p>Track groceries, household utilities, and other expenses in separate lists. Your spending analytics update automatically.</p></section>
-<section class="account-panel" aria-label="Cloud account"><div class="account-copy"><strong id="accountHeading">Access your tracker on any device</strong><p id="accountDescription">Use your email to receive a secure sign-in link. No password needed.</p></div><form class="account-form" id="emailSignInForm"><label class="sr-only" for="accountEmail">Email address</label><input id="accountEmail" type="email" autocomplete="email" placeholder="Enter your email address" required><button class="btn btn-primary" id="emailSignInBtn" type="submit">Email me a sign-in link</button></form><div class="account-email" id="signedInEmail" hidden></div><p class="account-message" id="accountMessage" role="status" aria-live="polite"></p></section>
+<section class="account-panel" aria-label="Cloud account"><div class="account-copy"><strong id="accountHeading">Access your tracker on any device</strong><p id="accountDescription">Enter your email and use the one-time code in the browser where you want to access your tracker.</p></div><form class="account-form" id="emailSignInForm"><label class="sr-only" for="accountEmail">Email address</label><input id="accountEmail" type="email" autocomplete="email" placeholder="Enter your email address" required><button class="btn btn-primary" id="emailSignInBtn" type="submit">Send sign-in code</button></form><form class="account-form" id="otpVerifyForm" hidden><label class="sr-only" for="emailOtpCode">Email verification code</label><input id="emailOtpCode" type="text" inputmode="numeric" autocomplete="one-time-code" maxlength="8" placeholder="Enter the code from your email" required><button class="btn btn-primary" id="verifyOtpBtn" type="submit">Verify code</button><button class="btn btn-light" id="changeEmailBtn" type="button">Change email</button></form><div class="account-email" id="signedInEmail" hidden></div><p class="account-message" id="accountMessage" role="status" aria-live="polite"></p></section>
 <section class="summary-grid analytics-grid" aria-label="Spending analytics"><div class="summary-card total"><div class="summary-label">Grocery Total</div><div class="summary-value" id="groceryAmount">₱0.00</div><div class="summary-sub">Total grocery spending</div></div><div class="summary-card"><div class="summary-label">Utilities Total</div><div class="summary-value" id="utilitiesAmount">₱0.00</div><div class="summary-sub">Bills and household utilities</div></div><div class="summary-card"><div class="summary-label">Others Total</div><div class="summary-value" id="othersAmount">₱0.00</div><div class="summary-sub">Other recorded expenses</div></div><div class="summary-card overall-card"><div class="summary-label">Overall Total Spent</div><div class="summary-value" id="overallAmount">₱0.00</div><div class="summary-sub">Grocery + Utilities + Others</div></div></section>
 <section class="budget-panel" aria-label="Set grocery budget"><div class="budget-row"><div class="budget-copy"><strong>Set your grocery budget</strong><span>Change this amount anytime while shopping.</span></div><label class="budget-input-wrap"><span class="peso-prefix">₱</span><input class="budget-input" id="budgetInput" type="number" min="0" step="0.01" value="5000" inputmode="decimal" aria-label="Grocery budget amount"></label></div><div class="progress-area"><div class="progress-meta"><span id="progressLabel">0% of budget used</span><span id="progressNumbers">₱0.00 of ₱5,000.00</span></div><div class="progress-track" role="progressbar" aria-label="Budget used" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" id="progressTrack"><div class="progress-fill" id="progressFill"></div></div></div></section>
 <section class="date-filter-panel" aria-label="Filter expense lists by date">
@@ -64,6 +64,7 @@
   const cloudStatusText = document.getElementById("cloudStatusText");
   let budget = 5000, cloudClient = null, cloudUserId = null, cloudReady = false;
   let syncTimer = null, syncChain = Promise.resolve(), lastSyncError = null;
+  let lastCloudUpdatedAt = null, lastLocalEditAt = 0, pendingOtpEmail = "";
 
   const trackers = {
     grocery:{items:[],rows:document.getElementById("groceryRows"),empty:document.getElementById("emptyState"),count:document.getElementById("itemCount"),footer:document.getElementById("footerTotal"),display:document.getElementById("groceryAmount"),add:"addItemBtn",clear:"clearBtn",noun:"product"},
@@ -93,13 +94,14 @@
       const snapshot=JSON.parse(JSON.stringify(currentPayload()));
       syncChain=syncChain.then(async()=>{
         if(!navigator.onLine){setCloudStatus("offline","Offline — changes saved on this device");return;}
-        const {error}=await cloudClient.from(TABLE).upsert({user_id:cloudUserId,data:snapshot,updated_at:new Date().toISOString()},{onConflict:"user_id"});
+        const updatedAt=new Date().toISOString();
+        const {error}=await cloudClient.from(TABLE).upsert({user_id:cloudUserId,data:snapshot,updated_at:updatedAt},{onConflict:"user_id"});
         if(error)throw error;
-        lastSyncError=null;setCloudStatus("synced","Cloud synced");
+        lastCloudUpdatedAt=updatedAt;lastSyncError=null;setCloudStatus("synced","Cloud synced");
       }).catch(error=>{lastSyncError=error;console.error("Cloud sync failed:",error);setCloudStatus(navigator.onLine?"error":"offline",navigator.onLine?"Cloud sync issue — saved on this device":"Offline — changes saved on this device");});
     },650);
   }
-  function save(){saveLocal();queueCloudSave();}
+  function save(){lastLocalEditAt=Date.now();saveLocal();queueCloudSave();}
   function loadLocal(){try{const saved=JSON.parse(localStorage.getItem(STORAGE_KEY)||"null");if(saved)applyPayload(saved);}catch(error){console.warn("Could not read local tracker data.",error);budget=5000;budgetInput.value=budget;}}
 
   function createInput(category,item,field,rowNumber,type){
@@ -176,14 +178,16 @@
       accountHeading.textContent="Your tracker is connected to your email";
       accountDescription.textContent="Use this same email sign-in link on another browser or device to access the same expenses.";
       emailForm.hidden=true;
+      document.getElementById("otpVerifyForm").hidden=true;
       signedInEmail.hidden=false;
       signedInEmail.textContent=user.email||"Email account connected";
     }else{
       accountHeading.textContent="Access your tracker on any device";
       accountDescription.textContent=user&&user.is_anonymous
         ?"Your current data is saved in this browser session. Connect an email to access it on other devices."
-        :"Use your email to receive a secure sign-in link. No password needed.";
+        :"Enter your email and use the one-time code in the browser where you want to access your tracker.";
       emailForm.hidden=false;
+      document.getElementById("otpVerifyForm").hidden=true;
       signedInEmail.hidden=true;
     }
   }
@@ -202,14 +206,24 @@
       const {data:cloudRow,error:readError}=await cloudClient.from(TABLE).select("data, updated_at").eq("user_id",id).maybeSingle();
       if(readError)throw readError;
       if(cloudRow&&cloudRow.data&&typeof cloudRow.data==="object"){
-        // A destination account's existing cloud record always takes priority.
-        applyPayload(cloudRow.data);saveLocal();
+        const cloudHasExpenses=[cloudRow.data.items,cloudRow.data.utilities,cloudRow.data.others].some(list=>Array.isArray(list)&&list.length>0);
+        const local=currentPayload();
+        const localHasExpenses=[local.items,local.utilities,local.others].some(list=>Array.isArray(list)&&list.length>0);
+        // If a previous sign-in created an empty cloud row, preserve and migrate this browser's existing entries.
+        if(!cloudHasExpenses&&localHasExpenses){
+          const updatedAt=new Date().toISOString();
+          const {error:mergeError}=await cloudClient.from(TABLE).upsert({user_id:id,data:local,updated_at:updatedAt},{onConflict:"user_id"});
+          if(mergeError)throw mergeError;
+          lastCloudUpdatedAt=updatedAt;
+        }else{applyPayload(cloudRow.data);saveLocal();lastCloudUpdatedAt=cloudRow.updated_at||null;}
       }else{
         // If this is the first email sign-in, migrate the current browser's data.
         // This also carries forward data previously synced under the anonymous session.
         const localPayload=currentPayload();
-        const {error:insertError}=await cloudClient.from(TABLE).upsert({user_id:id,data:localPayload,updated_at:new Date().toISOString()},{onConflict:"user_id"});
+        const updatedAt=new Date().toISOString();
+        const {error:insertError}=await cloudClient.from(TABLE).upsert({user_id:id,data:localPayload,updated_at:updatedAt},{onConflict:"user_id"});
         if(insertError)throw insertError;
+        lastCloudUpdatedAt=updatedAt;
       }
       loadedAccountId=id;cloudReady=true;Object.keys(trackers).forEach(render);updateAll();saveLocal();
       setCloudStatus("synced","Cloud synced");showAccountState(user);
@@ -222,23 +236,46 @@
     }finally{if(loadingAccountId===id)loadingAccountId=null;}
   }
 
+  const otpForm=document.getElementById("otpVerifyForm");
+  const otpInput=document.getElementById("emailOtpCode");
+  const verifyOtpButton=document.getElementById("verifyOtpBtn");
   emailForm.addEventListener("submit",async event=>{
     event.preventDefault();
     const email=emailInput.value.trim();
     if(!email)return;
     if(!cloudClient){setAccountMessage("Cloud service is not available. Please refresh the page and try again.","error");return;}
-    emailButton.disabled=true;emailButton.textContent="Sending…";setAccountMessage("Sending your secure sign-in link…");
+    emailButton.disabled=true;emailButton.textContent="Sending…";setAccountMessage("Sending a one-time sign-in code…");
     try{
-      const redirectTo=window.location.origin+window.location.pathname;
-      const {error}=await cloudClient.auth.signInWithOtp({email,options:{emailRedirectTo:redirectTo,shouldCreateUser:true}});
+      const {error}=await cloudClient.auth.signInWithOtp({email,options:{shouldCreateUser:true}});
       if(error)throw error;
-      setAccountMessage("Check your email for a secure sign-in link. Open it in this same browser first so your current expenses can be transferred to your email account.","success");
-      emailButton.textContent="Link sent";
+      pendingOtpEmail=email;
+      emailForm.hidden=true;otpForm.hidden=false;otpInput.value="";otpInput.focus();
+      setAccountMessage("A one-time code has been sent. Enter that code here in this browser to access your cloud tracker.","success");
     }catch(error){
-      console.error("Email sign-in request failed:",error);
-      setAccountMessage(error.message||"We couldn't send the sign-in link. Please try again.","error");
-      emailButton.disabled=false;emailButton.textContent="Email me a sign-in link";
+      console.error("Email code request failed:",error);
+      setAccountMessage(error.message||"We couldn't send the sign-in code. Please try again.","error");
+      emailButton.disabled=false;emailButton.textContent="Send sign-in code";
     }
+  });
+  otpForm.addEventListener("submit",async event=>{
+    event.preventDefault();
+    const token=otpInput.value.trim().replace(/\s/g,"");
+    if(!pendingOtpEmail||!token)return;
+    verifyOtpButton.disabled=true;verifyOtpButton.textContent="Verifying…";setAccountMessage("Verifying your email code…");
+    try{
+      const {data,error}=await cloudClient.auth.verifyOtp({email:pendingOtpEmail,token,type:"email"});
+      if(error)throw error;
+      if(!data.session)throw new Error("Your sign-in was not completed. Please request a new code.");
+      await loadAccountData(data.session);
+      otpForm.hidden=true;emailForm.hidden=true;
+      setAccountMessage("You're signed in. Your tracker is now connected to your email account.","success");
+    }catch(error){
+      console.error("Email code verification failed:",error);
+      setAccountMessage(error.message||"That code could not be verified. Please check it or request a new one.","error");
+    }finally{verifyOtpButton.disabled=false;verifyOtpButton.textContent="Verify code";}
+  });
+  document.getElementById("changeEmailBtn").addEventListener("click",()=>{
+    pendingOtpEmail="";otpForm.hidden=true;emailForm.hidden=false;emailButton.disabled=false;emailButton.textContent="Send sign-in code";setAccountMessage("");
   });
 
   async function initializeCloud(){
@@ -262,6 +299,24 @@
       showAccountState(null);setAccountMessage("Cloud connection failed. Your expenses are still saved in this browser.","error");
     }
   }
+  async function refreshCloudData(){
+    if(!cloudReady||!cloudClient||!cloudUserId||!navigator.onLine)return;
+    if(syncTimer||Date.now()-lastLocalEditAt<1800)return;
+    try{
+      const {data,error}=await cloudClient.from(TABLE).select("data, updated_at").eq("user_id",cloudUserId).maybeSingle();
+      if(error)throw error;
+      if(!data||!data.data||!data.updated_at)return;
+      const remoteTime=Date.parse(data.updated_at),knownTime=lastCloudUpdatedAt?Date.parse(lastCloudUpdatedAt):0;
+      if(Number.isFinite(remoteTime)&&remoteTime>knownTime){
+        applyPayload(data.data);lastCloudUpdatedAt=data.updated_at;saveLocal();
+        Object.keys(trackers).forEach(render);updateAll();setCloudStatus("synced","Cloud updated from another device");
+      }
+    }catch(error){console.warn("Could not refresh cloud data:",error);}
+  }
+  window.addEventListener("focus",refreshCloudData);
+  document.addEventListener("visibilitychange",()=>{if(!document.hidden)refreshCloudData();});
+  // Poll as a fallback so a second browser receives changes even when Realtime is not enabled.
+  setInterval(refreshCloudData,5000);
   window.addEventListener("online",async()=>{if(cloudClient){setCloudStatus("local","Connection restored — checking cloud…");const {data:{session}}=await cloudClient.auth.getSession();if(session)await loadAccountData(session);}});
   window.addEventListener("offline",()=>{if(cloudReady)setCloudStatus("offline","Offline — changes saved on this device");});
   initializeCloud();
