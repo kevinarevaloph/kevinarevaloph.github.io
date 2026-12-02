@@ -1,75 +1,67 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
-	<!-- Google Tag Manager -->
-<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
-new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
-j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
-'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
-})(window,document,'script','dataLayer','GTM-WZJMSVTK');</script>
-<!-- End Google Tag Manager -->
-
-  <!-- Google Analytics -->
-  <script async src="https://www.googletagmanager.com/gtag/js?id=G-B9ND5P4EDS"></script>
-  <script>
-    window.dataLayer = window.dataLayer || [];
-    function gtag(){dataLayer.push(arguments);}
-    gtag('js', new Date());
-
-    gtag('config', 'G-B9ND5P4EDS');
-  </script>
-
-	
   <meta charset="UTF-8">
-
-  <meta
-    name="viewport"
-    content="width=device-width, initial-scale=1.0"
-  >
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
   <title>Projects | Kevin Arevalo | Digital Marketing Specialist</title>
 
   <meta
     name="description"
-    content="Explore selected digital marketing projects by Kevin Arevalo, including marketing work created and supported for Digital Dealer and BlackPoint IT."
+    content="Explore selected digital marketing projects by Kevin Arevalo, including marketing work created and supported for Digital Dealer, BlackPoint IT, sales funnel design, and brand identity."
   >
 
-  
+  <meta name="theme-color" content="#172033">
+
+  <!-- Google Analytics -->
+  <script
+    async
+    src="https://www.googletagmanager.com/gtag/js?id=G-B9ND5P4EDS"
+  ></script>
+
+  <script>
+    window.dataLayer = window.dataLayer || [];
+
+    function gtag() {
+      dataLayer.push(arguments);
+    }
+
+    gtag("js", new Date());
+    gtag("config", "G-B9ND5P4EDS");
+  </script>
+
   <!-- Favicon -->
+  <link rel="icon" type="image/png" href="assets/favicon-o.png">
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link
-    rel="icon"
-    type="image/png"
-    href="assets/favicon-o.png"
+    href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet"
   >
 
   <!-- Main Styles -->
-  <link
-    rel="stylesheet"
-    href="styles.css"
-  >
+  <link rel="stylesheet" href="styles.css">
 
-  <!-- Projects Page Styles -->
-  <link
-    rel="stylesheet"
-    href="projects.css"
-  >
+  <!-- Existing Projects Styles -->
+  <link rel="stylesheet" href="projects.css">
+
+  <!-- Projects Redesign -->
+  <link rel="stylesheet" href="projects-redesign.css">
 </head>
 
-<body>
-	<!-- Google Tag Manager (noscript) -->
-<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-WZJMSVTK"
-height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
-<!-- End Google Tag Manager (noscript) -->
+<body class="projects-page">
 
   <!-- =====================================================
        HEADER / NAVIGATION
        ===================================================== -->
 
   <header class="site-header">
-
     <div class="container">
 
-      <nav class="nav">
+      <nav class="nav" aria-label="Main navigation">
 
         <!-- Brand -->
         <a
@@ -77,26 +69,13 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
           class="brand"
           aria-label="Kevin Arevalo Home"
         >
-          <img
-            src="assets/favicon-w.png"
-            alt="Kevin Arevalo"
-          >
+          <img src="assets/favicon-w.png" alt="Kevin Arevalo">
         </a>
-
 
         <!-- Navigation Links -->
-        <a href="index.html">
-          Home
-        </a>
-
-        <a href="index.html#services">
-          Services
-        </a>
-
-        <a href="index.html#about">
-          About
-        </a>
-
+        <a href="index.html">Home</a>
+        <a href="index.html#services">Services</a>
+        <a href="index.html#about">About</a>
 
         <!-- Projects Dropdown -->
         <div class="nav-dropdown">
@@ -109,56 +88,40 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
           </a>
 
           <div class="dropdown-menu">
-
-            <a href="blackpoint-it.html" class="project-box blackpoint-it-box">
+            <a href="blackpoint-it-page.html" class="project-box blackpoint-it-box">
               BlackPoint IT
             </a>
 
-            <a href="digital-dealer.html" class="project-box digital-dealer-box">
+            <a href="digital-dealer-page.html" class="project-box digital-dealer-box">
               Digital Dealer
             </a>
-
           </div>
 
         </div>
 
+        <a href="blog.html">Blog</a>
+        <a href="resume.html">Resume</a>
 
-        <a href="blog.html">
-          Blog
+        <!-- Contact -->
+        <a
+          class="btn purple1"
+          href="mailto:kevinarevalofreelanceph@gmail.com?subject=I%20would%20like%20to%20know%20more%20about%20your%20services&body=Hi%20Kevin%2C%0A%0AI%20am%20interested%20in%20your%20services.%20Can%20you%20please%20get%20back%20to%20me%2C%20and%20let%27s%20talk%20about%20it.%0A%0AThank%20you%21"
+          data-cta="Contact Me"
+        >
+          Contact Me
         </a>
-
-        <a href="resume.html">
-          Resume
-        </a>
-
-<a
-  class="btn purple1"
-  href="mailto:kevinarevalofreelanceph@gmail.com?subject=I%20would%20like%20to%20know%20more%20about%20your%20services&body=Hi%20Kevin%2C%0A%0AI%20am%20interested%20in%20your%20services.%20Can%20you%20please%20get%20back%20to%20me,%20and%20let%27s%20talk%20about%20it.%0A%0AThank%20you%21"
-  target="_blank"
-  rel="noopener noreferrer"
-  data-cta="Contact Me"
->
-  Contact Me
-</a>
-
 
         <!-- Social Links -->
         <div class="socials">
-
           <a
             href="https://www.linkedin.com/in/kevin-arevalo-44ba21239/"
             target="_blank"
             rel="noopener noreferrer"
             aria-label="Kevin Arevalo on LinkedIn"
           >
-            <img
-              src="assets/LinkedIn_Icon.svg"
-              alt="LinkedIn"
-            >
+            <img src="assets/LinkedIn_Icon.svg" alt="LinkedIn">
           </a>
-
         </div>
-
 
         <!-- Mobile Menu Button -->
         <button
@@ -167,13 +130,13 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
           aria-label="Open navigation menu"
           aria-expanded="false"
         >
-          ☰
+          <span></span>
+          <span></span>
+          <span></span>
         </button>
 
       </nav>
-
     </div>
-
   </header>
 
 
@@ -183,65 +146,98 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
   <main>
 
-
     <!-- ===================================================
-         PROJECT HERO
+         HERO
          =================================================== -->
 
     <section class="projects-hero">
-
       <div class="container">
 
-        <div class="projects-hero-content">
+        <div class="projects-hero-layout">
 
-          <p class="projects-label">
-            Selected Work
-          </p>
+          <div class="projects-hero-content">
 
-          <h1>
-            Marketing Projects
-          </h1>
+            <p class="projects-label">
+              <span></span>
+              Selected Work
+            </p>
 
-          <p class="projects-hero-intro">
-            A selection of digital marketing projects I created
-            and supported across landing pages, email marketing,
-            graphic design, content, and marketing campaigns.
-          </p>
-		  <p>
-			  <a href="https://kevinarevaloph.github.io/contact-us/contact-us" class="btn purple1 resume-download" target="_blank" rel="noopener noreferrer" data-cta="Book a call">
-            Book a call
-          </a>
-		  </p>
+            <h1>
+              Ideas into
+              <span>marketing work.</span>
+            </h1>
+
+            <p class="projects-hero-intro">
+              A selection of digital marketing projects I created
+              and supported across landing pages, email marketing,
+              graphic design, content, and marketing campaigns.
+            </p>
+
+            <div class="projects-hero-actions">
+              <a href="#projects" class="projects-button projects-button-primary">
+                Explore Projects
+                <span aria-hidden="true">↓</span>
+              </a>
+
+              <a href="mailto:kevinarevalofreelanceph@gmail.com" class="projects-text-link">
+                Let's work together
+                <span aria-hidden="true">↗</span>
+              </a>
+            </div>
+
+          </div>
+
+          <div class="projects-hero-aside">
+
+            <div class="projects-hero-note">
+              <span class="projects-note-number">01 — 04</span>
+
+              <p>
+                A closer look at selected work, creative execution,
+                and practical marketing support.
+              </p>
+            </div>
+
+            <div class="projects-hero-stamp">
+              <span>Digital</span>
+              <span>Marketing</span>
+              <span>Portfolio</span>
+              <span class="projects-stamp-arrow">↘</span>
+            </div>
+
+          </div>
 
         </div>
 
-      </div>
+        <div class="projects-hero-bottom">
+          <span>Portfolio / Selected Projects</span>
+          <span>Explore the work <span aria-hidden="true">↓</span></span>
+        </div>
 
+      </div>
     </section>
 
 
     <!-- ===================================================
-         PROJECTS
+         PROJECTS SECTION
          =================================================== -->
 
-    <section
-      class="projects-section"
-      id="projects"
-    >
-
+    <section class="projects-section" id="projects">
       <div class="container">
 
+        <!-- Section Heading -->
         <div class="projects-heading">
 
-          <p class="projects-section-label">
-            Portfolio
-          </p>
+          <div>
+            <p class="projects-section-label">The Portfolio</p>
 
-          <h2>
-            Selected Marketing Work
-          </h2>
+            <h2>
+              Selected
+              <span>marketing work.</span>
+            </h2>
+          </div>
 
-          <p>
+          <p class="projects-heading-description">
             Explore selected projects from my marketing experience.
             Each project page includes examples of the marketing
             materials and digital content created or supported.
@@ -250,226 +246,237 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         </div>
 
 
-        <!-- =================================================
-             PROJECT BOXES
-             ================================================= -->
-
+        <!-- Project Grid -->
         <div class="projects-grid">
 
+          <!-- =================================================
+               DIGITAL DEALER
+               ================================================= -->
 
-<!-- =================================================
-     DIGITAL DEALER
-     ================================================= -->
+          <a
+            href="digital-dealer-page.html"
+            class="project-box"
+            aria-label="View Digital Dealer marketing project"
+          >
 
-<a
-  href="digital-dealer.html"
-  class="project-box"
-  aria-label="View Digital Dealer marketing project"
->
+            <div class="project-box-visual digital-dealer-logo">
+              <span class="project-index">01 / 04</span>
 
-  <div class="project-box-logo digital-dealer-logo">
+              <img
+                src="assets/digital-dealer/dde-logo-ver1.svg"
+                alt="Digital Dealer"
+              >
 
-    <img
-      src="assets/digital-dealer/dde-logo-ver1.svg"
-      alt="Digital Dealer"
-    >
+              <span class="project-visual-arrow" aria-hidden="true">↗</span>
+            </div>
 
-  </div>
+            <div class="project-box-content">
 
+              <p class="project-box-label">Marketing Project</p>
 
+              <h3>Digital Dealer</h3>
 
-<div class="project-box-content">
+              <p class="project-box-description">
+                Marketing materials and digital content created
+                and supported during my time working with
+                Digital Dealer.
+              </p>
 
-  <p class="project-box-label">
-    Marketing Project
-  </p>
+              <div class="project-box-services">
+                <span>Landing Pages</span>
+                <span>Email Marketing</span>
+                <span>Brochures</span>
+                <span>Event Marketing</span>
+              </div>
 
-  <h2>Digital Dealer</h2>
+              <span class="project-box-link">
+                View Project
+                <span aria-hidden="true">↗</span>
+              </span>
 
-  <p class="project-box-description">
-    Marketing materials and digital content created
-    and supported during my time working with
-    Digital Dealer.
-  </p>
-
-  <div class="project-box-services">
-    <span>Landing Pages</span>
-    <span>Email Marketing</span>
-    <span>Brochures</span>
-    <span>Event Marketing</span>
-  </div>
-
-  <span class="project-box-link">
-    View Project
-    <span aria-hidden="true">→</span>
-  </span>
-
-</div>
+            </div>
+          </a>
 
 
+          <!-- =================================================
+               BLACKPOINT IT
+               ================================================= -->
 
-<!-- =================================================
-     BLACKPOINT IT
-     ================================================= -->
+          <a
+            href="blackpoint-it-page.html"
+            class="project-box"
+            aria-label="View BlackPoint IT marketing project"
+          >
 
-<a
-  href="blackpoint-it.html"
-  class="project-box"
-  aria-label="View BlackPoint IT marketing project"
->
+            <div class="project-box-visual blackpoint-logo">
+              <span class="project-index">02 / 04</span>
 
-  <div class="project-box-logo blackpoint-logo">
+              <img
+                src="assets/blackpoint-it/bp-logo-black.svg"
+                alt="BlackPoint IT"
+              >
 
-    <img
-      src="assets/blackpoint-it/bp-logo-black.svg"
-      alt="BlackPoint IT"
-    >
+              <span class="project-visual-arrow" aria-hidden="true">↗</span>
+            </div>
 
-  </div>
+            <div class="project-box-content">
 
+              <p class="project-box-label">Marketing Project</p>
 
+              <h3>BlackPoint IT</h3>
 
-<div class="project-box-content">
+              <p class="project-box-description">
+                Marketing materials and digital content created
+                and supported during my time as a Marketing
+                Assistant with BlackPoint IT.
+              </p>
 
-  <p class="project-box-label">
-    Marketing Project
-  </p>
+              <div class="project-box-services">
+                <span>Landing Pages</span>
+                <span>Brochures</span>
+                <span>Infographics</span>
+                <span>Case Studies</span>
+              </div>
 
-  <h2>BlackPoint IT</h2>
+              <span class="project-box-link">
+                View Project
+                <span aria-hidden="true">↗</span>
+              </span>
 
-  <p class="project-box-description">
-    Marketing materials and digital content created
-    and supported during my time as a Marketing
-    Assistant with BlackPoint IT.
-  </p>
-
-  <div class="project-box-services">
-    <span>Landing Pages</span>
-    <span>Brochures</span>
-    <span>Infographics</span>
-    <span>Case Studies</span>
-  </div>
-
-  <span class="project-box-link">
-    View Project
-    <span aria-hidden="true">→</span>
-  </span>
-
-
-</div>
-
-</a>
+            </div>
+          </a>
 
 
-<!-- =================================================
-     SALES FUNNEL DESIGN
-     ================================================= -->
+          <!-- =================================================
+               SALES FUNNEL DESIGN
+               ================================================= -->
 
-<a
-  href="sales-funnel-design.html"
-  class="project-box"
-  aria-label="SALES FUNNEL DESIGN"
->
+          <a
+            href="sales-funnel-design.html"
+            class="project-box"
+            aria-label="View Sales Funnel Design project"
+          >
 
-  <div class="project-box-logo other-brands-logo">
+            <div class="project-box-visual other-brands-logo">
+              <span class="project-index">03 / 04</span>
 
-    <img
-      src="assets/sales-funnel-design.png"
-      alt="Sales Funnel"
-    >
+              <img
+                src="assets/sales-funnel-design.png"
+                alt="Sales Funnel Design"
+              >
 
-  </div>
+              <span class="project-visual-arrow" aria-hidden="true">↗</span>
+            </div>
 
-  <div class="project-box-content">
+            <div class="project-box-content">
 
-    <p class="project-box-label">
-      Marketing Sales Conversion
-    </p>
+              <p class="project-box-label">Marketing &amp; Conversion</p>
 
-    <h2>Sales Funnel Design</h2>
+              <h3>Sales Funnel Design</h3>
 
-    <p class="project-box-description">
-	A practical sales funnel designed to attract the right audience, capture qualified leads, nurture potential customers, and turn them into paying clients.
-    </p>
+              <p class="project-box-description">
+                A practical sales funnel designed to attract the
+                right audience, capture qualified leads, nurture
+                potential customers, and turn them into paying clients.
+              </p>
 
-    <div class="project-box-services">
-      <span>Attract</span>
-      <span>Engage</span>
-      <span>Capture</span>
-      <span>Nurture</span>
-      <span>Convert</span>
-    </div>
+              <div class="project-box-services">
+                <span>Attract</span>
+                <span>Engage</span>
+                <span>Capture</span>
+                <span>Nurture</span>
+                <span>Convert</span>
+              </div>
 
-    <span class="project-box-link">
-      View Project
-      <span aria-hidden="true">→</span>
-    </span>
+              <span class="project-box-link">
+                View Project
+                <span aria-hidden="true">↗</span>
+              </span>
 
-  </div>
-
-</a>
-
-<!-- =================================================
-     BAILEY BRAND GUIDELINES AND IDENTITY
-     ================================================= -->
-
-<a
-  href="bailey-brand-guidelines.html"
-  class="project-box"
-  aria-label="Bailey Brand Guidelines"
-  target="_blank"
-  rel="noopener noreferrer"
->
+            </div>
+          </a>
 
 
-  <div class="project-box-logo other-brands-logo">
+          <!-- =================================================
+               BAILEY BRAND IDENTITY
+               ================================================= -->
 
-    <img
-      src="assets/bailey_coffee.svg"
-      alt="Bailey Coffee"
-    >
+          <a
+            href="bailey-brand-guidelines.html"
+            class="project-box"
+            aria-label="View Bailey Brand Guidelines project"
+          >
 
-  </div>
+            <div class="project-box-visual other-brands-logo bailey-logo">
+              <span class="project-index">04 / 04</span>
 
-  <div class="project-box-content">
+              <img
+                src="assets/bailey_coffee.svg"
+                alt="Bailey Coffee"
+              >
 
-    <p class="project-box-label">
-      Marketing Graphics Design 
-    </p>
+              <span class="project-visual-arrow" aria-hidden="true">↗</span>
+            </div>
 
-    <h2>Bailey Brand Identity/Guidelines</h2>
+            <div class="project-box-content">
 
-    <p class="project-box-description">
-	Discover Bailey’s brand identity and guidelines, featuring logo usage, color palette, typography, and visual design principles that define our coffee brand, Bailey — Your Daily Good.
-    </p>
+              <p class="project-box-label">Graphic Design &amp; Branding</p>
 
-    <div class="project-box-services">
-<span>Discover</span>
-<span>Explore</span>
-<span>Savor</span>
-<span>Connect</span>
-<span>Return</span>
-    </div>
+              <h3>Bailey Brand Identity</h3>
 
-    <span class="project-box-link">
-      View Project
-      <span aria-hidden="true">→</span>
-    </span>
+              <p class="project-box-description">
+                Discover Bailey’s brand identity and guidelines,
+                featuring logo usage, color palette, typography,
+                and visual design principles that define the
+                coffee brand, Bailey — Your Daily Good.
+              </p>
 
-  </div>
+              <div class="project-box-services">
+                <span>Brand Identity</span>
+                <span>Logo Design</span>
+                <span>Typography</span>
+                <span>Guidelines</span>
+              </div>
 
-</a>
+              <span class="project-box-link">
+                View Project
+                <span aria-hidden="true">↗</span>
+              </span>
 
+            </div>
+          </a>
 
         </div>
-
-
-
       </div>
-
     </section>
 
 
+    <!-- ===================================================
+         PROJECT APPROACH / NOTE
+         =================================================== -->
+
+    <section class="projects-approach">
+      <div class="container">
+
+        <div class="projects-approach-inner">
+
+          <p class="projects-section-label">How I Approach the Work</p>
+
+          <h2>
+            Good ideas matter.
+            <span>Execution makes them work.</span>
+          </h2>
+
+          <p>
+            From planning and content creation to campaign support
+            and digital assets, I focus on turning marketing
+            objectives into clear, useful, and well-executed work.
+          </p>
+
+        </div>
+
+      </div>
+    </section>
 
 
     <!-- ===================================================
@@ -477,39 +484,40 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
          =================================================== -->
 
     <section class="projects-cta">
-
       <div class="container">
 
         <div class="projects-cta-content">
 
-          <p class="projects-cta-label">
-            Let's Work Together
-          </p>
+          <div class="projects-cta-copy">
 
-          <h2>
-            Looking for digital marketing support?
-          </h2>
+            <p class="projects-cta-label">
+              Let's Work Together
+            </p>
 
-          <p>
-            I help businesses with content, email marketing,
-            lead generation, social media, SEO, and other
-            digital marketing tasks.
-          </p>
+            <h2>
+              Need a reliable hand with your marketing?
+            </h2>
 
-<a
-  class="btn purple"
-  href="mailto:kevinarevalofreelanceph@gmail.com?subject=I%20would%20like%20to%20know%20more%20about%20your%20services&body=Hi%20Kevin%2C%0A%0AI%20am%20interested%20in%20your%20services.%20Can%20you%20please%20get%20back%20to%20me,%20and%20let%27s%20talk%20about%20it.%0A%0AThank%20you%21"
-  target="_blank"
-  rel="noopener noreferrer"
-  data-cta="Contact Me"
->
+            <p>
+              I help businesses with content, email marketing,
+              lead generation, social media, SEO, and other
+              digital marketing tasks.
+            </p>
+
+          </div>
+
+          <a
+            class="projects-cta-button"
+            href="mailto:kevinarevalofreelanceph@gmail.com?subject=I%20would%20like%20to%20know%20more%20about%20your%20services&body=Hi%20Kevin%2C%0A%0AI%20am%20interested%20in%20your%20services.%20Can%20you%20please%20get%20back%20to%20me%2C%20and%20let%27s%20talk%20about%20it.%0A%0AThank%20you%21"
+            data-cta="Contact Me"
+          >
             Get in Touch
+            <span aria-hidden="true">↗</span>
           </a>
 
         </div>
 
       </div>
-
     </section>
 
   </main>
@@ -520,15 +528,15 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
        ===================================================== -->
 
   <footer class="footer">
-
     <div class="container">
 
-      <p>
-        © 2026 Kevin Arevalo. All rights reserved.
-      </p>
+      <p>© 2026 Kevin Arevalo. All rights reserved.</p>
+
+      <a href="#top" class="projects-back-top">
+        Back to top ↑
+      </a>
 
     </div>
-
   </footer>
 
 
