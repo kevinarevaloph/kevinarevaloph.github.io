@@ -1,0 +1,1294 @@
+
+/* =========================================================
+   DIGITAL DEALER PROJECT PAGE
+   Companion stylesheet
+   Scoped to .dd-page
+   ========================================================= */
+
+
+/* =========================================================
+   01. ROOT VARIABLES
+   ========================================================= */
+
+:root {
+  --dd-navy: #172033;
+  --dd-navy-2: #202c43;
+  --dd-orange: #f97316;
+  --dd-orange-2: #ea580c;
+  --dd-cream: #f4f1e8;
+  --dd-paper: #fbfaf7;
+  --dd-ink: #20283a;
+  --dd-muted: #697184;
+  --dd-teal: #159e99;
+}
+
+
+/* =========================================================
+   02. GLOBAL PAGE STYLES
+   ========================================================= */
+
+.dd-page {
+  margin: 0;
+  color: var(--dd-ink);
+  background: var(--dd-paper);
+  font-family: "Poppins", sans-serif;
+  overflow-x: hidden;
+}
+
+.dd-page * {
+  box-sizing: border-box;
+}
+
+.dd-container {
+  width: min(1160px, calc(100% - 48px));
+  margin-inline: auto;
+}
+
+
+/* =========================================================
+   03. READING PROGRESS INDICATOR
+   ========================================================= */
+
+.dd-progress {
+  position: fixed;
+  inset: 0 auto auto 0;
+  z-index: 1001;
+  height: 3px;
+  width: 0;
+  background: var(--dd-orange);
+}
+
+
+/* =========================================================
+   04. HEADER & NAVIGATION
+   ========================================================= */
+
+.dd-header {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  background: rgba(23, 32, 51, .96);
+  backdrop-filter: blur(14px);
+  border-bottom: 1px solid rgba(255, 255, 255, .09);
+}
+
+.dd-nav {
+  min-height: 76px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 28px;
+}
+
+/* Brand Logo */
+
+.dd-brand {
+  display: flex;
+  align-items: center;
+  flex: 0 0 auto;
+}
+
+.dd-brand img {
+  width: 39px;
+  height: 39px;
+  object-fit: contain;
+}
+
+/* Navigation Links */
+
+.dd-nav-links {
+  display: flex;
+  align-items: center;
+  gap: 25px;
+}
+
+.dd-nav-links > a,
+.dd-dropdown-toggle {
+  color: #f7f5f0;
+  text-decoration: none;
+  font-size: 12px;
+  font-weight: 500;
+  transition: color .2s ease;
+}
+
+.dd-nav-links > a:hover,
+.dd-dropdown-toggle:hover {
+  color: #ffad75;
+}
+
+/* Projects Dropdown */
+
+.dd-dropdown {
+  position: relative;
+}
+
+.dd-dropdown-toggle {
+  border: 0;
+  background: none;
+  padding: 12px 0;
+  font-family: inherit;
+  cursor: pointer;
+}
+
+.dd-dropdown-toggle span {
+  margin-left: 4px;
+  color: var(--dd-orange);
+}
+
+.dd-dropdown-menu {
+  position: absolute;
+  top: calc(100% + 8px);
+  left: -18px;
+  min-width: 180px;
+  padding: 9px;
+  border: 1px solid rgba(255, 255, 255, .1);
+  border-radius: 12px;
+  background: #202c43;
+  box-shadow: 0 18px 40px #0c142566;
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(8px);
+  transition: .2s ease;
+}
+
+.dd-dropdown.open .dd-dropdown-menu,
+.dd-dropdown:focus-within .dd-dropdown-menu {
+  opacity: 1;
+  visibility: visible;
+  transform: translateY(0);
+}
+
+.dd-dropdown-menu a {
+  display: block;
+  padding: 10px 12px;
+  color: #f7f5f0;
+  text-decoration: none;
+  border-radius: 7px;
+  font-size: 12px;
+}
+
+.dd-dropdown-menu a:hover,
+.dd-dropdown-menu a[aria-current="page"] {
+  background: rgba(249, 115, 22, .16);
+  color: #ffad75;
+}
+
+/* Contact Button */
+
+.dd-nav-links .dd-contact {
+  padding: 12px 17px;
+  border-radius: 7px;
+  background: var(--dd-orange);
+  color: #fff;
+  font-weight: 600;
+}
+
+.dd-nav-links .dd-contact:hover {
+  background: var(--dd-orange-2);
+  color: #fff;
+}
+
+.dd-contact span {
+  margin-left: 7px;
+}
+
+/* LinkedIn Icon */
+
+.dd-social img {
+  width: 20px;
+  height: 20px;
+  display: block;
+  filter: brightness(0) invert(1);
+}
+
+/* Mobile Menu Toggle */
+
+.dd-menu-toggle {
+  display: none;
+  border: 0;
+  background: none;
+  padding: 8px;
+  cursor: pointer;
+}
+
+.dd-menu-toggle span {
+  display: block;
+  width: 24px;
+  height: 2px;
+  margin: 5px 0;
+  background: #fff;
+  transition: .2s;
+}
+
+
+/* =========================================================
+   05. HERO SECTION
+   ========================================================= */
+
+.dd-hero {
+  position: relative;
+  min-height: 670px;
+  padding: 100px 0 78px;
+  color: #fff;
+  background:
+    radial-gradient(circle at 78% 45%, #2b3b59 0, transparent 34%),
+    linear-gradient(120deg, #172033 0%, #1b2941 62%, #172033 100%);
+  overflow: hidden;
+}
+
+/* Decorative Hero Circles */
+
+.dd-hero:before {
+  content: "";
+  position: absolute;
+  width: 520px;
+  height: 520px;
+  border: 1px solid #ffffff12;
+  border-radius: 50%;
+  right: -190px;
+  top: -210px;
+}
+
+.dd-hero:after {
+  content: "";
+  position: absolute;
+  width: 350px;
+  height: 350px;
+  border: 1px solid #ffffff10;
+  border-radius: 50%;
+  right: -105px;
+  top: -125px;
+}
+
+/* Hero Layout */
+
+.dd-hero-grid {
+  position: relative;
+  z-index: 1;
+  display: grid;
+  grid-template-columns: 1.08fr .92fr;
+  align-items: center;
+  gap: 70px;
+}
+
+/* Hero Eyebrow & Section Kicker */
+
+.dd-eyebrow,
+.dd-section-kicker {
+  margin: 0 0 20px;
+  color: var(--dd-orange);
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+
+.dd-eyebrow {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: #ffb17c;
+}
+
+.dd-eyebrow span {
+  width: 25px;
+  height: 2px;
+  background: var(--dd-orange);
+}
+
+/* Hero Heading */
+
+.dd-hero h1 {
+  max-width: 680px;
+  margin: 0;
+  font-size: clamp(42px, 5.3vw, 70px);
+  line-height: 1.13;
+  letter-spacing: -2.8px;
+  font-weight: 700;
+}
+
+.dd-hero h1 > span,
+.dd-hero h1 em,
+.dd-overview h2 span,
+.dd-section-heading h2 span,
+.dd-skills h2 span,
+.dd-signature h2 span {
+  color: var(--dd-orange);
+}
+
+.dd-hero h1 em {
+  font-style: normal;
+}
+
+/* Hero Introduction */
+
+.dd-hero-intro {
+  max-width: 580px;
+  margin: 25px 0 0;
+  color: #c4cad5;
+  font-size: 14px;
+  line-height: 1.95;
+}
+
+/* Hero Buttons */
+
+.dd-hero-actions {
+  display: flex;
+  align-items: center;
+  gap: 26px;
+  flex-wrap: wrap;
+  margin-top: 32px;
+}
+
+.dd-button {
+  display: inline-flex;
+  align-items: center;
+  gap: 20px;
+  padding: 15px 20px;
+  border-radius: 6px;
+  text-decoration: none;
+  font-size: 12px;
+  font-weight: 600;
+  transition: transform .2s, background .2s;
+}
+
+.dd-button:hover {
+  transform: translateY(-3px);
+}
+
+.dd-button-primary {
+  background: var(--dd-orange);
+  color: #fff;
+}
+
+.dd-button-primary:hover {
+  background: var(--dd-orange-2);
+}
+
+.dd-text-link {
+  color: #e7e9ee;
+  text-decoration: none;
+  font-size: 12px;
+}
+
+.dd-text-link:hover {
+  color: #ffad75;
+}
+
+/* Hero Statistics */
+
+.dd-hero-meta {
+  display: flex;
+  gap: 38px;
+  margin-top: 62px;
+  padding-top: 22px;
+  border-top: 1px solid #ffffff20;
+}
+
+.dd-hero-meta div {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.dd-hero-meta strong {
+  color: #fff;
+  font-size: 22px;
+  font-weight: 600;
+}
+
+.dd-hero-meta span {
+  color: #9fa9b9;
+  font-size: 10px;
+}
+
+
+/* =========================================================
+   06. HERO VISUAL & BRAND PANEL
+   ========================================================= */
+
+.dd-hero-visual {
+  min-height: 430px;
+  position: relative;
+  display: grid;
+  place-items: center;
+}
+
+/* Orbit Decorations */
+
+.dd-orbit {
+  position: absolute;
+  border: 1px solid #ffffff16;
+  border-radius: 50%;
+}
+
+.dd-orbit-one {
+  width: 420px;
+  height: 420px;
+}
+
+.dd-orbit-two {
+  width: 330px;
+  height: 330px;
+  border-style: dashed;
+}
+
+/* Brand Panel */
+
+.dd-brand-panel {
+  position: relative;
+  z-index: 2;
+  width: min(330px, 80%);
+  min-height: 260px;
+  padding: 35px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+  background: var(--dd-cream);
+  border-radius: 15px;
+  box-shadow: 0 35px 80px #080e1d66;
+  transform: rotate(-4deg);
+}
+
+.dd-panel-kicker {
+  color: #818391;
+  font-size: 9px;
+  letter-spacing: 1.8px;
+  text-transform: uppercase;
+}
+
+.dd-brand-panel img {
+  width: 100%;
+  max-height: 100px;
+  object-fit: contain;
+  object-position: left center;
+  margin: 27px 0 20px;
+}
+
+.dd-panel-line {
+  width: 42px;
+  height: 3px;
+  background: var(--dd-orange);
+}
+
+.dd-brand-panel p {
+  margin: 15px 0 0;
+  color: #697184;
+  font-size: 11px;
+  line-height: 1.8;
+}
+
+.dd-brand-panel p strong {
+  color: var(--dd-navy);
+  font-size: 14px;
+}
+
+/* Floating Cards */
+
+.dd-floating-card {
+  position: absolute;
+  z-index: 3;
+  padding: 13px 17px;
+  border: 1px solid #ffffff25;
+  border-radius: 8px;
+  background: #25334c;
+  color: #e7eaf0;
+  box-shadow: 0 15px 30px #080e1d44;
+  font-size: 10px;
+}
+
+.dd-floating-card span {
+  margin-right: 9px;
+  color: #ff9b5a;
+  font-weight: 700;
+}
+
+.dd-floating-top {
+  top: 65px;
+  right: 0;
+}
+
+.dd-floating-bottom {
+  bottom: 62px;
+  left: -5px;
+}
+
+/* Hero Visual Caption */
+
+.dd-visual-caption {
+  position: absolute;
+  bottom: 4px;
+  right: 4px;
+  color: #8e9aad;
+  font-size: 9px;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+
+/* Hero Bottom Scroll Indicator */
+
+.dd-hero-bottom {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 15px;
+  padding: 18px;
+  color: #8490a3;
+  font-size: 9px;
+  letter-spacing: 1.6px;
+}
+
+.dd-scroll-line {
+  width: 48px;
+  height: 1px;
+  background: var(--dd-orange);
+}
+
+
+/* =========================================================
+   07. GENERAL SECTION SPACING
+   ========================================================= */
+
+.dd-section {
+  padding: 105px 0;
+}
+
+
+/* =========================================================
+   08. PROJECT OVERVIEW SECTION
+   ========================================================= */
+
+.dd-overview {
+  background: var(--dd-cream);
+}
+
+.dd-overview-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 100px;
+}
+
+.dd-overview h2 {
+  max-width: 510px;
+  margin: 0;
+  color: var(--dd-navy);
+  font-size: clamp(30px, 3.6vw, 46px);
+  line-height: 1.25;
+  letter-spacing: -1.5px;
+}
+
+.dd-overview-copy {
+  padding-top: 35px;
+}
+
+.dd-overview-copy p {
+  margin: 0 0 18px;
+  color: #626b7b;
+  font-size: 13px;
+  line-height: 2;
+}
+
+/* Overview Role Note */
+
+.dd-overview-note {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+  margin-top: 30px;
+  padding: 18px 20px;
+  border-left: 3px solid var(--dd-orange);
+  background: #fff9;
+}
+
+.dd-overview-note span {
+  color: #8a8d96;
+  font-size: 9px;
+  letter-spacing: 1.5px;
+}
+
+.dd-overview-note strong {
+  color: var(--dd-navy);
+  font-size: 12px;
+}
+
+
+/* =========================================================
+   09. PROJECT WORK SECTIONS
+   ========================================================= */
+
+.dd-work-section {
+  background: var(--dd-paper);
+}
+
+.dd-resource-section {
+  background: #f0eee8;
+}
+
+/* Section Headings */
+
+.dd-section-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: 50px;
+  margin-bottom: 42px;
+}
+
+.dd-section-heading .dd-section-kicker {
+  margin-bottom: 13px;
+}
+
+.dd-section-heading h2,
+.dd-skills h2 {
+  margin: 0;
+  color: var(--dd-navy);
+  font-size: clamp(34px, 4vw, 48px);
+  line-height: 1.2;
+  letter-spacing: -1.8px;
+}
+
+.dd-section-heading > p {
+  max-width: 420px;
+  margin: 0 0 5px;
+  color: var(--dd-muted);
+  font-size: 12px;
+  line-height: 1.9;
+}
+
+
+/* =========================================================
+   10. PROJECT CARD GRID
+   ========================================================= */
+
+.dd-project-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 28px;
+}
+
+/* Individual Project Cards */
+
+.dd-project-card {
+  min-width: 0;
+  overflow: hidden;
+  border: 1px solid #e9e7e1;
+  border-radius: 12px;
+  background: #fff;
+  box-shadow: 0 8px 28px #1c29400a;
+  transition: transform .25s ease, box-shadow .25s ease;
+}
+
+.dd-project-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 20px 45px #1c294015;
+}
+
+
+/* =========================================================
+   11. PROJECT PREVIEWS
+   ========================================================= */
+
+.dd-preview,
+.dd-video-preview {
+  position: relative;
+  height: 285px;
+  overflow: hidden;
+}
+
+/* PDF Preview */
+
+.dd-preview {
+  background: #e5e5e2;
+}
+
+.dd-preview iframe {
+  display: block;
+  width: 100%;
+  height: 100%;
+  border: 0;
+  background: #e5e5e2;
+}
+
+/* Preview Labels */
+
+.dd-preview-label {
+  position: absolute;
+  top: 14px;
+  left: 14px;
+  z-index: 2;
+  padding: 7px 10px;
+  border-radius: 4px;
+  background: #172033e8;
+  color: #fff;
+  font-size: 8px;
+  font-weight: 600;
+  letter-spacing: 1.2px;
+}
+
+/* Video Preview */
+
+.dd-video-preview video {
+  width: 100%;
+  height: 100%;
+  display: block;
+  object-fit: contain;
+  background: #101725;
+}
+
+
+/* =========================================================
+   12. PROJECT CARD CONTENT
+   ========================================================= */
+
+.dd-card-content {
+  padding: 25px 27px 27px;
+}
+
+.dd-card-topline {
+  margin-bottom: 10px;
+  color: var(--dd-teal);
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 1.2px;
+  text-transform: uppercase;
+}
+
+.dd-card-content h3 {
+  margin: 0 0 11px;
+  color: var(--dd-navy);
+  font-size: 19px;
+  line-height: 1.45;
+  letter-spacing: -.4px;
+}
+
+.dd-card-content p {
+  min-height: 76px;
+  margin: 0;
+  color: #697184;
+  font-size: 11px;
+  line-height: 1.9;
+}
+
+/* Project Card Links */
+
+.dd-card-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 15px;
+  margin-top: 20px;
+  padding-top: 14px;
+  border-top: 1px solid #eceae5;
+  color: var(--dd-navy);
+  text-decoration: none;
+  font-size: 10px;
+  font-weight: 700;
+}
+
+.dd-card-link span {
+  color: var(--dd-orange);
+  font-size: 16px;
+  transition: transform .2s;
+}
+
+.dd-card-link:hover {
+  color: var(--dd-orange-2);
+}
+
+.dd-card-link:hover span {
+  transform: translate(3px, -3px);
+}
+
+
+/* =========================================================
+   13. SKILLS & CAPABILITIES SECTION
+   ========================================================= */
+
+.dd-skills {
+  background: var(--dd-navy);
+  color: #fff;
+}
+
+.dd-skills-heading {
+  margin-bottom: 40px;
+}
+
+.dd-skills h2 {
+  color: #fff;
+}
+
+.dd-skills-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  border-top: 1px solid #ffffff20;
+  border-left: 1px solid #ffffff20;
+}
+
+.dd-skill {
+  min-height: 115px;
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  padding: 25px;
+  border-right: 1px solid #ffffff20;
+  border-bottom: 1px solid #ffffff20;
+}
+
+.dd-skill span {
+  color: var(--dd-orange);
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.dd-skill strong {
+  color: #e8ebf1;
+  font-size: 13px;
+  font-weight: 500;
+}
+
+
+/* =========================================================
+   14. SIGNATURE / CONTACT SECTION
+   ========================================================= */
+
+.dd-signature {
+  padding: 75px 0 22px;
+  background: var(--dd-cream);
+}
+
+.dd-signature-inner {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 80px;
+  align-items: end;
+  padding-bottom: 55px;
+}
+
+.dd-signature h2 {
+  margin: 0 0 8px;
+  color: var(--dd-navy);
+  font-size: clamp(36px, 4vw, 50px);
+  letter-spacing: -2px;
+}
+
+.dd-signature-title {
+  margin: 0;
+  color: #72798a;
+  font-size: 12px;
+}
+
+.dd-signature-copy p {
+  max-width: 520px;
+  margin: 0 0 22px;
+  color: #697184;
+  font-size: 11px;
+  line-height: 2;
+}
+
+.dd-signature-copy a {
+  display: inline-flex;
+  align-items: center;
+  gap: 18px;
+  color: var(--dd-navy);
+  text-decoration: none;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.dd-signature-copy a span {
+  color: var(--dd-orange);
+  font-size: 17px;
+}
+
+
+/* =========================================================
+   15. BACK TO TOP
+   ========================================================= */
+
+.dd-back-top {
+  padding: 15px 24px 0;
+  border-top: 1px solid #dcd9d0;
+  text-align: center;
+}
+
+.dd-back-top a {
+  color: #687184;
+  text-decoration: none;
+  font-size: 10px;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+
+.dd-back-top a:hover {
+  color: var(--dd-orange-2);
+}
+
+
+/* =========================================================
+   16. FOOTER
+   ========================================================= */
+
+.dd-footer {
+  padding: 22px 0;
+  background: #111a2b;
+  color: #929bad;
+  font-size: 10px;
+}
+
+.dd-footer .dd-container {
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+
+/* =========================================================
+   17. SCROLL REVEAL ANIMATIONS
+   ========================================================= */
+
+.dd-reveal {
+  opacity: 0;
+  transform: translateY(22px);
+  transition: opacity .65s ease, transform .65s ease;
+}
+
+.dd-reveal.dd-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+
+/* =========================================================
+   18. TABLET RESPONSIVE STYLES
+   ========================================================= */
+
+@media (max-width: 900px) {
+
+  /* Navigation */
+
+  .dd-nav-links {
+    gap: 16px;
+  }
+
+  .dd-nav-links > a,
+  .dd-dropdown-toggle {
+    font-size: 11px;
+  }
+
+  /* Hero */
+
+  .dd-hero-grid {
+    gap: 30px;
+  }
+
+  .dd-hero h1 {
+    font-size: 54px;
+  }
+
+  /* Overview */
+
+  .dd-overview-grid {
+    gap: 50px;
+  }
+
+  /* Project Previews */
+
+  .dd-preview,
+  .dd-video-preview {
+    height: 245px;
+  }
+
+}
+
+
+/* =========================================================
+   19. MOBILE RESPONSIVE STYLES
+   ========================================================= */
+
+@media (max-width: 760px) {
+
+  /* Container */
+
+  .dd-container {
+    width: min(100% - 36px, 600px);
+  }
+
+  /* Header & Navigation */
+
+  .dd-nav {
+    min-height: 68px;
+  }
+
+  .dd-menu-toggle {
+    display: block;
+    margin-left: auto;
+  }
+
+  .dd-nav-links {
+    position: absolute;
+    top: 68px;
+    left: 0;
+    right: 0;
+    display: none;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 0;
+    padding: 12px 22px 22px;
+    background: #172033;
+    border-top: 1px solid #ffffff18;
+    box-shadow: 0 18px 30px #0b122255;
+  }
+
+  .dd-nav-links.is-open {
+    display: flex;
+  }
+
+  .dd-nav-links > a,
+  .dd-dropdown-toggle {
+    display: block;
+    width: 100%;
+    padding: 13px 3px;
+    text-align: left;
+    font-size: 13px;
+  }
+
+  .dd-nav-links .dd-contact {
+    margin-top: 10px;
+    padding: 13px 15px;
+    text-align: center;
+  }
+
+  .dd-social {
+    align-self: flex-start;
+    padding: 15px 3px !important;
+  }
+
+  /* Mobile Dropdown */
+
+  .dd-dropdown-menu {
+    position: static;
+    display: none;
+    margin: 0 0 8px;
+    opacity: 1;
+    visibility: visible;
+    transform: none;
+    box-shadow: none;
+    background: #202c43;
+  }
+
+  .dd-dropdown.open .dd-dropdown-menu {
+    display: block;
+  }
+
+  /* Hero */
+
+  .dd-hero {
+    min-height: auto;
+    padding: 76px 0 78px;
+  }
+
+  .dd-hero-grid {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .dd-hero h1 {
+    font-size: clamp(42px, 10vw, 58px);
+    letter-spacing: -2px;
+  }
+
+  .dd-hero-intro {
+    font-size: 13px;
+  }
+
+  .dd-hero-meta {
+    margin-top: 42px;
+    gap: 25px;
+  }
+
+  /* Hero Visual */
+
+  .dd-hero-visual {
+    min-height: 365px;
+    margin-top: 5px;
+  }
+
+  .dd-orbit-one {
+    width: 340px;
+    height: 340px;
+  }
+
+  .dd-orbit-two {
+    width: 270px;
+    height: 270px;
+  }
+
+  .dd-floating-top {
+    right: 2px;
+    top: 36px;
+  }
+
+  .dd-floating-bottom {
+    left: 0;
+    bottom: 45px;
+  }
+
+  /* General Sections */
+
+  .dd-section {
+    padding: 75px 0;
+  }
+
+  .dd-overview-grid,
+  .dd-signature-inner {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .dd-overview-copy {
+    padding-top: 0;
+  }
+
+  /* Section Headings */
+
+  .dd-section-heading {
+    display: block;
+    margin-bottom: 30px;
+  }
+
+  .dd-section-heading > p {
+    margin-top: 18px;
+  }
+
+  /* Project Grid */
+
+  .dd-project-grid {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .dd-preview,
+  .dd-video-preview {
+    height: 270px;
+  }
+
+  .dd-card-content p {
+    min-height: 0;
+  }
+
+  /* Skills */
+
+  .dd-skills-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .dd-skill {
+    min-height: 95px;
+    padding: 17px;
+    gap: 12px;
+  }
+
+  /* Signature */
+
+  .dd-signature {
+    padding-top: 60px;
+  }
+
+  .dd-signature-inner {
+    padding-bottom: 35px;
+  }
+
+  /* Footer */
+
+  .dd-footer .dd-container {
+    flex-direction: column;
+    gap: 7px;
+  }
+
+}
+
+
+/* =========================================================
+   20. SMALL MOBILE RESPONSIVE STYLES
+   ========================================================= */
+
+@media (max-width: 420px) {
+
+  /* Hero Actions */
+
+  .dd-hero-actions {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 18px;
+  }
+
+  /* Hero Statistics */
+
+  .dd-hero-meta {
+    gap: 18px;
+  }
+
+  .dd-hero-meta strong {
+    font-size: 19px;
+  }
+
+  .dd-hero-meta span {
+    font-size: 9px;
+  }
+
+  /* Hero Visual */
+
+  .dd-hero-visual {
+    min-height: 320px;
+  }
+
+  .dd-brand-panel {
+    min-height: 220px;
+    padding: 25px;
+  }
+
+  .dd-floating-card {
+    font-size: 9px;
+    padding: 10px 12px;
+  }
+
+  /* Project Previews */
+
+  .dd-preview,
+  .dd-video-preview {
+    height: 225px;
+  }
+
+  /* Skills */
+
+  .dd-skills-grid {
+    grid-template-columns: 1fr;
+  }
+
+}
+
+
+/* =========================================================
+   21. REDUCED MOTION ACCESSIBILITY
+   ========================================================= */
+
+@media (prefers-reduced-motion: reduce) {
+
+  .dd-page *,
+  .dd-page *:before,
+  .dd-page *:after {
+    scroll-behavior: auto !important;
+    animation-duration: .01ms !important;
+    transition-duration: .01ms !important;
+  }
+
+  .dd-reveal {
+    opacity: 1;
+    transform: none;
+  }
+
+}
