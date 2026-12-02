@@ -1,60 +1,75 @@
-<!doctype html>
-<html lang="en">
-<head>
-<!-- Google Tag Manager -->
-<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
-new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
-j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
-'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
-})(window,document,'script','dataLayer','GTM-WZJMSVTK');</script>
-<!-- End Google Tag Manager -->
 
-  <!-- Google Analytics -->
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <!-- =====================================================
+       GOOGLE ANALYTICS
+       ===================================================== -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-B9ND5P4EDS"></script>
   <script>
     window.dataLayer = window.dataLayer || [];
-    function gtag(){dataLayer.push(arguments);}
-    gtag('js', new Date());
 
+    function gtag() {
+      dataLayer.push(arguments);
+    }
+
+    gtag('js', new Date());
     gtag('config', 'G-B9ND5P4EDS');
   </script>
 
+
+  <!-- =====================================================
+       META INFORMATION
+       ===================================================== -->
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
 
-  <title>Blog | Kevin Arevalo | Digital Marketing Specialist</title>
-
   <meta
     name="description"
-    content="Digital marketing insights, tips, strategies, and practical advice from Kevin Arevalo."
+    content="Digital marketing insights, practical strategies, and personal reflections from Kevin Arevalo."
   >
 
+  <meta name="theme-color" content="#172033">
+
+  <title>Blog | Kevin Arevalo | Digital Marketing Specialist</title>
+
+
+  <!-- =====================================================
+       FAVICON
+       ===================================================== -->
   <link rel="icon" type="image/png" href="assets/favicon-o.png">
 
+
+  <!-- =====================================================
+       STYLESHEETS
+       ===================================================== -->
   <link rel="stylesheet" href="styles.css">
-
-  <!-- Projects Page CSS -->
-
-  <link rel="stylesheet" href="projects.css">
+  <link rel="stylesheet" href="blog-redesign.css">
 
 </head>
 
-<body>
-  <!-- Google Tag Manager (noscript) -->
-<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-WZJMSVTK"
-height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
-<!-- End Google Tag Manager (noscript) -->
 
-<header class="site-header">
+<body class="ka-blog-page" id="top">
 
-  <div class="container">
+  <!-- =====================================================
+       READING PROGRESS INDICATOR
+       ===================================================== -->
+  <div class="kb-progress" id="kbProgress"></div>
 
-    <nav class="nav" aria-label="Primary navigation">
 
+  <!-- =====================================================
+       HEADER / NAVIGATION
+       ===================================================== -->
+  <header class="kb-header">
+
+    <div class="kb-container kb-nav-wrap">
+
+      <!-- Brand Logo -->
       <a
-        class="brand"
+        class="kb-brand"
         href="index.html"
-        aria-label="Kevin Arevalo"
+        aria-label="Kevin Arevalo home"
       >
         <img
           src="assets/favicon-w.png"
@@ -62,680 +77,985 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         >
       </a>
 
-      <a href="index.html">Home</a>
 
-      <a href="index.html#services">Services</a>
+      <!-- Mobile Navigation Toggle -->
+      <button
+        class="kb-menu-toggle"
+        id="kbMenuToggle"
+        type="button"
+        aria-label="Open navigation"
+        aria-expanded="false"
+      >
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
 
-      <a href="index.html#about">About</a>
 
-      <a href="blog.html" aria-current="page">Blog</a>
+      <!-- Primary Navigation -->
+      <nav
+        class="kb-nav-links"
+        id="kbNavLinks"
+        aria-label="Primary navigation"
+      >
+
+        <a href="index.html">Home</a>
+        <a href="index.html#services">Services</a>
+        <a href="index.html#about">About</a>
+        <a href="blog.html" aria-current="page">Blog</a>
 
 
-      <div class="nav-dropdown">
+        <!-- Projects Dropdown -->
+        <div class="kb-dropdown">
 
+          <button
+            class="kb-dropdown-toggle"
+            type="button"
+            aria-expanded="false"
+          >
+            Projects <span>⌄</span>
+          </button>
+
+          <div class="kb-dropdown-menu">
+            <a href="blackpoint-it.html">BlackPoint IT</a>
+            <a href="digital-dealer.html">Digital Dealer</a>
+          </div>
+
+        </div>
+
+
+        <a href="resume.html">Resume</a>
+
+
+        <!-- LinkedIn -->
         <a
-          href="#"
-          class="nav-dropdown-toggle"
+          class="kb-social"
+          href="https://www.linkedin.com/in/kevin-arevalo-44ba21239/"
+          target="_blank"
+          rel="noopener noreferrer"
+          aria-label="LinkedIn"
         >
-          Projects
+          <img src="assets/LinkedIn_Icon.svg" alt="">
         </a>
 
-        <div class="dropdown-menu">
 
-          <a href="blackpoint-it.html" class="project-box blackpoint-it-box">
-            BlackPoint IT
+        <!-- Contact CTA -->
+        <a
+          class="kb-nav-contact"
+          href="mailto:kevinarevalofreelanceph@gmail.com?subject=Let's%20work%20together"
+        >
+          Let's talk <span>↗</span>
+        </a>
+
+      </nav>
+
+    </div>
+  </header>
+
+
+
+  <!-- =====================================================
+       MAIN CONTENT
+       ===================================================== -->
+  <main>
+
+
+    <!-- ===================================================
+         HERO SECTION
+         =================================================== -->
+    <section class="kb-hero">
+
+      <!-- Decorative Background Elements -->
+      <div class="kb-hero-orbit kb-orbit-a"></div>
+      <div class="kb-hero-orbit kb-orbit-b"></div>
+
+
+      <div class="kb-container kb-hero-inner">
+
+
+        <!-- Hero Text -->
+        <div class="kb-hero-copy kb-reveal">
+
+          <p class="kb-eyebrow">
+            <span></span>
+            Ideas for thoughtful growth
+          </p>
+
+          <h1>
+            Insights to help your <em>marketing</em> move forward.
+          </h1>
+
+          <p class="kb-hero-intro">
+            Practical ideas, strategies, and perspectives on digital
+            marketing, content, SEO, social media, email, and the work
+            behind sustainable online growth.
+          </p>
+
+          <a class="kb-hero-link" href="#articles">
+            Explore the articles <span>↓</span>
           </a>
 
-          <a href="digital-dealer.html" class="project-box digital-dealer-box">
-            Digital Dealer
-          </a>
+        </div>
+
+
+
+        <!-- Hero Visual / Aside -->
+        <div class="kb-hero-aside kb-reveal">
+
+          <div class="kb-note-card">
+
+            <span class="kb-note-kicker">
+              THE KEVIN AREVALO BLOG
+            </span>
+
+            <div class="kb-note-mark">
+              K<span>|</span>A
+            </div>
+
+            <div class="kb-note-rule"></div>
+
+            <p>
+              Clear thinking.<br>
+              <strong>Practical execution.</strong>
+            </p>
+
+          </div>
+
+
+          <div class="kb-floating-note">
+            <span>01 /</span>
+            Marketing that makes sense
+          </div>
+
+
+          <div class="kb-hero-caption">
+            DIGITAL MARKETING · PERSONAL PERSPECTIVES
+          </div>
 
         </div>
 
       </div>
 
 
-      <a href="resume.html">
-        Resume
-      </a>
+      <!-- Hero Bottom Labels -->
+      <div class="kb-hero-bottom">
+        <span>STRATEGY</span>
+        <i></i>
+        <span>CREATIVITY</span>
+        <i></i>
+        <span>EXECUTION</span>
+      </div>
+
+    </section>
 
 
-      <div class="socials" aria-label="Social links">
 
-        <a
-          href="https://www.linkedin.com/in/kevin-arevalo-44ba21239/"
-          target="_blank"
-          rel="noopener noreferrer"
-          aria-label="LinkedIn"
-        >
-          <img
-            src="assets/LinkedIn_Icon.svg"
-            alt=""
+    <!-- ===================================================
+         ARTICLES SECTION
+         =================================================== -->
+    <section class="kb-articles" id="articles">
+
+      <div class="kb-container">
+
+
+        <!-- Section Heading -->
+        <div class="kb-section-heading kb-reveal">
+
+          <div>
+            <p class="kb-kicker">THE JOURNAL</p>
+
+            <h2>
+              Explore the <span>articles.</span>
+            </h2>
+          </div>
+
+          <p>
+            Useful guidance for business owners, marketers, and curious
+            minds — alongside a few personal reflections.
+          </p>
+
+        </div>
+
+
+
+        <!-- Article Filters and Search -->
+        <div class="kb-tools kb-reveal">
+
+
+          <!-- Category Filters -->
+          <div
+            class="kb-filter-list"
+            role="group"
+            aria-label="Filter articles by category"
           >
+
+            <button
+              class="kb-filter is-active"
+              type="button"
+              data-filter="all"
+              aria-pressed="true"
+            >
+              All articles
+            </button>
+
+            <button
+              class="kb-filter"
+              type="button"
+              data-filter="marketing"
+              aria-pressed="false"
+            >
+              Marketing
+            </button>
+
+            <button
+              class="kb-filter"
+              type="button"
+              data-filter="business"
+              aria-pressed="false"
+            >
+              Business &amp; IT
+            </button>
+
+            <button
+              class="kb-filter"
+              type="button"
+              data-filter="personal"
+              aria-pressed="false"
+            >
+              Personal
+            </button>
+
+          </div>
+
+
+
+          <!-- Article Search -->
+          <label class="kb-search">
+
+            <span class="kb-search-icon">⌕</span>
+
+            <input
+              id="kbSearch"
+              type="search"
+              placeholder="Search articles..."
+              aria-label="Search articles"
+            >
+
+            <span class="kb-search-shortcut">SEARCH</span>
+
+          </label>
+
+        </div>
+
+
+
+        <!-- Article Results Information -->
+        <div class="kb-results-line">
+
+          <span id="kbResultCount">9 articles</span>
+
+          <span>READ, LEARN, APPLY</span>
+
+        </div>
+
+
+
+        <!-- =================================================
+             ARTICLE GRID
+             ================================================= -->
+        <div class="kb-grid" id="kbArticleGrid">
+
+
+          <!-- ARTICLE 01: FEATURED -->
+          <article
+            class="kb-card kb-featured kb-reveal"
+            data-category="marketing"
+            data-search="what marketing tasks can a small business outsource outsourcing recurring marketing tasks in-house digital marketing"
+          >
+
+            <a
+              class="kb-card-image"
+              href="blog/what-marketing-tasks-can-a-small-business-outsource.html"
+              aria-label="Read What Marketing Tasks Can a Small Business Outsource?"
+            >
+              <img
+                src="assets/blog/what-marketing-tasks-can-a-small-business-outsource.svg"
+                alt=""
+                loading="lazy"
+              >
+
+              <span class="kb-image-number">
+                FEATURED ARTICLE
+              </span>
+            </a>
+
+
+            <div class="kb-card-body">
+
+              <div class="kb-card-tags">
+                <span>Digital Marketing</span>
+                <span>Personal Blog</span>
+              </div>
+
+              <h3>
+                <a href="blog/what-marketing-tasks-can-a-small-business-outsource.html">
+                  What Marketing Tasks Can a Small Business Outsource?
+                </a>
+              </h3>
+
+              <p class="kb-excerpt">
+                A practical guide to outsourcing recurring marketing tasks
+                and deciding what to keep in-house.
+              </p>
+
+
+              <div class="kb-card-footer">
+
+                <div class="kb-author">
+                  <span class="kb-author-avatar">KA</span>
+
+                  <span>
+                    Kevin Arevalo
+                    <small>October 03, 2026</small>
+                  </span>
+                </div>
+
+                <a
+                  class="kb-read-more"
+                  href="blog/what-marketing-tasks-can-a-small-business-outsource.html"
+                >
+                  Read article <b>↗</b>
+                </a>
+
+              </div>
+
+            </div>
+
+          </article>
+
+
+
+          <!-- ARTICLE 02: VIRTUAL MARKETING ASSISTANT -->
+          <article
+            class="kb-card kb-reveal"
+            data-category="marketing"
+            data-search="virtual marketing assistant what does a marketing va do delegate tasks marketing team business"
+          >
+
+            <a
+              class="kb-card-image"
+              href="blog/virtual-marketing-assistant.html"
+              aria-label="Read What Does a Virtual Marketing Assistant Do?"
+            >
+              <img
+                src="assets/blog/virtual-marketing-assistant.svg"
+                alt=""
+                loading="lazy"
+              >
+            </a>
+
+
+            <div class="kb-card-body">
+
+              <div class="kb-card-tags">
+                <span>Digital Marketing</span>
+                <span>Personal Blog</span>
+              </div>
+
+              <h3>
+                <a href="blog/virtual-marketing-assistant.html">
+                  What Does a Virtual Marketing Assistant Do? A Guide for Businesses
+                </a>
+              </h3>
+
+              <p class="kb-excerpt">
+                What marketing VAs do, what tasks you can delegate, and how
+                they can support an existing marketing team.
+              </p>
+
+
+              <div class="kb-card-footer">
+
+                <div class="kb-author">
+                  <span class="kb-author-avatar">KA</span>
+
+                  <span>
+                    Kevin Arevalo
+                    <small>September 24, 2026</small>
+                  </span>
+                </div>
+
+                <a
+                  class="kb-read-more"
+                  href="blog/virtual-marketing-assistant.html"
+                >
+                  Read article <b>↗</b>
+                </a>
+
+              </div>
+
+            </div>
+
+          </article>
+
+
+
+          <!-- ARTICLE 03: THE CHAPTERS OF LIFE -->
+          <article
+            class="kb-card kb-reveal"
+            data-category="personal"
+            data-search="chapters of life childhood growth challenges faith personal growth"
+          >
+
+            <a
+              class="kb-card-image"
+              href="blog/the-chapters-of-life.html"
+              aria-label="Read The Chapters of Life"
+            >
+              <img
+                src="assets/blog/the-chapters-of-life.svg"
+                alt=""
+                loading="lazy"
+              >
+            </a>
+
+
+            <div class="kb-card-body">
+
+              <div class="kb-card-tags">
+                <span>Personal Growth &amp; Faith</span>
+                <span>Personal Blog</span>
+              </div>
+
+              <h3>
+                <a href="blog/the-chapters-of-life.html">
+                  The Chapters of Life
+                </a>
+              </h3>
+
+              <p class="kb-excerpt">
+                A personal reflection on childhood, growth, challenges,
+                and faith.
+              </p>
+
+
+              <div class="kb-card-footer">
+
+                <div class="kb-author">
+                  <span class="kb-author-avatar">KA</span>
+
+                  <span>
+                    Kevin Arevalo
+                    <small>August 04, 2026</small>
+                  </span>
+                </div>
+
+                <a
+                  class="kb-read-more"
+                  href="blog/the-chapters-of-life.html"
+                >
+                  Read article <b>↗</b>
+                </a>
+
+              </div>
+
+            </div>
+
+          </article>
+
+
+
+          <!-- ARTICLE 04: GRAPHIC DESIGN IN BUSINESS -->
+          <article
+            class="kb-card kb-reveal"
+            data-category="business"
+            data-search="role graphic design business stand out connect customers grow graphic design"
+          >
+
+            <a
+              class="kb-card-image"
+              href="blog/the-role-of-graphic-design-in-business.html"
+              aria-label="Read The Role of Graphic Design in Business"
+            >
+              <img
+                src="assets/blog/the-role-of-graphic-design-in-business.svg"
+                alt=""
+                loading="lazy"
+              >
+            </a>
+
+
+            <div class="kb-card-body">
+
+              <div class="kb-card-tags">
+                <span>Graphic Design &amp; Business</span>
+                <span>Personal Blog</span>
+              </div>
+
+              <h3>
+                <a href="blog/the-role-of-graphic-design-in-business.html">
+                  The Role of Graphic Design in Business
+                </a>
+              </h3>
+
+              <p class="kb-excerpt">
+                How effective graphic design can help businesses stand out,
+                connect with customers, and grow.
+              </p>
+
+
+              <div class="kb-card-footer">
+
+                <div class="kb-author">
+                  <span class="kb-author-avatar">KA</span>
+
+                  <span>
+                    Kevin Arevalo
+                    <small>February 20, 2026</small>
+                  </span>
+                </div>
+
+                <a
+                  class="kb-read-more"
+                  href="blog/the-role-of-graphic-design-in-business.html"
+                >
+                  Read article <b>↗</b>
+                </a>
+
+              </div>
+
+            </div>
+
+          </article>
+
+
+
+          <!-- ARTICLE 05: QUALITY CONTENT -->
+          <article
+            class="kb-card kb-reveal"
+            data-category="marketing"
+            data-search="quality content business success content writing connect customers grow content marketing"
+          >
+
+            <a
+              class="kb-card-image"
+              href="blog/how-quality-content-can-drive-your-business-success.html"
+              aria-label="Read How Quality Content Can Drive Your Business Success"
+            >
+              <img
+                src="assets/blog/how-quality-content-can-drive-your-business-success.svg"
+                alt=""
+                loading="lazy"
+              >
+            </a>
+
+
+            <div class="kb-card-body">
+
+              <div class="kb-card-tags">
+                <span>Content Marketing</span>
+                <span>Personal Blog</span>
+              </div>
+
+              <h3>
+                <a href="blog/how-quality-content-can-drive-your-business-success.html">
+                  How Quality Content Can Drive Your Business Success
+                </a>
+              </h3>
+
+              <p class="kb-excerpt">
+                How effective content writing can help businesses stand out,
+                connect with customers, and grow.
+              </p>
+
+
+              <div class="kb-card-footer">
+
+                <div class="kb-author">
+                  <span class="kb-author-avatar">KA</span>
+
+                  <span>
+                    Kevin Arevalo
+                    <small>February 13, 2026</small>
+                  </span>
+                </div>
+
+                <a
+                  class="kb-read-more"
+                  href="blog/how-quality-content-can-drive-your-business-success.html"
+                >
+                  Read article <b>↗</b>
+                </a>
+
+              </div>
+
+            </div>
+
+          </article>
+
+
+
+          <!-- ARTICLE 06: SOCIAL MEDIA MANAGEMENT -->
+          <article
+            class="kb-card kb-reveal"
+            data-category="marketing"
+            data-search="social media management business growth save time reach customers generate leads"
+          >
+
+            <a
+              class="kb-card-image"
+              href="blog/drive-business-growth-with-social-media-management.html"
+              aria-label="Read Drive Business Growth with Social Media Management"
+            >
+              <img
+                src="assets/blog/drive-business-growth-with-social-media-management.svg"
+                alt=""
+                loading="lazy"
+              >
+            </a>
+
+
+            <div class="kb-card-body">
+
+              <div class="kb-card-tags">
+                <span>Social Media Marketing</span>
+                <span>Personal Blog</span>
+              </div>
+
+              <h3>
+                <a href="blog/drive-business-growth-with-social-media-management.html">
+                  Drive Business Growth with Social Media Management
+                </a>
+              </h3>
+
+              <p class="kb-excerpt">
+                How professional social media management can help businesses
+                save time, reach more customers, generate leads, and grow.
+              </p>
+
+
+              <div class="kb-card-footer">
+
+                <div class="kb-author">
+                  <span class="kb-author-avatar">KA</span>
+
+                  <span>
+                    Kevin Arevalo
+                    <small>January 14, 2026</small>
+                  </span>
+                </div>
+
+                <a
+                  class="kb-read-more"
+                  href="blog/drive-business-growth-with-social-media-management.html"
+                >
+                  Read article <b>↗</b>
+                </a>
+
+              </div>
+
+            </div>
+
+          </article>
+
+
+
+          <!-- ARTICLE 07: EMAIL MANAGEMENT -->
+          <article
+            class="kb-card kb-reveal"
+            data-category="marketing"
+            data-search="small medium sized businesses dedicated email manager email management communication productivity"
+          >
+
+            <a
+              class="kb-card-image"
+              href="blog/small-medium-sized-businesses-need-a-dedicated-email-manager.html"
+              aria-label="Read Why Small-Medium-Sized Businesses Need a Dedicated Email Manager"
+            >
+              <img
+                src="assets/blog/small-medium-sized-businesses-need-a-dedicated-email-manager.svg"
+                alt=""
+                loading="lazy"
+              >
+            </a>
+
+
+            <div class="kb-card-body">
+
+              <div class="kb-card-tags">
+                <span>Email Management</span>
+                <span>Personal Blog</span>
+              </div>
+
+              <h3>
+                <a href="blog/small-medium-sized-businesses-need-a-dedicated-email-manager.html">
+                  Why Small-Medium-Sized Businesses Need a Dedicated Email Manager
+                </a>
+              </h3>
+
+              <p class="kb-excerpt">
+                How dedicated email management can help businesses save time,
+                improve communication, increase productivity, and operate
+                more efficiently.
+              </p>
+
+
+              <div class="kb-card-footer">
+
+                <div class="kb-author">
+                  <span class="kb-author-avatar">KA</span>
+
+                  <span>
+                    Kevin Arevalo
+                    <small>December 25, 2025</small>
+                  </span>
+                </div>
+
+                <a
+                  class="kb-read-more"
+                  href="blog/small-medium-sized-businesses-need-a-dedicated-email-manager.html"
+                >
+                  Read article <b>↗</b>
+                </a>
+
+              </div>
+
+            </div>
+
+          </article>
+
+
+
+          <!-- ARTICLE 08: SECURITY VS. COMPLIANCE -->
+          <article
+            class="kb-card kb-reveal"
+            data-category="business"
+            data-search="security compliance healthcare cybersecurity IT security compliance MSP"
+          >
+
+            <a
+              class="kb-card-image"
+              href="blog/security-vs-compliance-key-differences-for-healthcare.html"
+              aria-label="Read Security vs. Compliance: Key Differences for Healthcare"
+            >
+              <img
+                src="assets/blog/security-vs-compliance-key-differences-for-healthcare.webp"
+                alt=""
+                loading="lazy"
+              >
+            </a>
+
+
+            <div class="kb-card-body">
+
+              <div class="kb-card-tags">
+                <span>Cybersecurity &amp; Compliance</span>
+                <span>BlackPoint IT Services</span>
+              </div>
+
+              <h3>
+                <a href="blog/security-vs-compliance-key-differences-for-healthcare.html">
+                  Security vs. Compliance: Key Differences for Healthcare
+                </a>
+              </h3>
+
+              <p class="kb-excerpt">
+                Understanding the difference between healthcare IT security
+                and compliance, the challenges of balancing both, and how an
+                MSP can help.
+              </p>
+
+
+              <div class="kb-card-footer">
+
+                <div class="kb-author">
+                  <span class="kb-author-avatar">KA</span>
+
+                  <span>
+                    Kevin Arevalo
+                    <small>March 17, 2025</small>
+                  </span>
+                </div>
+
+                <a
+                  class="kb-read-more"
+                  href="blog/security-vs-compliance-key-differences-for-healthcare.html"
+                >
+                  Read article <b>↗</b>
+                </a>
+
+              </div>
+
+            </div>
+
+          </article>
+
+
+
+          <!-- ARTICLE 09: IT STRATEGIES -->
+          <article
+            class="kb-card kb-reveal"
+            data-category="business"
+            data-search="importance IT strategies small businesses technology productivity security efficiency business growth"
+          >
+
+            <a
+              class="kb-card-image"
+              href="blog/the-importance-of-it-strategies-for-small-businesses.html"
+              aria-label="Read The Importance of IT Strategies for Small Businesses"
+            >
+              <img
+                src="assets/blog/the-importance-of-it-strategies-for-small-businesses.webp"
+                alt=""
+                loading="lazy"
+              >
+            </a>
+
+
+            <div class="kb-card-body">
+
+              <div class="kb-card-tags">
+                <span>IT Strategy &amp; Management</span>
+                <span>BlackPoint IT Services</span>
+              </div>
+
+              <h3>
+                <a href="blog/the-importance-of-it-strategies-for-small-businesses.html">
+                  The Importance of IT Strategies for Small Businesses
+                </a>
+              </h3>
+
+              <p class="kb-excerpt">
+                How a strategic approach to technology can improve
+                productivity, security, efficiency, and long-term
+                business growth.
+              </p>
+
+
+              <div class="kb-card-footer">
+
+                <div class="kb-author">
+                  <span class="kb-author-avatar">KA</span>
+
+                  <span>
+                    Kevin Arevalo
+                    <small>March 18, 2026</small>
+                  </span>
+                </div>
+
+                <a
+                  class="kb-read-more"
+                  href="blog/the-importance-of-it-strategies-for-small-businesses.html"
+                >
+                  Read article <b>↗</b>
+                </a>
+
+              </div>
+
+            </div>
+
+          </article>
+
+
+        </div>
+        <!-- END ARTICLE GRID -->
+
+
+
+        <!-- No Search Results Message -->
+        <div class="kb-empty" id="kbEmpty" hidden>
+
+          <strong>No articles found.</strong>
+
+          <span>
+            Try a different keyword or category.
+          </span>
+
+          <button type="button" id="kbReset">
+            Clear filters
+          </button>
+
+        </div>
+
+      </div>
+
+    </section>
+
+
+
+    <!-- ===================================================
+         CONTACT CTA SECTION
+         =================================================== -->
+    <section class="kb-cta">
+
+      <div class="kb-container kb-cta-inner">
+
+
+        <!-- CTA Text -->
+        <div>
+
+          <p class="kb-kicker">
+            HAVE A PROJECT IN MIND?
+          </p>
+
+          <h2>
+            Let's make your<br>
+            <span>marketing work harder.</span>
+          </h2>
+
+          <p>
+            Need support with content, SEO, lead generation, email
+            marketing, or your online presence? Let's talk about what
+            your business needs.
+          </p>
+
+        </div>
+
+
+        <!-- CTA Button -->
+        <a
+          class="kb-cta-button"
+          data-cta="Blog Contact"
+          href="mailto:kevinarevalofreelanceph@gmail.com?subject=I%20would%20like%20to%20know%20more%20about%20your%20services&amp;body=Hi%20Kevin%2C%0A%0AI%20am%20interested%20in%20your%20services.%20Can%20you%20please%20get%20back%20to%20me%3F%0A%0AThank%20you!"
+        >
+          Contact me <span>↗</span>
         </a>
 
       </div>
 
+    </section>
 
-      <button
-        class="mobile-toggle"
-        type="button"
-        aria-label="Open menu"
-        aria-expanded="false"
-      >
 
-      </button>
+  </main>
+  <!-- END MAIN CONTENT -->
 
-    </nav>
 
-  </div>
 
-</header>
+  <!-- =====================================================
+       FOOTER
+       ===================================================== -->
+  <footer class="kb-footer">
 
+    <div class="kb-container">
 
-<main>
+      <span>
+        © <span id="kbYear">2026</span> kevinarevalo. All rights reserved.
+      </span>
 
-  <!-- BLOG HERO -->
-
-  <section class="blog-hero">
-
-    <div class="container">
-
-      <p class="blog-label">
-        Digital Marketing Blog
-      </p>
-
-      <h1>
-        Digital Marketing Insights
-      </h1>
-
-      <p class="blog-intro">
-        Practical ideas, strategies, and insights about digital marketing,
-        SEO, content, social media, email marketing, lead generation,
-        and online growth.
-      </p>
-      <p>
-<a href="https://kevinarevaloph.github.io/contact-us/contact-us" class="btn purple1 resume-download" target="_blank" rel="noopener noreferrer" data-cta="Book a call">
-            Book a call
-          </a>
-      </p>
-    </div>
-
-  </section>
-
-
-  <!-- BLOG ARTICLES -->
-
-  <section class="blog-section">
-
-    <div class="container">
-      <div class="blog-section-heading">
-
-        <h2>
-          Blog Articles
-        </h2>
-
-        <p>
-          Explore my latest thoughts, experiences, and practical
-          digital marketing advice.
-        </p>
-
-      </div>
-
-
-      <div class="blog-grid">
-
-        <!-- BLOG ARTICLE 9 -->
-
-        <article class="blog-card">
-
-          <a
-            class="blog-image"
-            href="blog/what-marketing-tasks-can-a-small-business-outsource.html"
-            aria-label="Read article"
-          >
-
-            <img
-              src="assets/blog/what-marketing-tasks-can-a-small-business-outsource.svg"
-              alt=""
-            >
-
-          </a>
-
-          <div class="blog-content">
-
-            <p class="blog-category">
-              DIGITAL MARKETING
-            </p>
-
-            <h3>
-              <a href="blog/what-marketing-tasks-can-a-small-business-outsource.html">
-                What Marketing Tasks Can a Small Business Outsource?
-              </a>
-            </h3>
-
-            <p class="blog-excerpt">
-A practical guide to outsourcing recurring marketing tasks and deciding what to keep in-house
-            </p>
-            <p class="blog-category">
-              PERSONAL BLOG
-            </p>
-            <div class="blog-meta">
-
-              <span>
-                Published by:<br> <strong>Kevin Arevalo</strong><br>October 03, 2026
-              </span>
-
-              <a
-                href="blog/what-marketing-tasks-can-a-small-business-outsource.html"
-                class="blog-read-more"
-              >
-                Read Article →
-              </a>
-
-            </div>
-
-          </div>
-
-        </article>
-
-
-        <!-- BLOG ARTICLE 8 -->
-
-        <article class="blog-card">
-
-          <a
-            class="blog-image"
-            href="blog/virtual-marketing-assistant.html"
-            aria-label="Read article"
-          >
-
-            <img
-              src="assets/blog/virtual-marketing-assistant.svg"
-              alt=""
-            >
-
-          </a>
-
-          <div class="blog-content">
-
-            <p class="blog-category">
-              DIGITAL MARKETING
-            </p>
-
-            <h3>
-              <a href="blog/virtual-marketing-assistant.html">
-                What Does a Virtual Marketing Assistant Do? A Guide for Businesses
-              </a>
-            </h3>
-
-            <p class="blog-excerpt">
-What marketing VAs do, what tasks you can delegate, and how they can support an existing marketing team
-            </p>
-            <p class="blog-category">
-              PERSONAL BLOG
-            </p>
-            <div class="blog-meta">
-
-              <span>
-                Published by:<br> <strong>Kevin Arevalo</strong><br>September 24, 2026
-              </span>
-
-              <a
-                href="blog/virtual-marketing-assistant.html"
-                class="blog-read-more"
-              >
-                Read Article →
-              </a>
-
-            </div>
-
-          </div>
-
-        </article>
-
-
-
-        <!-- BLOG ARTICLE 7 -->
-
-        <article class="blog-card">
-
-          <a
-            class="blog-image"
-            href="blog/the-chapters-of-life.html"
-            aria-label="Read article"
-          >
-
-            <img
-              src="assets/blog/the-chapters-of-life.svg"
-              alt=""
-            >
-
-          </a>
-
-          <div class="blog-content">
-
-            <p class="blog-category">
-              PERSONAL GROWTH & FAITH
-            </p>
-
-            <h3>
-              <a href="blog/the-chapters-of-life.html">
-                The Chapters of Life
-              </a>
-            </h3>
-
-            <p class="blog-excerpt">A personal reflection on childhood, growth, challenges, and faith</p>
-
-            <p class="blog-category">
-              PERSONAL BLOG
-            </p>
-            <div class="blog-meta">
-
-              <span>
-                Published by:<br> <strong>Kevin Arevalo</strong><br>August 04, 2026
-              </span>
-
-              <a
-                href="blog/the-chapters-of-life.html"
-                class="blog-read-more"
-              >
-                Read Article →
-              </a>
-
-            </div>
-
-          </div>
-
-        </article>
-
-
-        <!-- BLOG ARTICLE 6 -->
-
-        <article class="blog-card">
-
-          <a
-            class="blog-image"
-            href="blog/the-role-of-graphic-design-in-business.html"
-            aria-label="Read article"
-          >
-
-            <img
-              src="assets/blog/the-role-of-graphic-design-in-business.svg"
-              alt=""
-            >
-
-          </a>
-
-          <div class="blog-content">
-
-            <p class="blog-category">
-              GRAPHIC DESIGN & BUSINESS
-            </p>
-
-            <h3>
-              <a href="blog/the-role-of-graphic-design-in-business.html">
-                The Role of Graphic Design in Business
-              </a>
-            </h3>
-
-            <p class="blog-excerpt">How effective graphic design can help businesses stand out, connect with customers, and grow </p>
-            <p class="blog-category">
-              PERSONAL BLOG
-            </p>
-
-            <div class="blog-meta">
-
-              <span>
-                Published by:<br> <strong>Kevin Arevalo</strong><br>February 20, 2026
-              </span>
-
-              <a
-                href="blog/the-role-of-graphic-design-in-business.html"
-                class="blog-read-more"
-              >
-                Read Article →
-              </a>
-
-            </div>
-
-          </div>
-
-        </article>
-
-
-        <!-- BLOG ARTICLE 5 -->
-
-        <article class="blog-card">
-
-          <a
-            class="blog-image"
-            href="blog/how-quality-content-can-drive-your-business-success.html"
-            aria-label="Read article"
-          >
-
-            <img
-              src="assets/blog/how-quality-content-can-drive-your-business-success.svg"
-              alt=""
-            >
-
-          </a>
-
-          <div class="blog-content">
-
-            <p class="blog-category">
-              CONTENT MARKETING
-            </p>
-
-            <h3>
-              <a href="blog/how-quality-content-can-drive-your-business-success.html">
-                How Quality Content Can Drive Your Business Success
-              </a>
-            </h3>
-
-            <p class="blog-excerpt">How effective content writing can help businesses stand out, connect with customers, and grow</p>
-            <p class="blog-category">
-              PERSONAL BLOG
-            </p>
-
-            <div class="blog-meta">
-
-              <span>
-                Published by:<br> <strong>Kevin Arevalo</strong><br>February 13, 2026
-              </span>
-
-              <a
-                href="blog/how-quality-content-can-drive-your-business-success.html"
-                class="blog-read-more"
-              >
-                Read Article →
-              </a>
-
-            </div>
-
-          </div>
-
-        </article>
-
-
-        <!-- BLOG ARTICLE 4 -->
-
-        <article class="blog-card">
-
-          <a
-            class="blog-image"
-            href="blog/drive-business-growth-with-social-media-management.html"
-            aria-label="Read article"
-          >
-
-            <img
-              src="assets/blog/drive-business-growth-with-social-media-management.svg"
-              alt=""
-            >
-
-          </a>
-
-          <div class="blog-content">
-
-            <p class="blog-category">
-              SOCIAL MEDIA MARKETING
-            </p>
-
-            <h3>
-              <a href="blog/drive-business-growth-with-social-media-management.html">
-                Drive Business Growth with Social Media Management
-              </a>
-            </h3>
-
-            <p class="blog-excerpt">
-How professional social media management can help businesses save time, reach more customers, generate leads, and grow
-            </p>
-            <p class="blog-category">
-              PERSONAL BLOG
-            </p>
-
-            <div class="blog-meta">
-
-              <span>
-                Published by:<br> <strong>Kevin Arevalo</strong><br>January 14, 2026
-              </span>
-
-              <a
-                href="blog/drive-business-growth-with-social-media-management.html"
-                class="blog-read-more"
-              >
-                Read Article →
-              </a>
-
-            </div>
-
-          </div>
-
-        </article>
-
-        <!-- BLOG ARTICLE 3 -->
-
-        <article class="blog-card">
-
-          <a
-            class="blog-image"
-            href="blog/small-medium-sized-businesses-need-a-dedicated-email-manager.html"
-            aria-label="Read article"
-          >
-
-            <img
-              src="assets/blog/small-medium-sized-businesses-need-a-dedicated-email-manager.svg"
-              alt=""
-            >
-
-          </a>
-
-          <div class="blog-content">
-
-            <p class="blog-category">
-              EMAIL MANAGEMENT
-            </p>
-
-            <h3>
-              <a href="blog/small-medium-sized-businesses-need-a-dedicated-email-manager.html">
-                Why Small-Medium-Sized Businesses Need a Dedicated Email Manager
-              </a>
-            </h3>
-
-            <p class="blog-excerpt">
-How dedicated email management can help businesses save time, improve communication, increase productivity, and operate more efficiently
-            </p>
-            <p class="blog-category">
-              Personal Blog
-            </p>
-
-            <div class="blog-meta">
-
-              <span>
-                Published by:<br> <strong>Kevin Arevalo</strong><br>December 25, 2026
-              </span>
-
-
-              <a
-                href="blog/small-medium-sized-businesses-need-a-dedicated-email-manager.html"
-                class="blog-read-more"
-              >
-                Read Article →
-              </a>
-
-            </div>
-          </div>
-
-        </article>
-
-        <!-- BLOG ARTICLE 2 -->
-
-        <article class="blog-card">
-
-          <a
-            class="blog-image"
-            href="blog/security-vs-compliance-key-differences-for-healthcare.html"
-            aria-label="Read article"
-          >
-
-            <img
-              src="assets/blog/security-vs-compliance-key-differences-for-healthcare.webp"
-              alt=""
-            >
-
-          </a>
-
-          <div class="blog-content">
-
-            <p class="blog-category">
-              CYBERSECURITY & COMPLIANCE
-            </p>
-
-            <h3>
-              <a href="blog/security-vs-compliance-key-differences-for-healthcare.html">
-                Security vs. Compliance: Key Differences for Healthcare
-              </a>
-            </h3>
-
-            <p class="blog-excerpt">
-Understanding the difference between healthcare IT security and compliance, the challenges of balancing both, and how an MSP can help
-            </p>
-            <p class="blog-category">
-              COMPANY BLOG: BlackPoint IT Services
-            </p>
-
-            <div class="blog-meta">
-
-              <span>
-                Published by:<br> <strong>Kevin Arevalo</strong><br>March 17, 2025
-              </span>
-
-
-              <a
-                href="blog/security-vs-compliance-key-differences-for-healthcare.html"
-                class="blog-read-more"
-              >
-                Read Article →
-              </a>
-
-            </div>
-          </div>
-
-        </article>
-
-
-        <!-- BLOG ARTICLE 1 -->
-
-        <article class="blog-card">
-
-          <a
-            class="blog-image"
-            href="blog/the-importance-of-it-strategies-for-small-businesses.html"
-            aria-label="Read article"
-          >
-
-            <img
-              src="assets/blog/the-importance-of-it-strategies-for-small-businesses.webp"
-              alt=""
-            >
-
-          </a>
-
-          <div class="blog-content">
-
-            <p class="blog-category">
-              IT STRATEGY & MANAGEMENT
-            </p>
-
-            <h3>
-              <a href="blog/the-importance-of-it-strategies-for-small-businesses.html">
-                The Importance of IT Strategies for Small Businesses
-              </a>
-            </h3>
-
-            <p class="blog-excerpt">
-How a strategic approach to technology can improve productivity, security, efficiency, and long-term business growth
-            </p>
-            <p class="blog-category">
-              COMPANY BLOG: BlackPoint IT Services
-            </p>
-
-            <div class="blog-meta">
-
-              <span>
-                Published by:<br> <strong>Kevin Arevalo</strong><br>March 18, 2026
-              </span>
-
-
-              <a
-                href="blog/security-vs-compliance-key-differences-for-healthcare.html"
-                class="blog-read-more"
-              >
-                Read Article →
-              </a>
-
-            </div>
-          </div>
-
-        </article>
-
-
-
-
-
-
-      </div>
-
-    </div>
-
-  </section>
-
-
-  <!-- BLOG CTA -->
-
-  <section class="blog-cta">
-
-    <div class="container">
-
-      <h2>
-        Let's Talk About Digital Marketing
-      </h2>
-
-      <p>
-        Need help with content, SEO, lead generation, email marketing,
-        or your online presence?
-      </p>
-
-      <a
-        class="btn purple"
-        href="mailto:kevinarevalofreelanceph@gmail.com?subject=I%20would%20like%20to%20know%20more%20about%20your%20services&body=Hi%20Kevin%2C%0A%0AI%20am interested in your services.%20Can%20you%20please%20get%20back%20to%20me%2C%20and%20let%27s%20talk%20about%20it.%0A%0AThank%20you%21"
-        target="_blank"
-        rel="noopener noreferrer"
-      >
-        Contact Me
+      <a href="#top">
+        Back to top ↑
       </a>
 
     </div>
 
-  </section>
-
-</main>
+  </footer>
 
 
-<!-- FOOTER -->
 
-<footer class="footer">
-
-  <div class="container">
-
-    © 2026 kevinarevalo. All rights reserved.
-
-  </div>
-
-</footer>
-
-
-<script src="script.js"></script>
+  <!-- =====================================================
+       JAVASCRIPT
+       ===================================================== -->
+  <script src="blog-page.js" defer></script>
 
 </body>
 </html>
