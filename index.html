@@ -1,6 +1,9 @@
-<!doctype html>
+
+<!DOCTYPE html>
 <html lang="en">
+
 <head>
+
 <!-- Google Tag Manager -->
 <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
 new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
@@ -19,409 +22,1105 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     gtag('config', 'G-B9ND5P4EDS');
   </script>
 
+  <!-- =====================================================
+       1. DOCUMENT METADATA
+       ===================================================== -->
 
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#172033">
+
+  <meta
+    name="description"
+    content="Kevin Arevalo — Digital Marketing Specialist helping businesses bring their marketing ideas to life through thoughtful strategy and consistent execution."
+  >
 
   <title>Kevin Arevalo | Digital Marketing Specialist</title>
-  <meta name="description" content="Kevin Arevalo is a Digital Marketing Specialist providing SEO, content marketing, social media, email marketing, lead generation, graphic design, and LinkedIn advertising support.">
 
-<link rel="icon" type="image/png" href="assets/favicon-o.png">
+
+  <!-- =====================================================
+       2. GOOGLE FONTS
+       ===================================================== -->
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link
+    href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  >
+
+
+  <!-- =====================================================
+       3. STYLESHEET
+       ===================================================== -->
 
   <link rel="stylesheet" href="styles.css">
-  <link rel="stylesheet" href="homepage-warm.css">
-    <link rel="stylesheet" href="projects.css">
+
+<!-- FAVICON -->
+<link rel="icon" type="image/png" href="assets/favicon-o.png">
+<link rel="apple-touch-icon" href="assets/favicon-o.png">
+
 </head>
 
+
 <body>
-	<!-- Google Tag Manager (noscript) -->
-<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-WZJMSVTK"
-height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
-<!-- End Google Tag Manager (noscript) -->
 
-<header class="site-header">
-  <div class="container">
-    <nav class="nav" aria-label="Primary navigation">
-       <a class="brand" href="index.html" aria-label="Kevin Arevalo">
-        <img src="assets/favicon-w.png" alt="Kevin Arevalo">
-      </a>
-      <a href="index.html" >Home</a>
-      <a href="#services">Services</a>
-      <a href="#about">About</a>
-      <a href="blog.html">Blog</a>
+  <!-- =====================================================
+       5. SCROLL PROGRESS INDICATOR
+       ===================================================== -->
 
-      <div class="nav-dropdown">
-        <a href="#" class="nav-dropdown-toggle">Projects</a>
+  <div class="scroll-progress" aria-hidden="true">
+    <span id="scrollProgress"></span>
+  </div>
 
-        <div class="dropdown-menu">
-          <a href="blackpoint-it.html" class="project-box blackpoint-it-box">BlackPoint IT</a>
-          <a href="digital-dealer.html" class="project-box digital-dealer-box">Digital Dealer</a>
-<!-- Temporarily Hidden
-          <a href="modern-day-marine.html">Modern Day Marine</a>
--->
-        </div>
-      </div>
 
-	  <a href="resume.html">Resume</a>
+  <!-- =====================================================
+       6. HEADER & MAIN NAVIGATION
+       ===================================================== -->
 
-<div class="socials" aria-label="Social links">
-  <a href="https://www.linkedin.com/in/kevin-arevalo-44ba21239/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
-    <img src="assets/LinkedIn_Icon.svg" alt="">
-  </a>
-</div>
+  <header class="site-header" id="top">
+
+    <div class="nav-wrap">
+
+<a class="brand" href="index.html" aria-label="Kevin Arevalo home">
+  <img src="assets/favicon-o.png" alt="Kevin Arevalo — Digital Marketing"> 
+</a>
+
+      <!-- Mobile Navigation Toggle -->
 
       <button
-        class="mobile-toggle"
+        class="menu-toggle"
+        id="menuToggle"
         type="button"
-        aria-label="Open menu"
-        aria-expanded="false">
-        ☰
+        aria-label="Open navigation"
+        aria-expanded="false"
+        aria-controls="primaryNav"
+      >
+        <span></span>
+        <span></span>
       </button>
 
-    </nav>
-  </div>
-</header>
+
+      <!-- Main Navigation -->
+
+      <nav
+        class="primary-nav"
+        id="primaryNav"
+        aria-label="Main navigation"
+      >
+
+        <a href="#about">About</a>
+
+        <a href="#services">What I do</a>
+
+        <a href="blog.html">Blogs</a>
+
+        <a href="#work">Selected work</a>
+
+        <a href="resume.html">My resume</a>
 
 
-<main>
+        <!-- Projects Dropdown -->
 
-  <!-- HERO SECTION -->
-<section class="hero" id="home">
-  <div class="container hero-grid">
+        <div class="nav-dropdown">
 
-    <div>
+          <button
+            class="nav-dropdown-toggle"
+            type="button"
+            aria-expanded="false"
+            aria-controls="projectDropdown"
+          >
+            Projects
+            <span class="dropdown-arrow">▾</span>
+          </button>
 
-      <div class="welcome-text" aria-label="Welcome to my page">
-        <h1><span>WELCOME</span>
-        <span>TO</span>
-        <span>MY</span>
-        <span>PAGE!</span></h1>
+          <div
+            class="nav-dropdown-menu"
+            id="projectDropdown"
+          >
+            <a href="blackpoint-it.html">BlackPoint IT</a>
+            <a href="digital-dealer.html">Digital Dealer</a>
+          </div>
+
+        </div>
+
+
+        <!-- Navigation CTA -->
+
+        <a class="nav-cta" href="#contact">
+          Let's talk
+          <span>↗</span>
+        </a>
+
+      </nav>
+
+    </div>
+
+  </header>
+
+
+  <!-- =====================================================
+       7. MAIN CONTENT
+       ===================================================== -->
+
+  <main>
+
+
+    <!-- =====================================================
+         7.1 HERO SECTION
+         ===================================================== -->
+
+    <section class="hero section-shell">
+
+      <div class="hero-grid">
+
+        <!-- Hero Text -->
+
+        <div class="hero-copy reveal">
+
+          <div class="eyebrow">
+            <span class="eyebrow-dot"></span>
+            Independent digital marketing support
+          </div>
+
+          <p class="hero-kicker">
+            STRATEGY, CONTENT & EXECUTION
+          </p>
+
+          <h1>
+            Good ideas deserve <em>great</em> execution.
+          </h1>
+
+          <p class="hero-intro">
+            I’m Kevin — a digital marketing specialist helping businesses
+            turn scattered marketing tasks into clear, consistent action.
+          </p>
+
+          <div class="hero-actions">
+
+            <a
+              class="button button-primary"
+              href="#work"
+              data-cta="Explore selected work"
+            >
+              Explore my work
+              <span>↗</span>
+            </a>
+
+            <a class="text-link" href="#contact">
+              Have a project in mind?
+              <span>→</span>
+            </a>
+
+          </div>
+
+          <div class="hero-note">
+            <span class="note-line"></span>
+            <span>Thoughtful marketing. Reliable execution.</span>
+          </div>
+
+        </div>
+
+
+        <!-- Hero Visual -->
+
+        <div class="hero-visual reveal">
+
+          <div class="visual-orbit orbit-one"></div>
+          <div class="visual-orbit orbit-two"></div>
+
+          <div class="visual-card main-visual-card">
+
+            <div class="visual-card-top">
+              <span>THE BIG PICTURE</span>
+              <span class="tiny-cross">✳</span>
+            </div>
+
+            <div class="visual-headline">
+              Make your<br>
+              <span>marketing</span><br>
+              move.
+            </div>
+
+            <div class="visual-bottom">
+              <span>PLAN WITH PURPOSE</span>
+              <span class="visual-arrow">↗</span>
+            </div>
+
+          </div>
+
+          <div class="floating-chip chip-one">
+            <span class="chip-icon">✳</span>
+            Strategy
+          </div>
+
+          <div class="floating-chip chip-two">
+            <span class="chip-icon">↗</span>
+            Consistency
+          </div>
+
+          <div class="visual-index">
+            01 <i></i> 04
+          </div>
+
+        </div>
+
       </div>
 
-      <h1>KEVIN Y. AREVALO</h1>
-      <h3>DIGITAL MARKETING SPECIALIST</h3>
+
+      <!-- Hero Footer -->
+
+      <div class="hero-bottom">
+
+        <span>
+          BASED IN THE PHILIPPINES · WORKING WITH AMBITIOUS TEAMS
+        </span>
+
+        <a
+          href="#about"
+          aria-label="Scroll to about section"
+          class="scroll-cue"
+        >
+          SCROLL TO EXPLORE
+          <span>↓</span>
+        </a>
+
+      </div>
+
+    </section>
+
+
+    <!-- =====================================================
+         7.2 INTRODUCTION BAND
+         ===================================================== -->
+
+    <section class="intro-band">
+
+      <div class="section-shell intro-band-inner">
+
+        <p>
+          Marketing isn't just about having ideas.
+        </p>
+
+        <p class="band-emphasis">
+          It's about making them happen<span>.</span>
+        </p>
+
+      </div>
+
+    </section>
+
+
+    <!-- =====================================================
+         7.3 ABOUT SECTION
+         ===================================================== -->
+
+    <section
+      class="section section-about section-shell"
+      id="about"
+    >
+
+      <div class="section-label reveal">
+        <span>01 / A LITTLE ABOUT ME</span>
+        <span class="label-rule"></span>
+      </div>
+
+
+      <div class="about-grid">
+
+        <!-- About Heading -->
+
+        <div class="about-heading reveal">
+
+          <p class="overline">
+            THE PERSON BEHIND THE WORK
+          </p>
+
+          <h2>
+            Bringing clarity to the <em>busywork</em> of marketing.
+          </h2>
+
+        </div>
+
+
+        <!-- About Description -->
+
+        <div class="about-copy reveal">
+
+          <p class="large-copy">
+            I help businesses stay visible, organized, and moving forward
+            with practical digital marketing support.
+          </p>
+
+          <p>
+            From content and campaigns to email marketing, website updates,
+            and day-to-day execution, I enjoy turning plans into work that
+            gets done. My focus is on thoughtful details, clear communication,
+            and dependable follow-through.
+          </p>
+
+          <a
+            class="text-link dark-link"
+            href="#contact"
+          >
+            Let's make something work
+            <span>→</span>
+          </a>
+
+        </div>
+
+      </div>
+
+
+      <!-- Capabilities -->
+
+      <div class="capability-strip reveal">
+
+        <div>
+          <strong>01</strong>
+          <span>Plan with<br>purpose</span>
+        </div>
+
+        <div>
+          <strong>02</strong>
+          <span>Create with<br>clarity</span>
+        </div>
+
+        <div>
+          <strong>03</strong>
+          <span>Execute with<br>consistency</span>
+        </div>
+
+        <div>
+          <strong>04</strong>
+          <span>Improve with<br>intention</span>
+        </div>
+
+      </div>
+
+    </section>
+
+
+    <!-- =====================================================
+         7.4 SERVICES SECTION
+         ===================================================== -->
+
+    <section
+      class="section services-section"
+      id="services"
+    >
+
+      <div class="section-shell">
+
+        <div class="section-label light-label reveal">
+          <span>02 / WHAT I DO</span>
+          <span class="label-rule"></span>
+        </div>
+
+
+        <!-- Services Heading -->
+
+        <div class="services-heading reveal">
+
+          <div>
+
+            <p class="overline">
+              PRACTICAL SUPPORT, BUILT AROUND YOUR GOALS
+            </p>
+
+            <h2>
+              Good marketing<br>
+              needs <em>good follow-through.</em>
+            </h2>
+
+          </div>
+
+          <p class="services-intro">
+            Flexible support across the moving parts of digital marketing —
+            so your ideas don't stay stuck on the to-do list.
+          </p>
+
+        </div>
+
+
+        <!-- Service Cards -->
+
+        <div class="service-grid">
+
+
+          <!-- Service 1 -->
+
+          <article class="service-card reveal">
+
+            <div class="service-number">01</div>
+
+            <div class="service-icon">✳</div>
+
+            <h3>Content & social media</h3>
+
+            <p>
+              Content planning, writing, publishing support, and consistent
+              brand communication across digital channels.
+            </p>
+
+            <div class="service-tags">
+              <span>Content planning</span>
+              <span>Social media</span>
+              <span>Copywriting</span>
+            </div>
+
+            <span class="card-corner">↗</span>
+
+          </article>
+
+
+          <!-- Service 2 -->
+
+          <article class="service-card reveal">
+
+            <div class="service-number">02</div>
+
+            <div class="service-icon">↗</div>
+
+            <h3>Email marketing</h3>
+
+            <p>
+              Campaign execution, audience organization, automation support,
+              and deliverability-focused email operations.
+            </p>
+
+            <div class="service-tags">
+              <span>Campaigns</span>
+              <span>Automation</span>
+              <span>Deliverability</span>
+            </div>
+
+            <span class="card-corner">↗</span>
+
+          </article>
+
+
+          <!-- Service 3 -->
+
+          <article class="service-card reveal">
+
+            <div class="service-number">03</div>
+
+            <div class="service-icon">⌘</div>
+
+            <h3>Website & digital support</h3>
+
+            <p>
+              Website content updates, WordPress publishing, quality checks,
+              and the practical tasks that keep your digital presence current.
+            </p>
+
+            <div class="service-tags">
+              <span>WordPress</span>
+              <span>Website content</span>
+              <span>QA</span>
+            </div>
+
+            <span class="card-corner">↗</span>
+
+          </article>
+
+
+          <!-- Service 4 -->
+
+          <article class="service-card reveal">
+
+            <div class="service-number">04</div>
+
+            <div class="service-icon">◎</div>
+
+            <h3>Marketing coordination</h3>
+
+            <p>
+              Organizing campaign details, supporting promotions, tracking
+              tasks, and helping marketing activity stay on schedule.
+            </p>
+
+            <div class="service-tags">
+              <span>Campaign support</span>
+              <span>Coordination</span>
+              <span>Reporting</span>
+            </div>
+
+            <span class="card-corner">↗</span>
+
+          </article>
+
+        </div>
+
+
+        <!-- Services Footer -->
+
+        <p class="services-footnote">
+          Need a combination of these?
+
+          <a href="#contact">
+            Tell me what you're working on
+            <span>→</span>
+          </a>
+        </p>
+
+      </div>
+
+    </section>
+
+
+    <!-- =====================================================
+         7.5 SELECTED WORK / PROJECTS SECTION
+         ===================================================== -->
+
+    <section
+      class="section work-section section-shell"
+      id="work"
+    >
+
+      <div class="section-label reveal">
+        <span>03 / SELECTED WORK</span>
+        <span class="label-rule"></span>
+      </div>
+
+
+      <!-- Work Heading -->
+
+      <div class="work-heading reveal">
+
+        <div>
+
+          <p class="overline">
+            A FEW PROJECTS & EXPERIENCES
+          </p>
+
+          <h2>
+            Work with a <em>purpose.</em>
+          </h2>
+
+        </div>
+
+        <p>
+          Explore selected projects and areas of experience. More details
+          can be added as each case study is ready to share.
+        </p>
+
+      </div>
+
+
+      <!-- Project Filters -->
+
+      <div
+        class="work-filters reveal"
+        role="group"
+        aria-label="Filter projects"
+      >
+
+        <button
+          class="filter-btn active"
+          data-filter="all"
+          aria-pressed="true"
+        >
+          All work
+          <span>03</span>
+        </button>
+
+        <button
+          class="filter-btn"
+          data-filter="technology"
+          aria-pressed="false"
+        >
+          Technology
+        </button>
+
+        <button
+          class="filter-btn"
+          data-filter="automotive"
+          aria-pressed="false"
+        >
+          Automotive
+        </button>
+
+        <button
+          class="filter-btn"
+          data-filter="events"
+          aria-pressed="false"
+        >
+          Events
+        </button>
+
+      </div>
+
+
+      <!-- Project Cards -->
+
+      <div class="project-grid">
+
+
+        <!-- Project 1: BlackPoint IT -->
+
+        <article
+          class="project-card project-dark reveal"
+          data-category="technology"
+        >
+
+          <div class="project-art art-tech">
+
+            <div class="art-grid"></div>
+
+            <span class="art-label">
+              DIGITAL / TECHNOLOGY
+            </span>
+
+            <div class="art-letters">
+              B<span>.</span>
+            </div>
+
+            <div class="art-caption">
+              Ideas into<br>
+              digital impact.
+            </div>
+
+          </div>
+
+          <div class="project-info">
+
+            <div>
+              <span class="project-type">TECHNOLOGY</span>
+              <h3>BlackPoint IT</h3>
+            </div>
+
+            <span class="project-arrow">↗</span>
+
+          </div>
+
+        </article>
+
+
+        <!-- Project 2: Digital Dealer -->
+
+        <article
+          class="project-card project-cream reveal"
+          data-category="automotive"
+        >
+
+          <div class="project-art art-auto">
+
+            <span class="art-label">
+              AUTOMOTIVE / DIGITAL
+            </span>
+
+            <div class="auto-circle"></div>
+
+            <div class="auto-word">
+              DRIVE<br>
+              <i>FORWARD</i>
+            </div>
+
+            <span class="auto-small">
+              DIGITAL DEALER
+            </span>
+
+          </div>
+
+          <div class="project-info">
+
+            <div>
+              <span class="project-type">AUTOMOTIVE</span>
+              <h3>Digital Dealer</h3>
+            </div>
+
+            <span class="project-arrow">↗</span>
+
+          </div>
+
+        </article>
+
+
+        <!-- Project 3: Modern Day Marine -->
+
+        <article
+          class="project-card project-teal reveal"
+          data-category="events"
+        >
+
+          <div class="project-art art-event">
+
+            <span class="art-label">
+              EVENTS / INDUSTRY
+            </span>
+
+            <div class="event-sun"></div>
+
+            <div class="event-type">
+              MODERN<br>
+              DAY<br>
+              <b>MARINE</b>
+            </div>
+
+            <span class="event-year">
+              EVENT MARKETING
+            </span>
+
+          </div>
+
+          <div class="project-info">
+
+            <div>
+              <span class="project-type">EVENTS</span>
+              <h3>Modern Day Marine</h3>
+            </div>
+
+            <span class="project-arrow">↗</span>
+
+          </div>
+
+        </article>
+
+      </div>
+
+
+      <!-- Work Disclaimer -->
+
+      <p class="work-note">
+        Project names are shown as portfolio highlights. Detailed case
+        studies can be linked here when you're ready to publish them.
+      </p>
+
+    </section>
+
+
+    <!-- =====================================================
+         7.6 MY APPROACH / PROCESS SECTION
+         ===================================================== -->
+
+    <section class="section process-section">
+
+      <div class="section-shell">
+
+        <div class="section-label light-label reveal">
+          <span>04 / MY APPROACH</span>
+          <span class="label-rule"></span>
+        </div>
+
+
+        <div class="process-layout">
+
+
+          <!-- Process Heading -->
+
+          <div class="process-title reveal">
+
+            <p class="overline">
+              SIMPLE, STRUCTURED, HUMAN
+            </p>
+
+            <h2>
+              Less chaos.<br>
+              <em>More momentum.</em>
+            </h2>
+
+            <p>
+              Good collaboration starts with understanding what matters,
+              then building a realistic path to get it done.
+            </p>
+
+          </div>
+
+
+          <!-- Process Steps -->
+
+          <div class="process-list">
+
+
+            <!-- Step 1 -->
+
+            <article class="process-item reveal">
+
+              <span>01</span>
+
+              <div>
+                <h3>Understand the goal</h3>
+
+                <p>
+                  Get clear on the audience, priorities, expectations,
+                  and what success should look like.
+                </p>
+              </div>
+
+              <b>+</b>
+
+            </article>
+
+
+            <!-- Step 2 -->
+
+            <article class="process-item reveal">
+
+              <span>02</span>
+
+              <div>
+                <h3>Build a workable plan</h3>
+
+                <p>
+                  Break the work into practical steps, timelines,
+                  and deliverables that make sense.
+                </p>
+              </div>
+
+              <b>+</b>
+
+            </article>
+
+
+            <!-- Step 3 -->
+
+            <article class="process-item reveal">
+
+              <span>03</span>
+
+              <div>
+                <h3>Get it moving</h3>
+
+                <p>
+                  Coordinate the details, execute the work,
+                  and keep communication clear along the way.
+                </p>
+              </div>
+
+              <b>+</b>
+
+            </article>
+
+
+            <!-- Step 4 -->
+
+            <article class="process-item reveal">
+
+              <span>04</span>
+
+              <div>
+                <h3>Review and refine</h3>
+
+                <p>
+                  Check what is working, identify what needs attention,
+                  and improve the next round.
+                </p>
+              </div>
+
+              <b>+</b>
+
+            </article>
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </section>
+
+
+    <!-- =====================================================
+         7.7 CONTACT SECTION
+         ===================================================== -->
+
+    <section
+      class="contact-section"
+      id="contact"
+    >
+
+      <div class="section-shell contact-inner">
+
+
+        <!-- Contact Introduction -->
+
+        <div class="contact-left reveal">
+
+          <p class="overline">
+            HAVE SOMETHING IN MIND?
+          </p>
+
+          <h2>
+            Let's make your next move <em>count.</em>
+          </h2>
+
+          <p>
+            Tell me a little about your business, project, or the marketing
+            tasks you'd like support with.
+          </p>
+
+          <a
+            class="contact-email"
+            href="mailto:kevin.arevaloph@gmail.com"
+            data-cta="Email Kevin"
+          >
+            kevin.arevaloph@gmail.com
+            <span>↗</span>
+          </a>
+
+        </div>
+
+
+        <!-- Contact Form -->
+
+        <form
+          class="contact-form reveal"
+          id="contactForm"
+        >
+
+          <div class="form-heading">
+            <span>START A CONVERSATION</span>
+            <span class="form-star">✳</span>
+          </div>
+
+
+          <!-- Name -->
+
+          <label for="name">Your name</label>
+
+          <input
+            id="name"
+            name="name"
+            type="text"
+            placeholder="Name"
+            required
+          >
+
+
+          <!-- Email -->
+
+          <label for="email">Email address</label>
+
+          <input
+            id="email"
+            name="email"
+            type="email"
+            placeholder="you@company.com"
+            required
+          >
+
+
+          <!-- Area of Interest -->
+
+          <label for="interest">
+            What do you need help with?
+          </label>
+
+          <select
+            id="interest"
+            name="interest"
+            required
+          >
+            <option value="" disabled selected>
+              Select an area
+            </option>
+
+            <option>Content & social media</option>
+            <option>Email marketing</option>
+            <option>Website & digital support</option>
+            <option>Marketing coordination</option>
+            <option>Something else</option>
+          </select>
+
+
+          <!-- Project Message -->
+
+          <label for="message">
+            A little about your project
+          </label>
+
+          <textarea
+            id="message"
+            name="message"
+            rows="3"
+            placeholder="Tell me what you're working on..."
+            required
+          ></textarea>
+
+
+          <!-- Submit -->
+
+          <button
+            class="button button-primary form-submit"
+            type="submit"
+          >
+            Prepare email
+            <span>↗</span>
+          </button>
+
+          <p class="form-note">
+            This opens your email app with your message ready to send.
+          </p>
+
+          <p
+            class="form-status"
+            id="formStatus"
+            role="status"
+            aria-live="polite"
+          ></p>
+
+        </form>
+
+      </div>
+
+    </section>
+
+  </main>
+
+
+  <!-- =====================================================
+       8. FOOTER
+       ===================================================== -->
+
+  <footer class="site-footer">
+
+    <div class="section-shell footer-top">
+
+      <!-- Footer Brand -->
+
+<a class="brand" href="index.html" aria-label="Kevin Arevalo home">
+  <img src="assets/favicon-o.png" alt="Kevin Arevalo — Digital Marketing"> 
+</a>
+
 
       <p>
-        I help businesses build their online presence through practical
-        digital marketing, content, and lead generation. 
+        Clear thinking. Consistent doing.
       </p>
 
 
-      <a class="btn purple"
-        href="https://kevinarevaloph.github.io/contact-us/contact-us" target="_blank" rel="noopener noreferrer"
-        data-cta="Book a call">
-        Book a call
+      <a href="#top" class="back-top">
+        BACK TO TOP ↑
       </a>
-      &nbsp; 
-      <a class="btn purple" href="projects.html">View my projects<br></a>
-
-<p>
-<br>
-  Explore a practical, conversion-focused <strong>Sales Funnel Design</strong>
-  <br>
-  that turns leads into paying customers and helps grow your business. 
-</p>
-<p>
-  <a class="btn purple" href="sales-funnel-design.html">Check out here ▶️</a>
-</p>
-
 
     </div>
 
-      <img
-        class="hero-art"
-        src="assets/kevin-arevalo-profile.png"
-        alt="Digital marketing illustration">
+
+    <!-- Footer Copyright -->
+
+    <div class="section-shell footer-bottom">
+
+      <span>
+        © <span id="year"></span> Kevin Arevalo. All rights reserved.
+      </span>
+
+      <span>
+        BUILT WITH PURPOSE
+        <b>✳</b>
+      </span>
 
     </div>
 
-  </section>
+  </footer>
 
 
-  <!-- WHAT I OFFER -->
-  <section class="offer" aria-labelledby="offer-title">
-    <div class="container">
+  <!-- =====================================================
+       9. JAVASCRIPT
+       ===================================================== -->
 
-      <h2 id="offer-title">What I Offer</h2>
-
-      <div class="offer-grid">
-
-        <article class="offer-card">
-          <img class="icon" src="assets/building.svg" alt="">
-          <h3>Digital Marketing</h3>
-          <p>
-            I help businesses build their online presence through content,
-            social media, email marketing, SEO, and digital campaigns.
-          </p>
-        </article>
-
-        <article class="offer-card">
-          <img class="icon" src="assets/shopping-bag.svg" alt="">
-          <h3>Website Management</h3>
-          <p>
-            I manage and update WordPress websites, create website content,
-            and make basic HTML/CSS edits to keep pages clear, accurate,
-            and user-friendly.
-          </p>
-        </article>
-
-        <article class="offer-card">
-          <img class="icon" src="assets/blog.svg" alt="">
-          <h3>SEO &amp; Content</h3>
-          <p>
-            I create SEO-friendly website content and blog posts designed
-            to improve search visibility, provide value to readers, and
-            support business goals.
-          </p>
-        </article>
-
-        <article class="offer-card">
-          <img class="icon" src="assets/portfolio.svg" alt="">
-          <h3>Lead Generation</h3>
-          <p>
-            I support lead generation through research, prospecting,
-            email campaigns, LinkedIn marketing, and lead management
-            to help businesses reach the right audience.
-          </p>
-        </article>
-
-      </div>
-    </div>
-  </section>
-
-
-  <!-- SERVICES SECTION -->
-  <section class="section" id="services">
-    <div class="container">
-
-      <h2>My Services</h2>
-<a
-  class="btn purple"
-  href="virtual-assistant.html"
-  target="_blank"
-  rel="noopener noreferrer"
-  data-cta="See how I can help you ▶️"
->
-  See how I can help you ▶️
-</a>
-
-      <div class="services-grid">
-
-        <article class="service-card">
-          <img src="assets/seo-content-marketing.svg" alt="">
-          <h3>SEO &amp; Content Marketing</h3>
-          <p>
-            I create SEO-friendly website and blog content that helps
-            businesses improve their online visibility and connect
-            with the right audience.
-          </p>
-        </article>
-
-        <article class="service-card">
-          <img src="assets/social-media-marketing.svg" alt="">
-          <h3>Social Media Marketing</h3>
-          <p>
-            I create and manage social media content that keeps brands
-            active, consistent, and connected with their audience.
-          </p>
-        </article>
-
-        <article class="service-card">
-          <img src="assets/email-lead-generation.svg" alt="">
-          <h3>Email &amp; Lead Generation</h3>
-          <p>
-            I support email campaigns and lead generation through audience
-            research, prospecting, campaign management, and lead nurturing.
-          </p>
-        </article>
-
-        <article class="service-card">
-          <img src="assets/graphic-design.svg" alt="">
-          <h3>Graphic Design</h3>
-          <p>
-            I create marketing graphics for social media, email campaigns,
-            websites, brochures, and other promotional materials using
-            tools like Canva, Photoshop, Illustrator, and Figma.
-          </p>
-        </article>
-
-        <article class="service-card">
-          <img src="assets/linkedin-ppc-advertising.svg" alt="">
-          <h3>LinkedIn PPC Advertising</h3>
-          <p>
-            I help businesses reach the right B2B audience through LinkedIn
-            paid advertising, including audience targeting, ad setup,
-            campaign management, and performance tracking.
-          </p>
-        </article>
-
-        <article class="service-card">
-          <img src="assets/marketing-research.svg" alt="">
-          <h3>Marketing Research</h3>
-          <p>
-            I research companies, industries, and potential customers
-            to help businesses find the right prospects and make informed
-            marketing decisions.
-          </p>
-        </article>
-
-      </div>
-    </div>
-  </section>
-
-
-  <!-- ABOUT SECTION -->
-
-<!--  Temporarily Hidden <section class="section about" id="about"> -->
-
-<section class="certificates-section"  id="about">
-
-    <div class="container about-grid">
-
-      <div class="about-copy">
-        <h2>Helping Businesses Grow Online</h2>
-
-        <p>
-          I’m a digital marketing specialist with experience in SEO,
-          content, social media, email marketing, lead generation,
-          graphic design, and LinkedIn advertising.
-        </p>
-
-        <p>
-          I help businesses build their online presence through clear
-          content, engaging campaigns, and practical marketing strategies.
-          I also manage websites, create marketing materials, and track
-          campaign results to help improve performance.
-	  <br>
-<p><strong>Want to know how I can help? &nbsp;<strong>
-
-
-<a
-  class="btn purple1"
-  href="virtual-assistant.html"
-  target="_blank"
-  rel="noopener noreferrer"
-  data-cta="Check the services I offer"
->
-  Check the services I offer 
-</a>
-
-</p>
-
-        </p>
-      </div>
-
-      <img
-        class="about-img"
-        src="assets/helping-businesses-grow-online.svg"
-        alt="">
-
-    </div>
-  </section>
-
-
-  <!-- OBJECTIVE SECTION -->
-  <section class="objective" id="objectives">
-    <div class="container">
-
-      <img
-        class="avatar"
-        src="assets/turning -ideas-into-better-marketing.svg"
-        alt="">
-
-      <p class="quote">
-        “I help businesses improve their online presence through SEO,
-        content, social media, email marketing, graphic design, lead
-        generation, and LinkedIn advertising. My goal is simple: create
-        clear, useful, and engaging marketing that helps businesses
-        reach the right audience.”
-      </p>
-
-      <div class="kevin">
-        Turning Ideas Into Better Marketing
-      </div>
-
-    </div>
-  </section>
-
-
-  <!-- WHY CHOOSE ME SECTION -->
-  <section class="section" id="whyus">
-    <div class="container">
-
-      <h2>Why Choose Me</h2>
-
-      <div class="why-grid">
-
-        <article class="why-card">
-          <img class="icon" src="assets/passionate.svg" alt="">
-          <h3>Passionate</h3>
-          <p>
-            I enjoy creating content and marketing campaigns that help
-            businesses reach the right audience and grow online.
-          </p>
-        </article>
-
-        <article class="why-card">
-          <img class="icon" src="assets/professional.svg" alt="">
-          <h3>Professional</h3>
-          <p>
-            I have hands-on experience in SEO, social media, email marketing,
-            content creation, websites, lead generation, and digital marketing.
-          </p>
-        </article>
-
-        <article class="why-card">
-          <img class="icon" src="assets/support.svg" alt="">
-          <h3>Reliable Support</h3>
-          <p>
-            I can help with everyday marketing tasks, manage campaigns,
-            create content, and keep projects organized and on track.
-          </p>
-        </article>
-
-      </div>
-    </div>
-  </section>
-
-
-  <!-- CONTACT SECTION -->
-
-  <!--  <section class="contact" id="contact"> [Temporarily hidden] -->
-  <section class="home-footer" id="contact">
-    <div class="container">
-
-      <h1>Grow Your Business Online</h1>
-      <center>
-      <p>
-        Get the digital marketing support you need to build your online presence.
-      </p>
-      </center>
-
-<a
-  class="btn purple1"
-  href="mailto:kevinarevalofreelanceph@gmail.com?subject=I%20would%20like%20to%20know%20more%20about%20your%20services&body=Hi%20Kevin%2C%0A%0AI%20am%20interested%20in%20your%20services.%20Can%20you%20please%20get%20back%20to%20me,%20and%20let%27s%20talk%20about%20it.%0A%0AThank%20you%21"
-  target="_blank"
-  rel="noopener noreferrer"
-  data-cta="Contact Me"
->
-  Contact Me
-</a>
-
-
-    </div>
-  </section>
-</main>
-
-<!-- FOOTER -->
-<footer class="footer">
-  <div class="container">
-    © 2026 kevinarevalo. All rights reserved.
-  </div>
-</footer>
-
-
-<script src="script.js"></script>
+  <script src="script.js"></script>
 
 </body>
 </html>
