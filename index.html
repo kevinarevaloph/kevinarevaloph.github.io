@@ -966,38 +966,103 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 
         <!-- Contact Form -->
 
-    <!-- HUBSPOT BOOKING SECTION -->
+        <form
+          class="contact-form reveal"
+          id="contactForm"
+        >
 
-    <section class="contact-booking">
-
-      <div class="contact-container" id="book">
-
-        <span class="contact-label">
-          LET'S SCHEDULE A CONVERSATION
-        </span>
-
-        <h2>Book a Meeting With Me</h2>
-
-        <p>
-          Have a project in mind or want to discuss your marketing needs?
-          Schedule a meeting at a time that works best for you.
-        </p>
-
-        <div class="booking-calendar-wrapper">
-
-          <!-- Original working HubSpot container -->
-
-          <div
-            class="meetings-iframe-container"
-            data-src="https://meetings-na2.hubspot.com/kevinarevalofreelanceph?embed=true">
+          <div class="form-heading">
+            <span>START A CONVERSATION</span>
+            <span class="form-star">✳</span>
           </div>
 
-        </div>
 
-      </div>
+          <!-- Name -->
 
-    </section>
+          <label for="name">Your name</label>
 
+          <input
+            id="name"
+            name="name"
+            type="text"
+            placeholder="Name"
+            required
+          >
+
+
+          <!-- Email -->
+
+          <label for="email">Email address</label>
+
+          <input
+            id="email"
+            name="email"
+            type="email"
+            placeholder="you@company.com"
+            required
+          >
+
+
+          <!-- Area of Interest -->
+
+          <label for="interest">
+            What do you need help with?
+          </label>
+
+          <select
+            id="interest"
+            name="interest"
+            required
+          >
+            <option value="" disabled selected>
+              Select an area
+            </option>
+
+            <option>Content & social media</option>
+            <option>Email marketing</option>
+            <option>Website & digital support</option>
+            <option>Marketing coordination</option>
+            <option>Something else</option>
+          </select>
+
+
+          <!-- Project Message -->
+
+          <label for="message">
+            A little about your project
+          </label>
+
+          <textarea
+            id="message"
+            name="message"
+            rows="3"
+            placeholder="Tell me what you're working on..."
+            required
+          ></textarea>
+
+
+          <!-- Submit -->
+
+          <button
+            class="button button-primary form-submit"
+            type="submit"
+          >
+            Prepare email
+            <span>↗</span>
+          </button>
+
+          <p class="form-note">
+            This opens your email app with your message ready to send.
+          </p>
+
+          <p
+            class="form-status"
+            id="formStatus"
+            role="status"
+            aria-live="polite"
+          ></p>
+
+        </form>
 
       </div>
 
