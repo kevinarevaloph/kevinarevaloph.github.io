@@ -1,295 +1,1218 @@
+
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
+  <!-- =====================================================
+       BASIC PAGE SETTINGS
+       ===================================================== -->
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="theme-color" content="#172033">
-  <meta name="description" content="Selected BlackPoint IT marketing projects supported by Kevin Arevalo, including landing pages, brochures, infographics, and case studies.">
+
+  <meta
+    name="description"
+    content="Selected BlackPoint IT marketing projects supported by Kevin Arevalo, including landing pages, brochures, infographics, and case studies."
+  >
+
   <title>BlackPoint IT | Selected Marketing Work — Kevin Arevalo</title>
+
+  <!-- FAVICON -->
   <link rel="icon" type="image/png" href="assets/favicon-o.png">
+
+
+  <!-- =====================================================
+       GOOGLE FONTS
+       ===================================================== -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <!-- Keep these shared stylesheets if other pages on your site use them. The redesign stylesheet is loaded last. -->
+
+  <link
+    href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  >
+
+
+  <!-- =====================================================
+       STYLESHEETS
+       Keep shared stylesheets if other pages use them.
+       The redesign stylesheet is loaded last.
+       ===================================================== -->
   <link rel="stylesheet" href="styles.css">
   <link rel="stylesheet" href="blackpoint-it.css">
   <link rel="stylesheet" href="projects.css">
   <link rel="stylesheet" href="blackpoint-it-redesign.css">
-  <!-- Google Analytics 4 -->
+
+
+  <!-- =====================================================
+       GOOGLE ANALYTICS 4
+       ===================================================== -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-B9ND5P4EDS"></script>
+
   <script>
     window.dataLayer = window.dataLayer || [];
-    function gtag(){dataLayer.push(arguments);}
+
+    function gtag() {
+      dataLayer.push(arguments);
+    }
+
     gtag('js', new Date());
     gtag('config', 'G-B9ND5P4EDS');
   </script>
+
 </head>
+
+
 <body class="bp-page">
-  <div class="bp-progress" aria-hidden="true"><span id="bpProgress"></span></div>
 
-<header class="dd-header">
-  <div class="dd-container">
-    <nav class="dd-nav" aria-label="Primary navigation">
+  <!-- =====================================================
+       READING PROGRESS BAR
+       ===================================================== -->
+  <div class="bp-progress" aria-hidden="true">
+    <span id="bpProgress"></span>
+  </div>
 
-      <a class="dd-brand" href="index.html" aria-label="Kevin Arevalo home">
-        <img src="assets/favicon-w.png" alt="">
-      </a>
 
-      <button
-        class="dd-menu-toggle"
-        id="ddMenuToggle"
-        type="button"
-        aria-label="Open navigation"
-        aria-expanded="false"
-        aria-controls="ddNavLinks"
-      >
-        <span></span>
-        <span></span>
-        <span></span>
-      </button>
+  <!-- =====================================================
+       HEADER / PRIMARY NAVIGATION
+       ===================================================== -->
+  <header class="dd-header">
+    <div class="dd-container">
 
-      <div class="dd-nav-links" id="ddNavLinks">
-        <a href="index.html">Home</a>
-        <a href="index.html#services">Services</a>
-        <a href="index.html#about">About</a>
-        <a href="blog.html">Blog</a>
+      <nav class="dd-nav" aria-label="Primary navigation">
 
-        <div class="dd-dropdown">
-          <button
-            class="dd-dropdown-toggle"
-            type="button"
-            aria-expanded="false"
-            aria-controls="ddProjectMenu"
-          >
-            Projects <span aria-hidden="true">▾</span>
-          </button>
+        <!-- BRAND LOGO -->
+        <a
+          class="dd-brand"
+          href="index.html"
+          aria-label="Kevin Arevalo home"
+        >
+          <img src="assets/favicon-w.png" alt="">
+        </a>
 
-          <div class="dd-dropdown-menu" id="ddProjectMenu">
-            <a href="blackpoint-it.html" aria-current="page">
-              BlackPoint IT
-            </a>
-            <a href="digital-dealer.html">
-              Digital Dealer
-            </a>
+
+        <!-- MOBILE MENU TOGGLE -->
+        <button
+          class="dd-menu-toggle"
+          id="ddMenuToggle"
+          type="button"
+          aria-label="Open navigation"
+          aria-expanded="false"
+          aria-controls="ddNavLinks"
+        >
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+
+
+        <!-- NAVIGATION LINKS -->
+        <div class="dd-nav-links" id="ddNavLinks">
+
+          <a href="index.html">Home</a>
+          <a href="index.html#services">Services</a>
+          <a href="index.html#about">About</a>
+          <a href="blog.html">Blog</a>
+
+
+          <!-- PROJECTS DROPDOWN -->
+          <div class="dd-dropdown">
+
+            <button
+              class="dd-dropdown-toggle"
+              type="button"
+              aria-expanded="false"
+              aria-controls="ddProjectMenu"
+            >
+              Projects <span aria-hidden="true">▾</span>
+            </button>
+
+            <div class="dd-dropdown-menu" id="ddProjectMenu">
+
+              <a href="blackpoint-it.html" aria-current="page">
+                BlackPoint IT
+              </a>
+
+              <a href="digital-dealer.html">
+                Digital Dealer
+              </a>
+
+            </div>
           </div>
+
+
+          <a href="resume.html">Resume</a>
+
+
+          <!-- CONTACT CTA -->
+          <a
+            class="dd-contact"
+            href="mailto:kevinarevalofreelanceph@gmail.com?subject=I%20would%20like%20to%20know%20more%20about%20your%20services&body=Hi%20Kevin%2C%0A%0AI%20am%20interested%20in%20your%20services.%20Can%20you%20please%20get%20back%20to%20me%2C%20and%20let%27s%20talk%20about%20it.%0A%0AThank%20you%21"
+            data-cta="Contact Me"
+          >
+            Contact Me <span aria-hidden="true">↗</span>
+          </a>
+
+
+          <!-- LINKEDIN -->
+          <a
+            class="dd-social"
+            href="https://www.linkedin.com/in/kevin-arevalo-44ba21239/"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="LinkedIn"
+          >
+            <img src="assets/LinkedIn_Icon.svg" alt="">
+          </a>
+
         </div>
 
-        <a href="resume.html">Resume</a>
+      </nav>
+    </div>
+  </header>
 
-        <a
-          class="dd-contact"
-          href="mailto:kevinarevalofreelanceph@gmail.com?subject=I%20would%20like%20to%20know%20more%20about%20your%20services&body=Hi%20Kevin%2C%0A%0AI%20am%20interested%20in%20your%20services.%20Can%20you%20please%20get%20back%20to%20me%2C%20and%20let%27s%20talk%20about%20it.%0A%0AThank%20you%21"
-          data-cta="Contact Me"
-        >
-          Contact Me <span aria-hidden="true">↗</span>
-        </a>
 
-        <a
-          class="dd-social"
-          href="https://www.linkedin.com/in/kevin-arevalo-44ba21239/"
-          target="_blank"
-          rel="noopener noreferrer"
-          aria-label="LinkedIn"
-        >
-          <img src="assets/LinkedIn_Icon.svg" alt="">
-        </a>
-      </div>
-
-    </nav>
-  </div>
-</header>
+  <!-- =====================================================
+       MAIN CONTENT
+       ===================================================== -->
   <main>
+
+
+    <!-- ===================================================
+         HERO SECTION
+         =================================================== -->
     <section class="bp-hero" id="top">
+
       <div class="bp-container">
+
         <div class="bp-hero-grid">
+
+          <!-- HERO TEXT -->
           <div class="bp-hero-copy bp-reveal">
-            <p class="bp-eyebrow"><span></span> PROJECT / MARKETING PORTFOLIO</p>
+
+            <p class="bp-eyebrow">
+              <span></span> PROJECT / MARKETING PORTFOLIO
+            </p>
+
             <p class="bp-kicker">SELECTED CLIENT WORK</p>
+
             <h1>BlackPoint <em>IT.</em></h1>
-            <p class="bp-hero-intro">Marketing materials and digital content created and supported during my time as a Marketing Assistant with BlackPoint IT.</p>
+
+            <p class="bp-hero-intro">
+              Marketing materials and digital content created and supported during my time as a Marketing Assistant with BlackPoint IT.
+            </p>
+
             <div class="bp-hero-actions">
-              <a class="bp-button" href="#project-work">Explore the work <span>↘</span></a>
-              <a class="bp-text-link" href="projects.html">Back to all projects <span>→</span></a>
+
+              <a class="bp-button" href="#project-work">
+                Explore the work <span>↘</span>
+              </a>
+
+              <a class="bp-text-link" href="projects.html">
+                Back to all projects <span>→</span>
+              </a>
+
             </div>
-            <div class="bp-hero-meta"><span>01 / FEATURED PROJECT</span><span>MARKETING SUPPORT · DIGITAL CONTENT</span></div>
+
+            <div class="bp-hero-meta">
+              <span>01 / FEATURED PROJECT</span>
+              <span>MARKETING SUPPORT · DIGITAL CONTENT</span>
+            </div>
+
           </div>
+
+
+          <!-- HERO VISUAL -->
           <div class="bp-hero-art bp-reveal">
+
             <div class="bp-orbit bp-orbit-a"></div>
             <div class="bp-orbit bp-orbit-b"></div>
+
             <div class="bp-logo-panel">
+
               <span class="bp-panel-label">PROJECT FEATURE</span>
-              <img src="assets/blackpoint-it/bp-logo-black.svg" alt="BlackPoint IT logo" class="bp-client-logo">
-              <div class="bp-panel-bottom"><span>MARKETING MATERIALS</span><span>↗</span></div>
+
+              <img
+                src="assets/blackpoint-it/bp-logo-black.svg"
+                alt="BlackPoint IT logo"
+                class="bp-client-logo"
+              >
+
+              <div class="bp-panel-bottom">
+                <span>MARKETING MATERIALS</span>
+                <span>↗</span>
+              </div>
+
             </div>
-            <div class="bp-float-note note-a">Campaign assets <b>✳</b></div>
-            <div class="bp-float-note note-b"><b>04</b> content categories</div>
+
+            <div class="bp-float-note note-a">
+              Campaign assets <b>✳</b>
+            </div>
+
+            <div class="bp-float-note note-b">
+              <b>04</b> content categories
+            </div>
+
           </div>
+
         </div>
-        <div class="bp-hero-foot"><span>LANDING PAGES · BROCHURES · INFOGRAPHICS · CASE STUDIES</span><a href="#overview">SCROLL TO EXPLORE <b>↓</b></a></div>
+
+
+        <!-- HERO FOOTER -->
+        <div class="bp-hero-foot">
+
+          <span>
+            LANDING PAGES · BROCHURES · INFOGRAPHICS · CASE STUDIES
+          </span>
+
+          <a href="#overview">
+            SCROLL TO EXPLORE <b>↓</b>
+          </a>
+
+        </div>
+
       </div>
     </section>
 
+
+    <!-- ===================================================
+         PROJECT OVERVIEW
+         =================================================== -->
     <section class="bp-overview bp-section" id="overview">
+
       <div class="bp-container">
-        <div class="bp-section-index bp-reveal"><span>01 / PROJECT OVERVIEW</span><i></i></div>
+
+        <div class="bp-section-index bp-reveal">
+          <span>01 / PROJECT OVERVIEW</span>
+          <i></i>
+        </div>
+
+
         <div class="bp-overview-grid">
+
+          <!-- OVERVIEW HEADING -->
           <div class="bp-reveal">
+
             <p class="bp-overline">THE WORK IN CONTEXT</p>
-            <h2>Supporting BlackPoint IT's <em>marketing activities.</em></h2>
+
+            <h2>
+              Supporting BlackPoint IT's <em>marketing activities.</em>
+            </h2>
+
           </div>
+
+
+          <!-- OVERVIEW DESCRIPTION -->
           <div class="bp-overview-copy bp-reveal">
-            <p class="bp-lead">During my time as a Marketing Assistant with BlackPoint IT, I supported a range of marketing activities and digital content projects.</p>
-            <p>My work included creating and supporting landing pages, brochures, infographics, and email marketing materials used to communicate products, services, campaigns, and other marketing initiatives.</p>
-            <p>This page presents selected examples of the work I contributed to during that time.</p>
+
+            <p class="bp-lead">
+              During my time as a Marketing Assistant with BlackPoint IT, I supported a range of marketing activities and digital content projects.
+            </p>
+
+            <p>
+              My work included creating and supporting landing pages, brochures, infographics, and email marketing materials used to communicate products, services, campaigns, and other marketing initiatives.
+            </p>
+
+            <p>
+              This page presents selected examples of the work I contributed to during that time.
+            </p>
+
           </div>
+
         </div>
+
+
+        <!-- CATEGORY NAVIGATION -->
         <div class="bp-category-nav bp-reveal" aria-label="Jump to project categories">
-          <a href="#landing-pages"><b>01</b> Landing pages <span>↘</span></a>
-          <a href="#brochures"><b>02</b> Brochures <span>↘</span></a>
-          <a href="#infographics"><b>03</b> Infographics <span>↘</span></a>
-          <a href="#case-studies"><b>04</b> Case studies <span>↘</span></a>
+
+          <a href="#landing-pages">
+            <b>01</b> Landing pages <span>↘</span>
+          </a>
+
+          <a href="#brochures">
+            <b>02</b> Brochures <span>↘</span>
+          </a>
+
+          <a href="#infographics">
+            <b>03</b> Infographics <span>↘</span>
+          </a>
+
+          <a href="#case-studies">
+            <b>04</b> Case studies <span>↘</span>
+          </a>
+
         </div>
+
       </div>
     </section>
 
+
+    <!-- ===================================================
+         01 / LANDING PAGES
+         =================================================== -->
     <section class="bp-work-section" id="project-work">
+
       <div class="bp-container">
+
         <div class="bp-section-heading bp-reveal" id="landing-pages">
-          <div><p class="bp-overline">01 — LANDING PAGES</p><h2>Landing page design<br>&amp; <em>campaign support.</em></h2></div>
-          <p>Landing pages created to support BlackPoint IT's marketing campaigns, promotions, and lead-generation activities.</p>
+
+          <div>
+            <p class="bp-overline">01 — LANDING PAGES</p>
+
+            <h2>
+              Landing page design<br>
+              &amp; <em>campaign support.</em>
+            </h2>
+          </div>
+
+          <p>
+            Landing pages created to support BlackPoint IT's marketing campaigns, promotions, and lead-generation activities.
+          </p>
+
         </div>
+
+
+        <!-- LANDING PAGE PROJECT CARDS -->
         <div class="bp-card-grid">
+
+
+          <!-- PROJECT 01: BARRACUDA -->
           <article class="bp-work-card bp-reveal">
-            <div class="bp-pdf-preview"><iframe loading="lazy" src="assets/blackpoint-it/bp-lp-barracuda.pdf#view=FitH" title="Barracuda Landing Page PDF preview"></iframe><span>PDF / 01</span></div>
-            <div class="bp-card-body"><div class="bp-card-meta">LANDING PAGE</div><h3>Barracuda Landing Page</h3><p>Landing page created for a Barracuda marketing campaign, designed to present key information and encourage visitors to take action.</p><a class="bp-card-link" href="assets/blackpoint-it/bp-lp-barracuda.pdf" target="_blank" rel="noopener noreferrer">View landing page <span>↗</span></a></div>
+
+            <div class="bp-pdf-preview">
+
+              <iframe
+                loading="lazy"
+                src="assets/blackpoint-it/bp-lp-barracuda.pdf#view=FitH"
+                title="Barracuda Landing Page PDF preview"
+              ></iframe>
+
+              <span>PDF / 01</span>
+
+            </div>
+
+            <div class="bp-card-body">
+
+              <div class="bp-card-meta">LANDING PAGE</div>
+
+              <h3>Barracuda Landing Page</h3>
+
+              <p>
+                Landing page created for a Barracuda marketing campaign, designed to present key information and encourage visitors to take action.
+              </p>
+
+              <a
+                class="bp-card-link"
+                href="assets/blackpoint-it/bp-lp-barracuda.pdf"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                View landing page <span>↗</span>
+              </a>
+
+            </div>
           </article>
+
+
+          <!-- PROJECT 02: CONTACT CENTER -->
           <article class="bp-work-card bp-reveal">
-            <div class="bp-pdf-preview"><iframe loading="lazy" src="assets/blackpoint-it/bp-lp-contact-center.pdf#view=FitH" title="Contact Center Landing Page PDF preview"></iframe><span>PDF / 02</span></div>
-            <div class="bp-card-body"><div class="bp-card-meta">LANDING PAGE</div><h3>Contact Center Landing Page</h3><p>Landing page created to support a Contact Center marketing campaign, highlighting key solutions and guiding visitors toward taking the next step.</p><a class="bp-card-link" href="assets/blackpoint-it/bp-lp-contact-center.pdf" target="_blank" rel="noopener noreferrer">View landing page <span>↗</span></a></div>
+
+            <div class="bp-pdf-preview">
+
+              <iframe
+                loading="lazy"
+                src="assets/blackpoint-it/bp-lp-contact-center.pdf#view=FitH"
+                title="Contact Center Landing Page PDF preview"
+              ></iframe>
+
+              <span>PDF / 02</span>
+
+            </div>
+
+            <div class="bp-card-body">
+
+              <div class="bp-card-meta">LANDING PAGE</div>
+
+              <h3>Contact Center Landing Page</h3>
+
+              <p>
+                Landing page created to support a Contact Center marketing campaign, highlighting key solutions and guiding visitors toward taking the next step.
+              </p>
+
+              <a
+                class="bp-card-link"
+                href="assets/blackpoint-it/bp-lp-contact-center.pdf"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                View landing page <span>↗</span>
+              </a>
+
+            </div>
           </article>
+
+
+          <!-- PROJECT 03: HEALTHCARE -->
           <article class="bp-work-card bp-reveal">
-            <div class="bp-pdf-preview"><iframe loading="lazy" src="assets/blackpoint-it/bp-lp-health-care.pdf#view=FitH" title="Healthcare Landing Page PDF preview"></iframe><span>PDF / 03</span></div>
-            <div class="bp-card-body"><div class="bp-card-meta">LANDING PAGE</div><h3>Healthcare Landing Page</h3><p>A healthcare-focused campaign landing page designed to communicate relevant solutions, highlight key benefits, and connect visitors with useful information.</p><a class="bp-card-link" href="assets/blackpoint-it/bp-lp-health-care.pdf" target="_blank" rel="noopener noreferrer">View landing page <span>↗</span></a></div>
+
+            <div class="bp-pdf-preview">
+
+              <iframe
+                loading="lazy"
+                src="assets/blackpoint-it/bp-lp-health-care.pdf#view=FitH"
+                title="Healthcare Landing Page PDF preview"
+              ></iframe>
+
+              <span>PDF / 03</span>
+
+            </div>
+
+            <div class="bp-card-body">
+
+              <div class="bp-card-meta">LANDING PAGE</div>
+
+              <h3>Healthcare Landing Page</h3>
+
+              <p>
+                A healthcare-focused campaign landing page designed to communicate relevant solutions, highlight key benefits, and connect visitors with useful information.
+              </p>
+
+              <a
+                class="bp-card-link"
+                href="assets/blackpoint-it/bp-lp-health-care.pdf"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                View landing page <span>↗</span>
+              </a>
+
+            </div>
           </article>
+
+
+          <!-- PROJECT 04: SEATTLE -->
           <article class="bp-work-card bp-reveal">
-            <div class="bp-pdf-preview"><iframe loading="lazy" src="assets/blackpoint-it/bp-lp-location-seattle.pdf#view=FitH" title="Seattle Location Landing Page PDF preview"></iframe><span>PDF / 04</span></div>
-            <div class="bp-card-body"><div class="bp-card-meta">LANDING PAGE</div><h3>Seattle Location Landing Page</h3><p>A dedicated Seattle landing page campaign combining clear messaging and visual content for a focused local audience.</p><a class="bp-card-link" href="assets/blackpoint-it/bp-lp-location-seattle.pdf" target="_blank" rel="noopener noreferrer">View landing page <span>↗</span></a></div>
+
+            <div class="bp-pdf-preview">
+
+              <iframe
+                loading="lazy"
+                src="assets/blackpoint-it/bp-lp-location-seattle.pdf#view=FitH"
+                title="Seattle Location Landing Page PDF preview"
+              ></iframe>
+
+              <span>PDF / 04</span>
+
+            </div>
+
+            <div class="bp-card-body">
+
+              <div class="bp-card-meta">LANDING PAGE</div>
+
+              <h3>Seattle Location Landing Page</h3>
+
+              <p>
+                A dedicated Seattle landing page campaign combining clear messaging and visual content for a focused local audience.
+              </p>
+
+              <a
+                class="bp-card-link"
+                href="assets/blackpoint-it/bp-lp-location-seattle.pdf"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                View landing page <span>↗</span>
+              </a>
+
+            </div>
           </article>
+
+
+          <!-- PROJECT 05: VOIP -->
           <article class="bp-work-card bp-reveal">
-            <div class="bp-pdf-preview"><iframe loading="lazy" src="assets/blackpoint-it/bp-lp-location-voip.pdf#view=FitH" title="VoIP Location Landing Page PDF preview"></iframe><span>PDF / 05</span></div>
-            <div class="bp-card-body"><div class="bp-card-meta">LANDING PAGE</div><h3>VoIP Location Landing Page</h3><p>A targeted VoIP landing page campaign presenting business communication solutions and helping visitors explore options for their organization.</p><a class="bp-card-link" href="assets/blackpoint-it/bp-lp-location-voip.pdf" target="_blank" rel="noopener noreferrer">View landing page <span>↗</span></a></div>
+
+            <div class="bp-pdf-preview">
+
+              <iframe
+                loading="lazy"
+                src="assets/blackpoint-it/bp-lp-location-voip.pdf#view=FitH"
+                title="VoIP Location Landing Page PDF preview"
+              ></iframe>
+
+              <span>PDF / 05</span>
+
+            </div>
+
+            <div class="bp-card-body">
+
+              <div class="bp-card-meta">LANDING PAGE</div>
+
+              <h3>VoIP Location Landing Page</h3>
+
+              <p>
+                A targeted VoIP landing page campaign presenting business communication solutions and helping visitors explore options for their organization.
+              </p>
+
+              <a
+                class="bp-card-link"
+                href="assets/blackpoint-it/bp-lp-location-voip.pdf"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                View landing page <span>↗</span>
+              </a>
+
+            </div>
           </article>
+
         </div>
       </div>
     </section>
 
+
+    <!-- ===================================================
+         02 / BROCHURES
+         =================================================== -->
     <section class="bp-work-section bp-work-alt" id="brochures">
+
       <div class="bp-container">
+
         <div class="bp-section-heading bp-reveal">
-          <div><p class="bp-overline">02 — BROCHURES</p><h2>Brochures &amp; <em>marketing materials.</em></h2></div>
-          <p>Marketing materials designed to communicate information in a clear and professional format.</p>
+
+          <div>
+            <p class="bp-overline">02 — BROCHURES</p>
+
+            <h2>
+              Brochures &amp; <em>marketing materials.</em>
+            </h2>
+          </div>
+
+          <p>
+            Marketing materials designed to communicate information in a clear and professional format.
+          </p>
+
         </div>
+
+
+        <!-- BROCHURE PROJECT CARDS -->
         <div class="bp-card-grid bp-card-grid-two">
+
+
+          <!-- PROJECT 01: INTERFACE EVENT V1 -->
           <article class="bp-work-card bp-reveal">
-            <div class="bp-pdf-preview"><iframe loading="lazy" src="assets/blackpoint-it/bp-br-interface-v1.pdf#view=FitH" title="Interface Event brochure version 1 PDF preview"></iframe><span>PDF / 01</span></div>
-            <div class="bp-card-body"><div class="bp-card-meta">BROCHURE / VERSION 01</div><h3>Interface Event v1</h3><p>A promotional event brochure created to showcase Interface's event details and offerings through engaging visuals, organized content, and clear messaging.</p><a class="bp-card-link" href="assets/blackpoint-it/bp-br-interface-v1.pdf" target="_blank" rel="noopener noreferrer">View brochure <span>↗</span></a></div>
+
+            <div class="bp-pdf-preview">
+
+              <iframe
+                loading="lazy"
+                src="assets/blackpoint-it/bp-br-interface-v1.pdf#view=FitH"
+                title="Interface Event brochure version 1 PDF preview"
+              ></iframe>
+
+              <span>PDF / 01</span>
+
+            </div>
+
+            <div class="bp-card-body">
+
+              <div class="bp-card-meta">BROCHURE / VERSION 01</div>
+
+              <h3>Interface Event v1</h3>
+
+              <p>
+                A promotional event brochure created to showcase Interface's event details and offerings through engaging visuals, organized content, and clear messaging.
+              </p>
+
+              <a
+                class="bp-card-link"
+                href="assets/blackpoint-it/bp-br-interface-v1.pdf"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                View brochure <span>↗</span>
+              </a>
+
+            </div>
           </article>
+
+
+          <!-- PROJECT 02: INTERFACE EVENT V2 -->
           <article class="bp-work-card bp-reveal">
-            <div class="bp-pdf-preview"><iframe loading="lazy" src="assets/blackpoint-it/bp-br-interface-v2.pdf#view=FitH" title="Interface Event brochure version 2 PDF preview"></iframe><span>PDF / 02</span></div>
-            <div class="bp-card-body"><div class="bp-card-meta">BROCHURE / VERSION 02</div><h3>Interface Event v2</h3><p>A second promotional brochure version presenting Interface's event details and offerings through engaging visuals, organized content, and clear messaging.</p><a class="bp-card-link" href="assets/blackpoint-it/bp-br-interface-v2.pdf" target="_blank" rel="noopener noreferrer">View brochure <span>↗</span></a></div>
+
+            <div class="bp-pdf-preview">
+
+              <iframe
+                loading="lazy"
+                src="assets/blackpoint-it/bp-br-interface-v2.pdf#view=FitH"
+                title="Interface Event brochure version 2 PDF preview"
+              ></iframe>
+
+              <span>PDF / 02</span>
+
+            </div>
+
+            <div class="bp-card-body">
+
+              <div class="bp-card-meta">BROCHURE / VERSION 02</div>
+
+              <h3>Interface Event v2</h3>
+
+              <p>
+                A second promotional brochure version presenting Interface's event details and offerings through engaging visuals, organized content, and clear messaging.
+              </p>
+
+              <a
+                class="bp-card-link"
+                href="assets/blackpoint-it/bp-br-interface-v2.pdf"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                View brochure <span>↗</span>
+              </a>
+
+            </div>
           </article>
+
         </div>
       </div>
     </section>
 
+
+    <!-- ===================================================
+         03 / INFOGRAPHICS
+         =================================================== -->
     <section class="bp-work-section" id="infographics">
+
       <div class="bp-container">
+
         <div class="bp-section-heading bp-reveal">
-          <div><p class="bp-overline">03 — INFOGRAPHICS</p><h2>Infographics &amp; <em>visual content.</em></h2></div>
-          <p>Visual content created to make marketing information easier to understand and communicate.</p>
+
+          <div>
+            <p class="bp-overline">03 — INFOGRAPHICS</p>
+
+            <h2>
+              Infographics &amp; <em>visual content.</em>
+            </h2>
+          </div>
+
+          <p>
+            Visual content created to make marketing information easier to understand and communicate.
+          </p>
+
         </div>
+
+
+        <!-- INFOGRAPHIC PROJECT CARDS -->
         <div class="bp-card-grid bp-card-grid-two">
+
+
+          <!-- PROJECT 01: IT ISSUES -->
           <article class="bp-work-card bp-reveal">
-            <div class="bp-pdf-preview"><iframe loading="lazy" src="assets/blackpoint-it/bp-Infog-10-most-annoying-it-issues.pdf#view=FitH" title="Ten most annoying IT-related issues infographic PDF preview"></iframe><span>PDF / 01</span></div>
-            <div class="bp-card-body"><div class="bp-card-meta">INFOGRAPHIC</div><h3>10 Most Annoying IT-Related Issues</h3><p>An infographic designed to highlight common IT-related issues faced by businesses, using engaging visuals and clear messaging to present challenges and relevant solutions.</p><a class="bp-card-link" href="assets/blackpoint-it/bp-Infog-10-most-annoying-it-issues.pdf" target="_blank" rel="noopener noreferrer">View infographic <span>↗</span></a></div>
+
+            <div class="bp-pdf-preview">
+
+              <iframe
+                loading="lazy"
+                src="assets/blackpoint-it/bp-Infog-10-most-annoying-it-issues.pdf#view=FitH"
+                title="Ten most annoying IT-related issues infographic PDF preview"
+              ></iframe>
+
+              <span>PDF / 01</span>
+
+            </div>
+
+            <div class="bp-card-body">
+
+              <div class="bp-card-meta">INFOGRAPHIC</div>
+
+              <h3>10 Most Annoying IT-Related Issues</h3>
+
+              <p>
+                An infographic designed to highlight common IT-related issues faced by businesses, using engaging visuals and clear messaging to present challenges and relevant solutions.
+              </p>
+
+              <a
+                class="bp-card-link"
+                href="assets/blackpoint-it/bp-Infog-10-most-annoying-it-issues.pdf"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                View infographic <span>↗</span>
+              </a>
+
+            </div>
           </article>
+
+
+          <!-- PROJECT 02: CLOUD COMPUTING -->
           <article class="bp-work-card bp-reveal">
-            <div class="bp-pdf-preview"><iframe loading="lazy" src="assets/blackpoint-it/bp-Infog-cloud-computing.pdf#view=FitH" title="Cloud computing infographic PDF preview"></iframe><span>PDF / 02</span></div>
-            <div class="bp-card-body"><div class="bp-card-meta">INFOGRAPHIC</div><h3>Cloud Computing for SMBs</h3><p>An infographic created to highlight the benefits and challenges of cloud computing for SMBs, using clear messaging and engaging visuals to explain how cloud technology can support businesses.</p><a class="bp-card-link" href="assets/blackpoint-it/bp-Infog-cloud-computing.pdf" target="_blank" rel="noopener noreferrer">View infographic <span>↗</span></a></div>
+
+            <div class="bp-pdf-preview">
+
+              <iframe
+                loading="lazy"
+                src="assets/blackpoint-it/bp-Infog-cloud-computing.pdf#view=FitH"
+                title="Cloud computing infographic PDF preview"
+              ></iframe>
+
+              <span>PDF / 02</span>
+
+            </div>
+
+            <div class="bp-card-body">
+
+              <div class="bp-card-meta">INFOGRAPHIC</div>
+
+              <h3>Cloud Computing for SMBs</h3>
+
+              <p>
+                An infographic created to highlight the benefits and challenges of cloud computing for SMBs, using clear messaging and engaging visuals to explain how cloud technology can support businesses.
+              </p>
+
+              <a
+                class="bp-card-link"
+                href="assets/blackpoint-it/bp-Infog-cloud-computing.pdf"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                View infographic <span>↗</span>
+              </a>
+
+            </div>
           </article>
+
         </div>
       </div>
     </section>
 
+
+    <!-- ===================================================
+         04 / CASE STUDIES
+         =================================================== -->
     <section class="bp-work-section bp-work-alt" id="case-studies">
+
       <div class="bp-container">
+
         <div class="bp-section-heading bp-reveal">
-          <div><p class="bp-overline">04 — CASE STUDIES</p><h2>Stories told through <em>results.</em></h2></div>
-          <p>Selected marketing case studies presenting project stories, solutions, and outcomes in a clear, visual format.</p>
+
+          <div>
+            <p class="bp-overline">04 — CASE STUDIES</p>
+
+            <h2>
+              Stories told through <em>results.</em>
+            </h2>
+          </div>
+
+          <p>
+            Selected marketing case studies presenting project stories, solutions, and outcomes in a clear, visual format.
+          </p>
+
         </div>
+
+
+        <!-- CASE STUDY PROJECT CARDS -->
         <div class="bp-card-grid">
+
+
+          <!-- PROJECT 01: MCCLONE -->
           <article class="bp-work-card bp-reveal">
-            <div class="bp-pdf-preview"><iframe loading="lazy" src="assets/blackpoint-it/bp-cs-mcclone.pdf#view=FitH" title="McClone case study PDF preview"></iframe><span>PDF / 01</span></div>
-            <div class="bp-card-body"><div class="bp-card-meta">CASE STUDY</div><h3>McClone</h3><p>A marketing case study created to highlight McClone's approach, key challenges, and results through a clear and visually engaging format.</p><a class="bp-card-link" href="assets/blackpoint-it/bp-cs-mcclone.pdf" target="_blank" rel="noopener noreferrer">Read case study <span>↗</span></a></div>
+
+            <div class="bp-pdf-preview">
+
+              <iframe
+                loading="lazy"
+                src="assets/blackpoint-it/bp-cs-mcclone.pdf#view=FitH"
+                title="McClone case study PDF preview"
+              ></iframe>
+
+              <span>PDF / 01</span>
+
+            </div>
+
+            <div class="bp-card-body">
+
+              <div class="bp-card-meta">CASE STUDY</div>
+
+              <h3>McClone</h3>
+
+              <p>
+                A marketing case study created to highlight McClone's approach, key challenges, and results through a clear and visually engaging format.
+              </p>
+
+              <a
+                class="bp-card-link"
+                href="assets/blackpoint-it/bp-cs-mcclone.pdf"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Read case study <span>↗</span>
+              </a>
+
+            </div>
           </article>
+
+
+          <!-- PROJECT 02: KLINE GALLAND -->
           <article class="bp-work-card bp-reveal">
-            <div class="bp-pdf-preview"><iframe loading="lazy" src="assets/blackpoint-it/bp-cs-kline-galland.pdf#view=FitH" title="Kline Galland case study PDF preview"></iframe><span>PDF / 02</span></div>
-            <div class="bp-card-body"><div class="bp-card-meta">CASE STUDY</div><h3>Kline Galland</h3><p>A case study presenting the project story and key information in a structured, visually engaging format.</p><a class="bp-card-link" href="assets/blackpoint-it/bp-cs-kline-galland.pdf" target="_blank" rel="noopener noreferrer">Read case study <span>↗</span></a></div>
+
+            <div class="bp-pdf-preview">
+
+              <iframe
+                loading="lazy"
+                src="assets/blackpoint-it/bp-cs-kline-galland.pdf#view=FitH"
+                title="Kline Galland case study PDF preview"
+              ></iframe>
+
+              <span>PDF / 02</span>
+
+            </div>
+
+            <div class="bp-card-body">
+
+              <div class="bp-card-meta">CASE STUDY</div>
+
+              <h3>Kline Galland</h3>
+
+              <p>
+                A case study presenting the project story and key information in a structured, visually engaging format.
+              </p>
+
+              <a
+                class="bp-card-link"
+                href="assets/blackpoint-it/bp-cs-kline-galland.pdf"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Read case study <span>↗</span>
+              </a>
+
+            </div>
           </article>
+
+
+          <!-- PROJECT 03: HELLY HANSEN -->
           <article class="bp-work-card bp-reveal">
-            <div class="bp-pdf-preview"><iframe loading="lazy" src="assets/blackpoint-it/bp-cs-helly-hansen.pdf#view=FitH" title="Helly Hansen case study PDF preview"></iframe><span>PDF / 03</span></div>
-            <div class="bp-card-body"><div class="bp-card-meta">CASE STUDY</div><h3>Helly Hansen</h3><p>A visually engaging case study developed to present project objectives, the strategic approach, and key results in an easy-to-follow format.</p><a class="bp-card-link" href="assets/blackpoint-it/bp-cs-helly-hansen.pdf" target="_blank" rel="noopener noreferrer">Read case study <span>↗</span></a></div>
+
+            <div class="bp-pdf-preview">
+
+              <iframe
+                loading="lazy"
+                src="assets/blackpoint-it/bp-cs-helly-hansen.pdf#view=FitH"
+                title="Helly Hansen case study PDF preview"
+              ></iframe>
+
+              <span>PDF / 03</span>
+
+            </div>
+
+            <div class="bp-card-body">
+
+              <div class="bp-card-meta">CASE STUDY</div>
+
+              <h3>Helly Hansen</h3>
+
+              <p>
+                A visually engaging case study developed to present project objectives, the strategic approach, and key results in an easy-to-follow format.
+              </p>
+
+              <a
+                class="bp-card-link"
+                href="assets/blackpoint-it/bp-cs-helly-hansen.pdf"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Read case study <span>↗</span>
+              </a>
+
+            </div>
           </article>
+
+
+          <!-- PROJECT 04: HARTUNG GLASS -->
           <article class="bp-work-card bp-reveal">
-            <div class="bp-pdf-preview"><iframe loading="lazy" src="assets/blackpoint-it/bp-cs-hartung-glass.pdf#view=FitH" title="Hartung Glass case study PDF preview"></iframe><span>PDF / 04</span></div>
-            <div class="bp-card-body"><div class="bp-card-meta">CASE STUDY</div><h3>Hartung Glass</h3><p>A marketing case study developed to showcase project objectives, the solution, and results in a clear and engaging format.</p><a class="bp-card-link" href="assets/blackpoint-it/bp-cs-hartung-glass.pdf" target="_blank" rel="noopener noreferrer">Read case study <span>↗</span></a></div>
+
+            <div class="bp-pdf-preview">
+
+              <iframe
+                loading="lazy"
+                src="assets/blackpoint-it/bp-cs-hartung-glass.pdf#view=FitH"
+                title="Hartung Glass case study PDF preview"
+              ></iframe>
+
+              <span>PDF / 04</span>
+
+            </div>
+
+            <div class="bp-card-body">
+
+              <div class="bp-card-meta">CASE STUDY</div>
+
+              <h3>Hartung Glass</h3>
+
+              <p>
+                A marketing case study developed to showcase project objectives, the solution, and results in a clear and engaging format.
+              </p>
+
+              <a
+                class="bp-card-link"
+                href="assets/blackpoint-it/bp-cs-hartung-glass.pdf"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Read case study <span>↗</span>
+              </a>
+
+            </div>
           </article>
+
+
+          <!-- PROJECT 05: BADER MARTIN V1 -->
           <article class="bp-work-card bp-reveal">
-            <div class="bp-pdf-preview"><iframe loading="lazy" src="assets/blackpoint-it/bp-cs-bader-martin-v1.pdf#view=FitH" title="Bader Martin case study version 1 PDF preview"></iframe><span>PDF / 05</span></div>
-            <div class="bp-card-body"><div class="bp-card-meta">CASE STUDY / VERSION 01</div><h3>Bader Martin v1</h3><p>A case study created to present Bader Martin's project story, key objectives, and outcomes through clear messaging and structured visuals.</p><a class="bp-card-link" href="assets/blackpoint-it/bp-cs-bader-martin-v1.pdf" target="_blank" rel="noopener noreferrer">Read case study <span>↗</span></a></div>
+
+            <div class="bp-pdf-preview">
+
+              <iframe
+                loading="lazy"
+                src="assets/blackpoint-it/bp-cs-bader-martin-v1.pdf#view=FitH"
+                title="Bader Martin case study version 1 PDF preview"
+              ></iframe>
+
+              <span>PDF / 05</span>
+
+            </div>
+
+            <div class="bp-card-body">
+
+              <div class="bp-card-meta">CASE STUDY / VERSION 01</div>
+
+              <h3>Bader Martin v1</h3>
+
+              <p>
+                A case study created to present Bader Martin's project story, key objectives, and outcomes through clear messaging and structured visuals.
+              </p>
+
+              <a
+                class="bp-card-link"
+                href="assets/blackpoint-it/bp-cs-bader-martin-v1.pdf"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Read case study <span>↗</span>
+              </a>
+
+            </div>
           </article>
+
+
+          <!-- PROJECT 06: BADER MARTIN V2 -->
           <article class="bp-work-card bp-reveal">
-            <div class="bp-pdf-preview"><iframe loading="lazy" src="assets/blackpoint-it/bp-cs-bader-martin-v2.pdf#view=FitH" title="Bader Martin case study version 2 PDF preview"></iframe><span>PDF / 06</span></div>
-            <div class="bp-card-body"><div class="bp-card-meta">CASE STUDY / VERSION 02</div><h3>Bader Martin v2</h3><p>A refined version of the Bader Martin case study, organizing key messaging, insights, and outcomes into an easy-to-follow visual story.</p><a class="bp-card-link" href="assets/blackpoint-it/bp-cs-bader-martin-v2.pdf" target="_blank" rel="noopener noreferrer">Read case study <span>↗</span></a></div>
+
+            <div class="bp-pdf-preview">
+
+              <iframe
+                loading="lazy"
+                src="assets/blackpoint-it/bp-cs-bader-martin-v2.pdf#view=FitH"
+                title="Bader Martin case study version 2 PDF preview"
+              ></iframe>
+
+              <span>PDF / 06</span>
+
+            </div>
+
+            <div class="bp-card-body">
+
+              <div class="bp-card-meta">CASE STUDY / VERSION 02</div>
+
+              <h3>Bader Martin v2</h3>
+
+              <p>
+                A refined version of the Bader Martin case study, organizing key messaging, insights, and outcomes into an easy-to-follow visual story.
+              </p>
+
+              <a
+                class="bp-card-link"
+                href="assets/blackpoint-it/bp-cs-bader-martin-v2.pdf"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Read case study <span>↗</span>
+              </a>
+
+            </div>
           </article>
+
         </div>
       </div>
     </section>
 
+
+    <!-- ===================================================
+         05 / MY CONTRIBUTION & SKILLS
+         =================================================== -->
     <section class="bp-skills">
+
       <div class="bp-container">
-        <div class="bp-section-index bp-light-index bp-reveal"><span>05 / MY CONTRIBUTION</span><i></i></div>
-        <div class="bp-skills-heading bp-reveal"><p class="bp-overline">TOOLS OF THE TRADE</p><h2>Skills used across<br>the <em>work.</em></h2></div>
-        <div class="bp-skills-grid">
-          <div class="bp-skill bp-reveal"><b>01</b><span>Landing Page Design</span></div>
-          <div class="bp-skill bp-reveal"><b>02</b><span>Graphic Design</span></div>
-          <div class="bp-skill bp-reveal"><b>03</b><span>Content Marketing</span></div>
-          <div class="bp-skill bp-reveal"><b>04</b><span>Email Marketing</span></div>
-          <div class="bp-skill bp-reveal"><b>05</b><span>Lead Generation</span></div>
-          <div class="bp-skill bp-reveal"><b>06</b><span>Marketing Support</span></div>
+
+        <div class="bp-section-index bp-light-index bp-reveal">
+          <span>05 / MY CONTRIBUTION</span>
+          <i></i>
         </div>
+
+
+        <!-- SKILLS HEADING -->
+        <div class="bp-skills-heading bp-reveal">
+
+          <p class="bp-overline">TOOLS OF THE TRADE</p>
+
+          <h2>
+            Skills used across<br>
+            the <em>work.</em>
+          </h2>
+
+        </div>
+
+
+        <!-- SKILLS GRID -->
+        <div class="bp-skills-grid">
+
+          <div class="bp-skill bp-reveal">
+            <b>01</b>
+            <span>Landing Page Design</span>
+          </div>
+
+          <div class="bp-skill bp-reveal">
+            <b>02</b>
+            <span>Graphic Design</span>
+          </div>
+
+          <div class="bp-skill bp-reveal">
+            <b>03</b>
+            <span>Content Marketing</span>
+          </div>
+
+          <div class="bp-skill bp-reveal">
+            <b>04</b>
+            <span>Email Marketing</span>
+          </div>
+
+          <div class="bp-skill bp-reveal">
+            <b>05</b>
+            <span>Lead Generation</span>
+          </div>
+
+          <div class="bp-skill bp-reveal">
+            <b>06</b>
+            <span>Marketing Support</span>
+          </div>
+
+        </div>
+
       </div>
     </section>
 
+
+    <!-- ===================================================
+         NEXT PROJECT / CONTACT CTA
+         =================================================== -->
     <section class="bp-next">
+
       <div class="bp-container bp-next-inner">
-        <div class="bp-reveal"><p class="bp-overline">MORE ABOUT MY WORK</p><h2>Have a project<br>in <em>mind?</em></h2></div>
-        <div class="bp-next-copy bp-reveal"><p>Explore more of my marketing work or get in touch to discuss how I can support your next project.</p><div><a class="bp-button" href="projects.html">Explore all projects <span>↗</span></a><a class="bp-next-link" href="mailto:kevinarevalofreelanceph@gmail.com" data-cta="Email Kevin from BlackPoint page">Contact me <span>→</span></a></div></div>
+
+        <!-- CTA HEADING -->
+        <div class="bp-reveal">
+
+          <p class="bp-overline">MORE ABOUT MY WORK</p>
+
+          <h2>
+            Have a project<br>
+            in <em>mind?</em>
+          </h2>
+
+        </div>
+
+
+        <!-- CTA DESCRIPTION & LINKS -->
+        <div class="bp-next-copy bp-reveal">
+
+          <p>
+            Explore more of my marketing work or get in touch to discuss how I can support your next project.
+          </p>
+
+          <div>
+
+            <a class="bp-button" href="projects.html">
+              Explore all projects <span>↗</span>
+            </a>
+
+            <a
+              class="bp-next-link"
+              href="mailto:kevinarevalofreelanceph@gmail.com"
+              data-cta="Email Kevin from BlackPoint page"
+            >
+              Contact me <span>→</span>
+            </a>
+
+          </div>
+
+        </div>
+
       </div>
     </section>
+
   </main>
 
+
+  <!-- =====================================================
+       FOOTER
+       ===================================================== -->
   <footer class="bp-footer">
+
     <div class="bp-container">
+
+      <!-- FOOTER TOP -->
       <div class="bp-footer-top">
-        <a class="bp-brand bp-footer-brand" href="index.html"><img src="assets/favicon-w.png" alt=""><span>Kevin Arevalo<small>Digital Marketing</small></span></a>
+
+        <a class="bp-brand bp-footer-brand" href="index.html">
+
+          <img src="assets/favicon-w.png" alt="">
+
+          <span>
+            Kevin Arevalo
+            <small>Digital Marketing</small>
+          </span>
+
+        </a>
+
         <p>Clear thinking. Consistent doing.</p>
-        <a class="bp-back-top" href="#top">BACK TO TOP ↑</a>
+
+        <a class="bp-back-top" href="#top">
+          BACK TO TOP ↑
+        </a>
+
       </div>
-      <div class="bp-footer-bottom"><span>© <span id="bpYear"></span> Kevin Arevalo. All rights reserved.</span><span>BUILT WITH PURPOSE <b>✳</b></span></div>
+
+
+      <!-- FOOTER BOTTOM -->
+      <div class="bp-footer-bottom">
+
+        <span>
+          © <span id="bpYear"></span> Kevin Arevalo. All rights reserved.
+        </span>
+
+        <span>
+          BUILT WITH PURPOSE <b>✳</b>
+        </span>
+
+      </div>
+
     </div>
   </footer>
 
-<script src="blackpoint-it-page.js" defer></script>
+
+  <!-- =====================================================
+       PAGE JAVASCRIPT
+       ===================================================== -->
+  <script src="blackpoint-it-page.js" defer></script>
+
 </body>
 </html>
