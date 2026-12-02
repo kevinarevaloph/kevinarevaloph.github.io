@@ -1,0 +1,1227 @@
+
+/* =========================================================
+   KEVIN AREVALO — EDITORIAL ARTICLE REDESIGN
+   Scoped to body.ka-article-page
+   ========================================================= */
+
+/* =========================================================
+   1. ROOT VARIABLES
+   ========================================================= */
+
+:root {
+  --ka-navy: #172033;
+  --ka-navy-2: #202c43;
+  --ka-orange: #f97316;
+  --ka-orange-dark: #ea580c;
+  --ka-cream: #f4f1e8;
+  --ka-paper: #fbfaf7;
+  --ka-ink: #20283a;
+  --ka-muted: #697184;
+  --ka-line: #e9e6df;
+}
+
+/* =========================================================
+   2. GLOBAL ARTICLE STYLES
+   ========================================================= */
+
+.ka-article-page {
+  margin: 0;
+  color: var(--ka-ink);
+  background: var(--ka-paper);
+  font-family: "Poppins", sans-serif;
+}
+
+.ka-article-page *,
+.ka-article-page *::before,
+.ka-article-page *::after {
+  box-sizing: border-box;
+}
+
+.ka-article-page a {
+  text-underline-offset: 4px;
+}
+
+/* =========================================================
+   3. READING PROGRESS INDICATOR
+   ========================================================= */
+
+.ka-reading-progress {
+  position: fixed;
+  z-index: 1100;
+  inset: 0 auto auto 0;
+  width: 0;
+  height: 3px;
+  background: var(--ka-orange);
+}
+
+/* =========================================================
+   4. HEADER / NAVIGATION
+   Matches the Digital Dealer navigation design
+   ========================================================= */
+
+.ka-article-page .site-header {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  background: rgba(23, 32, 51, 0.96);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.09);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+}
+
+.ka-article-page .site-header .container {
+  width: min(1160px, calc(100% - 48px));
+  margin-inline: auto;
+}
+
+.ka-article-page .site-header .nav {
+  position: relative;
+  min-height: 76px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 28px;
+}
+
+/* Logo */
+
+.ka-article-page .nav .brand {
+  display: flex;
+  align-items: center;
+  flex: 0 0 auto;
+  text-decoration: none;
+}
+
+.ka-article-page .nav .brand img {
+  display: block;
+  width: 39px;
+  height: 39px;
+  object-fit: contain;
+}
+
+/* Navigation links container */
+
+.ka-article-page .nav-links {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 25px;
+  margin-left: auto;
+}
+
+/* Main navigation links */
+
+.ka-article-page .nav-links > a {
+  color: #f7f5f0;
+  font-size: 12px;
+  font-weight: 500;
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+.ka-article-page .nav-links > a:hover {
+  color: #ffad75;
+}
+
+/* Current page */
+
+.ka-article-page .nav-links > a[aria-current="page"] {
+  color: #ffad75;
+}
+
+/* Contact / social links */
+
+.ka-article-page .nav-links .socials {
+  display: flex;
+  align-items: center;
+}
+
+.ka-article-page .nav-links .socials a {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.ka-article-page .nav-links .socials img {
+  display: block;
+  width: 20px;
+  height: 20px;
+  object-fit: contain;
+  filter: brightness(0) invert(1);
+  transition: opacity 0.2s ease;
+}
+
+.ka-article-page .nav-links .socials a:hover img {
+  opacity: 0.7;
+}
+
+/* Hamburger hidden on desktop */
+
+.ka-article-page .nav .mobile-toggle {
+  display: none;
+}
+
+/* =========================================================
+   5. PROJECTS DROPDOWN
+   ========================================================= */
+
+.ka-article-page .nav-dropdown {
+  position: relative;
+}
+
+.ka-article-page .nav-dropdown-toggle {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 12px 0;
+  border: 0;
+  background: transparent;
+  color: #f7f5f0;
+  font-family: inherit;
+  font-size: 12px;
+  font-weight: 500;
+  line-height: 1.5;
+  cursor: pointer;
+  appearance: none;
+  transition: color 0.2s ease;
+}
+
+.ka-article-page .nav-dropdown-toggle:hover {
+  color: #ffad75;
+}
+
+.ka-article-page .dropdown-arrow {
+  display: inline-block;
+  color: var(--ka-orange);
+  transition: transform 0.2s ease;
+}
+
+.ka-article-page .nav-dropdown.is-open .dropdown-arrow {
+  transform: rotate(180deg);
+}
+
+/* Dropdown panel */
+
+.ka-article-page .nav-dropdown .dropdown-menu {
+  position: absolute;
+  top: calc(100% + 8px);
+  left: -18px;
+  z-index: 1200;
+  display: none;
+  min-width: 190px;
+  padding: 9px;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 12px;
+  background: var(--ka-navy-2);
+  box-shadow: 0 18px 40px rgba(12, 20, 37, 0.4);
+}
+
+.ka-article-page .nav-dropdown .dropdown-menu a {
+  display: block;
+  padding: 10px 12px;
+  border-radius: 7px;
+  color: #f7f5f0;
+  font-size: 12px;
+  text-decoration: none;
+  transition: background 0.2s ease, color 0.2s ease;
+}
+
+.ka-article-page .nav-dropdown .dropdown-menu a:hover,
+.ka-article-page .nav-dropdown .dropdown-menu a:focus-visible {
+  color: #ffad75;
+  background: rgba(249, 115, 22, 0.16);
+}
+
+.ka-article-page .nav-dropdown .dropdown-menu a[aria-current="page"] {
+  color: #ffad75;
+  background: rgba(249, 115, 22, 0.16);
+}
+
+/* Desktop dropdown behavior */
+
+@media (min-width: 761px) {
+  .ka-article-page .nav-dropdown:hover .dropdown-menu,
+  .ka-article-page .nav-dropdown:focus-within .dropdown-menu,
+  .ka-article-page .nav-dropdown.is-open .dropdown-menu {
+    display: block;
+  }
+}
+
+/* =========================================================
+   6. ARTICLE HERO / HEADER
+   ========================================================= */
+
+.ka-article-page .article-header {
+  position: relative;
+  overflow: hidden;
+  padding: 92px 0 78px;
+  color: #fff;
+  background:
+    radial-gradient(
+      circle at 82% 28%,
+      #2b3b59 0,
+      transparent 34%
+    ),
+    linear-gradient(
+      120deg,
+      #172033 0%,
+      #1b2941 65%,
+      #172033 100%
+    );
+}
+
+.ka-article-page .article-header::after {
+  content: "";
+  position: absolute;
+  width: 430px;
+  height: 430px;
+  right: -150px;
+  top: -230px;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 50%;
+  box-shadow:
+    0 0 0 65px rgba(255, 255, 255, 0.03),
+    0 0 0 130px rgba(255, 255, 255, 0.02);
+  pointer-events: none;
+}
+
+.ka-article-page .article-header .container {
+  position: relative;
+  z-index: 1;
+  width: min(900px, calc(100% - 48px));
+  margin: auto;
+}
+
+/* Category */
+
+.ka-article-page .article-category {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin: 0 0 20px;
+  color: #ffb17c;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+
+.ka-article-page .article-category::before {
+  content: "";
+  width: 25px;
+  height: 2px;
+  background: var(--ka-orange);
+}
+
+/* Article title */
+
+.ka-article-page .article-header h1 {
+  max-width: 850px;
+  margin: 0;
+  color: #fff;
+  font-size: clamp(36px, 5.2vw, 64px);
+  line-height: 1.12;
+  letter-spacing: -2.4px;
+  font-weight: 700;
+}
+
+/* Article description */
+
+.ka-article-page .article-meta {
+  max-width: 720px;
+  margin: 23px 0 0;
+  color: #c4cad5;
+  font-size: 14px;
+  line-height: 1.9;
+}
+
+/* =========================================================
+   7. ARTICLE MAIN CONTAINER
+   ========================================================= */
+
+.ka-article-page .article-page {
+  padding: 0 0 100px;
+}
+
+.ka-article-page .article-container {
+  width: min(1160px, calc(100% - 48px));
+  margin: 0 auto;
+}
+
+/* =========================================================
+   8. FEATURED IMAGE
+   ========================================================= */
+
+.ka-article-page .article-featured-image {
+  position: relative;
+  z-index: 2;
+  width: min(900px, 100%);
+  margin: -32px auto 54px;
+  overflow: hidden;
+  border: 8px solid var(--ka-paper);
+  border-radius: 16px;
+  background: var(--ka-cream);
+  box-shadow: 0 22px 55px rgba(23, 32, 51, 0.09);
+}
+
+.ka-article-page .article-featured-image img {
+  display: block;
+  width: 100%;
+  max-height: 470px;
+  object-fit: cover;
+}
+
+/* =========================================================
+   9. ARTICLE INTRODUCTION
+   ========================================================= */
+
+.ka-article-page .article-intro {
+  width: min(820px, 100%);
+  margin: 0 auto 52px;
+  padding: 30px 34px;
+  border-left: 3px solid var(--ka-orange);
+  border-radius: 0 12px 12px 0;
+  background: var(--ka-cream);
+}
+
+/* =========================================================
+   10. ARTICLE CONTENT
+   ========================================================= */
+
+.ka-article-page .article-content {
+  width: min(820px, 100%);
+  margin-inline: auto;
+  color: #515b6c;
+  font-size: 14px;
+  line-height: 2.05;
+}
+
+.ka-article-page .article-content p {
+  margin: 0 0 20px;
+}
+
+.ka-article-page .article-content a {
+  color: #c9560d;
+  font-weight: 500;
+  text-decoration-thickness: 1px;
+}
+
+.ka-article-page .article-content a:hover {
+  color: var(--ka-navy);
+}
+
+/* Article headings */
+
+.ka-article-page .article-content h2 {
+  position: relative;
+  margin: 64px 0 20px;
+  padding-top: 24px;
+  color: var(--ka-navy);
+  font-size: clamp(25px, 3vw, 34px);
+  line-height: 1.3;
+  letter-spacing: -1px;
+  scroll-margin-top: 110px;
+}
+
+.ka-article-page .article-content h2::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 38px;
+  height: 3px;
+  background: var(--ka-orange);
+}
+
+.ka-article-page .article-content h3 {
+  margin: 35px 0 13px;
+  color: var(--ka-navy-2);
+  font-size: 19px;
+  line-height: 1.45;
+  letter-spacing: -0.3px;
+  scroll-margin-top: 110px;
+}
+
+/* Lists */
+
+.ka-article-page .article-content ul,
+.ka-article-page .article-content ol {
+  margin: 0 0 25px;
+  padding-left: 24px;
+}
+
+.ka-article-page .article-content li {
+  margin: 7px 0;
+  padding-left: 4px;
+}
+
+.ka-article-page .article-content li::marker {
+  color: var(--ka-orange);
+}
+
+/* Blockquotes */
+
+.ka-article-page .article-content blockquote {
+  margin: 28px 0;
+  padding: 22px 26px;
+  border-left: 3px solid var(--ka-orange);
+  border-radius: 0 10px 10px 0;
+  background: var(--ka-cream);
+  color: var(--ka-navy);
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 1.8;
+}
+
+/* =========================================================
+   11. ARTICLE TABLES
+   ========================================================= */
+
+.ka-article-page .article-table-wrapper {
+  width: 100%;
+  margin: 28px 0 34px;
+  overflow-x: auto;
+  border: 1px solid var(--ka-line);
+  border-radius: 12px;
+  background: #fff;
+  box-shadow: 0 8px 28px rgba(28, 41, 64, 0.04);
+}
+
+.ka-article-page .article-table {
+  width: 100%;
+  min-width: 650px;
+  border-collapse: collapse;
+  font-size: 12px;
+  line-height: 1.7;
+}
+
+.ka-article-page .article-table th {
+  padding: 16px 18px;
+  background: var(--ka-navy);
+  color: #fff;
+  text-align: left;
+  font-weight: 600;
+}
+
+.ka-article-page .article-table td {
+  padding: 15px 18px;
+  border-bottom: 1px solid var(--ka-line);
+  color: #586173;
+  vertical-align: top;
+}
+
+.ka-article-page .article-table tr:last-child td {
+  border-bottom: 0;
+}
+
+.ka-article-page .article-table tbody tr:nth-child(even) {
+  background: #faf9f6;
+}
+
+/* =========================================================
+   12. ARTICLE CONTENT + TABLE OF CONTENTS LAYOUT
+   ========================================================= */
+
+.ka-article-page .article-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 820px) 240px;
+  gap: 64px;
+  justify-content: center;
+  align-items: start;
+}
+
+.ka-article-page .article-layout > .article-content {
+  width: 100%;
+}
+
+/* Table of contents */
+
+.ka-article-page .article-toc {
+  position: sticky;
+  top: 105px;
+  max-height: calc(100vh - 130px);
+  overflow: auto;
+  padding: 20px 18px;
+  border: 1px solid var(--ka-line);
+  border-radius: 12px;
+  background: #fff;
+}
+
+.ka-article-page .article-toc h2 {
+  margin: 0 0 13px;
+  color: var(--ka-navy);
+  font-size: 12px;
+  letter-spacing: 0.8px;
+  text-transform: uppercase;
+}
+
+.ka-article-page .article-toc ol {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.ka-article-page .article-toc li {
+  margin: 0;
+}
+
+.ka-article-page .article-toc a {
+  display: block;
+  padding: 7px 0;
+  color: #697184;
+  font-size: 10px;
+  line-height: 1.55;
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+.ka-article-page .article-toc a:hover,
+.ka-article-page .article-toc a.is-active {
+  color: var(--ka-orange-dark);
+}
+
+.ka-article-page .article-toc .toc-sub {
+  padding-left: 12px;
+}
+
+/* =========================================================
+   13. ARTICLE CALL TO ACTION
+   ========================================================= */
+
+.ka-article-page .article-cta {
+  width: min(820px, 100%);
+  margin: 72px auto 0;
+  padding: 42px 45px;
+  border-radius: 14px;
+  color: #fff;
+  background:
+    radial-gradient(
+      circle at 90% 10%,
+      #2b3b59 0,
+      transparent 36%
+    ),
+    var(--ka-navy);
+  box-shadow: 0 20px 45px rgba(23, 32, 51, 0.12);
+}
+
+.ka-article-page .article-cta h2 {
+  margin: 0 0 13px;
+  color: #fff;
+  font-size: clamp(25px, 3vw, 34px);
+  line-height: 1.25;
+  letter-spacing: -0.8px;
+}
+
+.ka-article-page .article-cta p {
+  max-width: 650px;
+  margin: 0 0 24px;
+  color: #c4cad5;
+  font-size: 13px;
+  line-height: 1.9;
+}
+
+.ka-article-page .article-cta .btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 14px 20px;
+  border: 0;
+  border-radius: 6px;
+  background: var(--ka-orange);
+  color: #fff;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.6px;
+  text-decoration: none;
+  transition: background 0.2s ease, transform 0.2s ease;
+}
+
+.ka-article-page .article-cta .btn:hover {
+  transform: translateY(-2px);
+  background: var(--ka-orange-dark);
+}
+
+/* =========================================================
+   14. BACK TO BLOG
+   ========================================================= */
+
+.ka-article-page .article-back {
+  width: min(820px, 100%);
+  margin: 30px auto 0;
+}
+
+.ka-article-page .article-back a {
+  color: var(--ka-navy);
+  font-size: 12px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+.ka-article-page .article-back a:hover {
+  color: var(--ka-orange-dark);
+}
+
+/* =========================================================
+   15. FOOTER
+   ========================================================= */
+
+.ka-article-page .footer {
+  padding: 25px 0;
+  background: #111a2a;
+  color: #aeb6c4;
+  font-size: 11px;
+  text-align: center;
+}
+
+/* =========================================================
+   16. REVEAL ANIMATIONS
+   ========================================================= */
+
+.ka-reveal {
+  opacity: 0;
+  transform: translateY(18px);
+  transition:
+    opacity 0.6s ease,
+    transform 0.6s ease;
+}
+
+.ka-reveal.ka-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* =========================================================
+   17. TABLET RESPONSIVENESS
+   ========================================================= */
+
+@media (max-width: 1050px) {
+
+  .ka-article-page .article-layout {
+    grid-template-columns: minmax(0, 820px);
+  }
+
+  .ka-article-page .article-toc {
+    position: relative;
+    top: auto;
+    max-height: none;
+    width: min(820px, 100%);
+    margin: 0 auto 42px;
+  }
+
+}
+
+/* =========================================================
+   18. DESKTOP NAVIGATION RESPONSIVENESS
+   ========================================================= */
+
+@media (max-width: 900px) {
+
+  .ka-article-page .nav-links {
+    gap: 16px;
+  }
+
+  .ka-article-page .nav-links > a,
+  .ka-article-page .nav-dropdown-toggle {
+    font-size: 11px;
+  }
+
+}
+
+/* =========================================================
+   19. MOBILE NAVIGATION
+   Matches the Digital Dealer mobile navigation pattern
+   ========================================================= */
+
+@media (max-width: 760px) {
+
+  /* Header container */
+
+  .ka-article-page .site-header .container {
+    width: min(100% - 36px, 600px);
+  }
+
+  /* Main navigation */
+
+  .ka-article-page .site-header .nav {
+    min-height: 68px;
+    display: flex;
+    flex-wrap: nowrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0;
+    padding: 0;
+  }
+
+  /* Logo */
+
+  .ka-article-page .nav .brand {
+    display: flex;
+    align-items: center;
+    flex: 0 0 auto;
+  }
+
+  /* Hamburger */
+
+  .ka-article-page .nav .mobile-toggle {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+    width: 43px;
+    height: 40px;
+    margin-left: auto;
+    padding: 8px;
+    border: 0;
+    border-radius: 7px;
+    background: transparent;
+    cursor: pointer;
+  }
+
+  .ka-article-page .mobile-toggle span {
+    display: block;
+    width: 24px;
+    height: 2px;
+    margin: 0;
+    border-radius: 2px;
+    background: #fff;
+    transition:
+      transform 0.2s ease,
+      opacity 0.2s ease;
+  }
+
+  /* Hamburger animation */
+
+  .ka-article-page .mobile-toggle.is-active span:first-child {
+    transform: translateY(7px) rotate(45deg);
+  }
+
+  .ka-article-page .mobile-toggle.is-active span:nth-child(2) {
+    opacity: 0;
+  }
+
+  .ka-article-page .mobile-toggle.is-active span:last-child {
+    transform: translateY(-7px) rotate(-45deg);
+  }
+
+  /* Mobile navigation panel */
+
+  .ka-article-page .nav-links {
+    position: absolute;
+    top: 68px;
+    left: 0;
+    right: 0;
+    z-index: 1100;
+    display: none;
+    flex-direction: column;
+    align-items: stretch;
+    justify-content: flex-start;
+    gap: 0;
+    width: 100%;
+    margin: 0;
+    padding: 12px 22px 22px;
+    border-top: 1px solid rgba(255, 255, 255, 0.09);
+    background: var(--ka-navy);
+    box-shadow: 0 18px 30px rgba(11, 18, 37, 0.33);
+  }
+
+  /* Open mobile navigation */
+
+  .ka-article-page .nav.ka-nav-open .nav-links {
+    display: flex;
+  }
+
+  /* Mobile navigation links */
+
+  .ka-article-page .nav-links > a {
+    display: block;
+    width: 100%;
+    padding: 13px 3px;
+    color: #f7f5f0;
+    font-size: 13px;
+    text-align: left;
+  }
+
+  .ka-article-page .nav-links > a:hover {
+    color: #ffad75;
+  }
+
+  /* Projects dropdown */
+
+  .ka-article-page .nav-links .nav-dropdown {
+    display: block;
+    width: 100%;
+    padding: 0;
+  }
+
+  .ka-article-page .nav-links .nav-dropdown-toggle {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+    padding: 13px 3px;
+    color: #f7f5f0;
+    font-size: 13px;
+    text-align: left;
+  }
+
+  /* Dropdown panel */
+
+  .ka-article-page .nav-dropdown .dropdown-menu {
+    position: static;
+    display: none;
+    width: 100%;
+    min-width: 0;
+    margin: 0 0 8px;
+    padding: 9px;
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    border-radius: 9px;
+    background: var(--ka-navy-2);
+    box-shadow: none;
+  }
+
+  .ka-article-page .nav-dropdown.is-open .dropdown-menu {
+    display: block;
+  }
+
+  .ka-article-page .nav-dropdown .dropdown-menu a {
+    padding: 11px 12px;
+    font-size: 12px;
+  }
+
+  /* LinkedIn hidden on mobile */
+
+  .ka-article-page .nav-links .socials {
+    display: none;
+  }
+
+  /* Article hero */
+
+  .ka-article-page .article-header {
+    padding: 70px 0 62px;
+  }
+
+  .ka-article-page .article-header .container,
+  .ka-article-page .article-container {
+    width: calc(100% - 34px);
+  }
+
+  .ka-article-page .article-header h1 {
+    letter-spacing: -1.5px;
+  }
+
+  /* Featured image */
+
+  .ka-article-page .article-featured-image {
+    margin-top: -22px;
+    margin-bottom: 38px;
+    border-width: 5px;
+    border-radius: 12px;
+  }
+
+  /* Introduction */
+
+  .ka-article-page .article-intro {
+    padding: 23px 22px;
+  }
+
+  /* Article content */
+
+  .ka-article-page .article-content {
+    font-size: 13px;
+    line-height: 1.95;
+  }
+
+  .ka-article-page .article-content h2 {
+    margin-top: 48px;
+  }
+
+  /* CTA */
+
+  .ka-article-page .article-cta {
+    padding: 30px 24px;
+  }
+
+}
+
+/* =========================================================
+   20. KEYBOARD ACCESSIBILITY
+   ========================================================= */
+
+.ka-article-page .nav a:focus-visible,
+.ka-article-page .nav button:focus-visible {
+  outline: 2px solid #ffad75;
+  outline-offset: 5px;
+}
+
+.ka-article-page .article-content a:focus-visible,
+.ka-article-page .article-cta a:focus-visible,
+.ka-article-page .article-back a:focus-visible {
+  outline: 2px solid var(--ka-orange);
+  outline-offset: 4px;
+}
+
+/* =========================================================
+   21. REDUCED MOTION
+   ========================================================= */
+
+@media (prefers-reduced-motion: reduce) {
+
+  .ka-article-page *,
+  .ka-article-page *::before,
+  .ka-article-page *::after {
+    scroll-behavior: auto !important;
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+
+  .ka-reveal {
+    opacity: 1;
+    transform: none;
+  }
+
+}
+
+/* =========================================================
+   SHARED HEADER — MATCHES DIGITAL DEALER PAGE
+   ========================================================= */
+
+.ka-article-page .dd-header {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  background: rgba(23, 32, 51, 0.96);
+  backdrop-filter: blur(14px);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.09);
+}
+
+.ka-article-page .dd-container {
+  width: min(1160px, calc(100% - 48px));
+  margin-inline: auto;
+}
+
+.ka-article-page .dd-nav {
+  min-height: 76px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 28px;
+}
+
+.ka-article-page .dd-brand {
+  display: flex;
+  align-items: center;
+  flex: 0 0 auto;
+}
+
+.ka-article-page .dd-brand img {
+  width: 39px;
+  height: 39px;
+  object-fit: contain;
+}
+
+.ka-article-page .dd-nav-links {
+  display: flex;
+  align-items: center;
+  gap: 25px;
+}
+
+.ka-article-page .dd-nav-links > a,
+.ka-article-page .dd-dropdown-toggle {
+  color: #f7f5f0;
+  text-decoration: none;
+  font-size: 12px;
+  font-weight: 500;
+  transition: color 0.2s ease;
+}
+
+.ka-article-page .dd-nav-links > a:hover,
+.ka-article-page .dd-dropdown-toggle:hover {
+  color: #ffad75;
+}
+
+.ka-article-page .dd-dropdown {
+  position: relative;
+}
+
+.ka-article-page .dd-dropdown-toggle {
+  border: 0;
+  background: none;
+  padding: 12px 0;
+  font-family: inherit;
+  cursor: pointer;
+}
+
+.ka-article-page .dd-dropdown-toggle span {
+  margin-left: 4px;
+  color: #f97316;
+}
+
+.ka-article-page .dd-dropdown-menu {
+  position: absolute;
+  top: calc(100% + 8px);
+  left: -18px;
+  min-width: 180px;
+  padding: 9px;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 12px;
+  background: #202c43;
+  box-shadow: 0 18px 40px #0c142566;
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(8px);
+  transition: 0.2s ease;
+}
+
+.ka-article-page .dd-dropdown.open .dd-dropdown-menu,
+.ka-article-page .dd-dropdown:focus-within .dd-dropdown-menu {
+  opacity: 1;
+  visibility: visible;
+  transform: translateY(0);
+}
+
+.ka-article-page .dd-dropdown-menu a {
+  display: block;
+  padding: 10px 12px;
+  color: #f7f5f0;
+  text-decoration: none;
+  border-radius: 7px;
+  font-size: 12px;
+}
+
+.ka-article-page .dd-dropdown-menu a:hover,
+.ka-article-page .dd-dropdown-menu a[aria-current="page"] {
+  background: rgba(249, 115, 22, 0.16);
+  color: #ffad75;
+}
+
+.ka-article-page .dd-nav-links .dd-contact {
+  padding: 12px 17px;
+  border-radius: 7px;
+  background: #f97316;
+  color: #fff;
+  font-weight: 600;
+}
+
+.ka-article-page .dd-nav-links .dd-contact:hover {
+  background: #ea580c;
+  color: #fff;
+}
+
+.ka-article-page .dd-contact span {
+  margin-left: 7px;
+}
+
+.ka-article-page .dd-social img {
+  width: 20px;
+  height: 20px;
+  display: block;
+  filter: brightness(0) invert(1);
+}
+
+.ka-article-page .dd-menu-toggle {
+  display: none;
+  border: 0;
+  background: none;
+  padding: 8px;
+  cursor: pointer;
+}
+
+.ka-article-page .dd-menu-toggle span {
+  display: block;
+  width: 24px;
+  height: 2px;
+  margin: 5px 0;
+  background: #fff;
+  transition: 0.2s;
+}
+
+/* =========================================================
+   TABLET
+   ========================================================= */
+
+@media (max-width: 900px) {
+  .ka-article-page .dd-nav-links {
+    gap: 16px;
+  }
+
+  .ka-article-page .dd-nav-links > a,
+  .ka-article-page .dd-dropdown-toggle {
+    font-size: 11px;
+  }
+}
+
+/* =========================================================
+   MOBILE NAVIGATION
+   ========================================================= */
+
+@media (max-width: 760px) {
+  .ka-article-page .dd-container {
+    width: min(100% - 36px, 600px);
+  }
+
+  .ka-article-page .dd-nav {
+    min-height: 68px;
+  }
+
+  .ka-article-page .dd-menu-toggle {
+    display: block;
+    margin-left: auto;
+  }
+
+  .ka-article-page .dd-nav-links {
+    position: absolute;
+    top: 68px;
+    left: 0;
+    right: 0;
+    display: none;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 0;
+    padding: 12px 22px 22px;
+    background: #172033;
+    border-top: 1px solid #ffffff18;
+    box-shadow: 0 18px 30px #0b122255;
+  }
+
+  .ka-article-page .dd-nav-links.is-open {
+    display: flex;
+  }
+
+  .ka-article-page .dd-nav-links > a,
+  .ka-article-page .dd-dropdown-toggle {
+    display: block;
+    width: 100%;
+    padding: 13px 3px;
+    text-align: left;
+    font-size: 13px;
+  }
+
+  .ka-article-page .dd-nav-links .dd-contact {
+    margin-top: 10px;
+    padding: 13px 15px;
+    text-align: center;
+  }
+
+  .ka-article-page .dd-social {
+    align-self: flex-start;
+    padding: 15px 3px !important;
+  }
+
+  .ka-article-page .dd-dropdown-menu {
+    position: static;
+    display: none;
+    margin: 0 0 8px;
+    opacity: 1;
+    visibility: visible;
+    transform: none;
+    box-shadow: none;
+    background: #202c43;
+  }
+
+  .ka-article-page .dd-dropdown.open .dd-dropdown-menu {
+    display: block;
+  }
+}
+
