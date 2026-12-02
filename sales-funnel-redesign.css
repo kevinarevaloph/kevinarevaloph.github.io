@@ -1,0 +1,1855 @@
+
+/* =========================================================
+   SALES FUNNEL DESIGN PAGE
+   Modern editorial portfolio redesign
+   Shared visual direction with the redesigned portfolio
+   ========================================================= */
+
+
+/* =========================================================
+   01. DESIGN TOKENS
+   ========================================================= */
+
+.sales-funnel-page {
+  --funnel-navy: #172033;
+  --funnel-navy-light: #202c43;
+  --funnel-deep: #101827;
+
+  --funnel-orange: #f97316;
+  --funnel-orange-dark: #ea580c;
+
+  --funnel-cream: #f4f1e8;
+  --funnel-paper: #fbfaf7;
+  --funnel-white: #ffffff;
+
+  --funnel-ink: #20283a;
+  --funnel-muted: #697184;
+
+  --funnel-teal: #159e99;
+
+  --funnel-border: #e2dbd0;
+
+  --funnel-font-heading: "Manrope", sans-serif;
+  --funnel-font-body: "DM Sans", sans-serif;
+
+  margin: 0;
+  color: var(--funnel-ink);
+  background: var(--funnel-cream);
+  font-family: var(--funnel-font-body);
+  overflow-x: hidden;
+}
+
+.sales-funnel-page *,
+.sales-funnel-page *::before,
+.sales-funnel-page *::after {
+  box-sizing: border-box;
+}
+
+.sales-funnel-page html {
+  scroll-behavior: smooth;
+}
+
+.sales-funnel-page a {
+  text-decoration: none;
+}
+
+.sales-funnel-page img {
+  display: block;
+  max-width: 100%;
+}
+
+.sales-funnel-page .container {
+  width: min(1180px, calc(100% - 64px));
+  margin-inline: auto;
+}
+
+
+/* =========================================================
+   02. SHARED HEADER / NAVIGATION
+   ========================================================= */
+
+.sales-funnel-page .site-header {
+  position: relative;
+  z-index: 1000;
+  width: 100%;
+  background: var(--funnel-navy);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.sales-funnel-page .site-header .container {
+  width: min(1280px, calc(100% - 64px));
+}
+
+.sales-funnel-page .nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 27px;
+  min-height: 86px;
+}
+
+.sales-funnel-page .brand {
+  display: inline-flex;
+  align-items: center;
+  flex-shrink: 0;
+  margin-right: auto;
+}
+
+.sales-funnel-page .brand img {
+  width: 44px;
+  height: 44px;
+  object-fit: contain;
+}
+
+.sales-funnel-page .nav > a:not(.brand),
+.sales-funnel-page .nav-dropdown > a {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+
+  color: rgba(255, 255, 255, 0.78);
+
+  font-family: var(--funnel-font-heading);
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 0.01em;
+
+  transition: color 0.25s ease;
+}
+
+.sales-funnel-page .nav > a:not(.brand):hover,
+.sales-funnel-page .nav-dropdown > a:hover,
+.sales-funnel-page .nav a[aria-current="page"] {
+  color: var(--funnel-orange);
+}
+
+.sales-funnel-page .nav-dropdown {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  height: 86px;
+}
+
+.sales-funnel-page .dropdown-menu {
+  position: absolute;
+  top: calc(100% - 8px);
+  left: -20px;
+  z-index: 20;
+
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+
+  width: 225px;
+  padding: 10px;
+
+  background: var(--funnel-paper);
+  border: 1px solid var(--funnel-border);
+  border-radius: 10px;
+
+  box-shadow: 0 18px 45px rgba(15, 23, 42, 0.18);
+
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(10px);
+
+  transition:
+    opacity 0.25s ease,
+    visibility 0.25s ease,
+    transform 0.25s ease;
+}
+
+.sales-funnel-page .nav-dropdown:hover .dropdown-menu,
+.sales-funnel-page .nav-dropdown:focus-within .dropdown-menu,
+.sales-funnel-page .nav-dropdown.open .dropdown-menu {
+  opacity: 1;
+  visibility: visible;
+  transform: translateY(0);
+}
+
+.sales-funnel-page .dropdown-menu a {
+  display: block;
+  padding: 12px 14px;
+
+  color: var(--funnel-ink);
+  background: transparent;
+  border-radius: 6px;
+
+  font-size: 13px;
+  font-weight: 700;
+
+  transition:
+    color 0.2s ease,
+    background 0.2s ease;
+}
+
+.sales-funnel-page .dropdown-menu a:hover {
+  color: var(--funnel-orange-dark);
+  background: var(--funnel-cream);
+}
+
+.sales-funnel-page .nav .btn,
+.sales-funnel-page .nav .purple1 {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  min-height: 42px;
+  padding: 0 20px;
+
+  color: var(--funnel-navy);
+  background: var(--funnel-orange);
+  border: 1px solid var(--funnel-orange);
+  border-radius: 5px;
+
+  font-family: var(--funnel-font-heading);
+  font-size: 12px;
+  font-weight: 800;
+
+  transition:
+    background 0.25s ease,
+    border-color 0.25s ease,
+    transform 0.25s ease;
+}
+
+.sales-funnel-page .nav .btn:hover,
+.sales-funnel-page .nav .purple1:hover {
+  color: var(--funnel-navy);
+  background: #ff8b3d;
+  border-color: #ff8b3d;
+  transform: translateY(-2px);
+}
+
+.sales-funnel-page .socials {
+  display: flex;
+  align-items: center;
+  flex-shrink: 0;
+}
+
+.sales-funnel-page .socials a {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  width: 30px;
+  height: 30px;
+
+  opacity: 0.8;
+  transition: opacity 0.2s ease;
+}
+
+.sales-funnel-page .socials a:hover {
+  opacity: 1;
+}
+
+.sales-funnel-page .socials img {
+  width: 19px;
+  height: 19px;
+  object-fit: contain;
+}
+
+.sales-funnel-page .mobile-toggle {
+  display: none;
+  width: 42px;
+  height: 42px;
+  padding: 10px;
+
+  flex-direction: column;
+  justify-content: center;
+  gap: 5px;
+
+  background: transparent;
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  border-radius: 5px;
+
+  cursor: pointer;
+}
+
+.sales-funnel-page .mobile-toggle span {
+  display: block;
+  width: 100%;
+  height: 2px;
+  background: var(--funnel-white);
+  transition: transform 0.25s ease;
+}
+
+
+/* =========================================================
+   03. HERO SECTION
+   ========================================================= */
+
+.sales-funnel-page .funnel-hero {
+  position: relative;
+  overflow: hidden;
+
+  padding: 100px 0 0;
+
+  color: var(--funnel-white);
+  background: var(--funnel-navy);
+}
+
+.sales-funnel-page .funnel-hero::before {
+  content: "";
+  position: absolute;
+  top: -260px;
+  right: -150px;
+
+  width: 680px;
+  height: 680px;
+
+  border: 1px solid rgba(255, 255, 255, 0.07);
+  border-radius: 50%;
+
+  pointer-events: none;
+}
+
+.sales-funnel-page .funnel-hero::after {
+  content: "";
+  position: absolute;
+  top: -140px;
+  right: -30px;
+
+  width: 460px;
+  height: 460px;
+
+  border: 1px solid rgba(249, 115, 22, 0.2);
+  border-radius: 50%;
+
+  pointer-events: none;
+}
+
+.sales-funnel-page .funnel-hero-layout {
+  position: relative;
+  z-index: 1;
+
+  display: grid;
+  grid-template-columns: minmax(0, 1.4fr) minmax(300px, 0.8fr);
+  align-items: center;
+  gap: 80px;
+}
+
+.sales-funnel-page .funnel-hero-content {
+  max-width: 760px;
+}
+
+.sales-funnel-page .funnel-eyebrow,
+.sales-funnel-page .funnel-label {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+
+  margin: 0 0 20px;
+
+  color: var(--funnel-orange);
+
+  font-family: var(--funnel-font-heading);
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+
+.sales-funnel-page .funnel-eyebrow > span {
+  display: inline-block;
+  width: 24px;
+  height: 2px;
+  background: var(--funnel-orange);
+}
+
+.sales-funnel-page .funnel-hero h1 {
+  max-width: 780px;
+  margin: 0;
+
+  color: var(--funnel-white);
+
+  font-family: var(--funnel-font-heading);
+  font-size: clamp(48px, 6.5vw, 78px);
+  font-weight: 800;
+  line-height: 1.04;
+  letter-spacing: -0.065em;
+}
+
+.sales-funnel-page .funnel-hero h1 span {
+  display: block;
+  color: var(--funnel-orange);
+}
+
+.sales-funnel-page .funnel-subtitle {
+  margin: 27px 0 0;
+
+  color: var(--funnel-white);
+
+  font-family: var(--funnel-font-heading);
+  font-size: 15px;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+}
+
+.sales-funnel-page .funnel-intro {
+  max-width: 590px;
+  margin: 14px 0 0;
+
+  color: rgba(255, 255, 255, 0.68);
+  font-size: 14px;
+  line-height: 1.9;
+}
+
+.sales-funnel-page .funnel-hero-actions {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 28px;
+
+  margin-top: 34px;
+}
+
+.sales-funnel-page .funnel-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+
+  min-height: 53px;
+  padding: 0 23px;
+
+  font-family: var(--funnel-font-heading);
+  font-size: 12px;
+  font-weight: 800;
+
+  transition:
+    background 0.25s ease,
+    transform 0.25s ease;
+}
+
+.sales-funnel-page .funnel-button-primary {
+  color: var(--funnel-navy);
+  background: var(--funnel-orange);
+  border: 1px solid var(--funnel-orange);
+}
+
+.sales-funnel-page .funnel-button-primary:hover {
+  background: #ff8b3d;
+  border-color: #ff8b3d;
+  transform: translateY(-3px);
+}
+
+.sales-funnel-page .funnel-button span {
+  font-size: 17px;
+}
+
+.sales-funnel-page .funnel-hero-text-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+
+  color: rgba(255, 255, 255, 0.82);
+  font-size: 12px;
+  font-weight: 700;
+
+  transition: color 0.2s ease;
+}
+
+.sales-funnel-page .funnel-hero-text-link:hover {
+  color: var(--funnel-orange);
+}
+
+
+/* =========================================================
+   04. HERO FUNNEL VISUAL
+   ========================================================= */
+
+.sales-funnel-page .funnel-hero-aside {
+  position: relative;
+  z-index: 1;
+}
+
+.sales-funnel-page .funnel-hero-card {
+  padding: 28px;
+
+  color: var(--funnel-ink);
+  background: var(--funnel-paper);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+
+  box-shadow: 0 25px 60px rgba(0, 0, 0, 0.2);
+}
+
+.sales-funnel-page .funnel-hero-card-label {
+  margin: 0 0 24px;
+
+  color: var(--funnel-muted);
+
+  font-family: var(--funnel-font-heading);
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+
+.sales-funnel-page .funnel-mini-stages {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+}
+
+.sales-funnel-page .funnel-mini-stage {
+  position: relative;
+
+  display: flex;
+  align-items: center;
+  gap: 15px;
+
+  min-height: 48px;
+  padding: 10px 14px;
+
+  background: #f0ece4;
+  border-left: 3px solid var(--funnel-orange);
+}
+
+.sales-funnel-page .funnel-mini-stage:nth-child(2) {
+  margin-left: 12px;
+  border-left-color: #d9a45d;
+}
+
+.sales-funnel-page .funnel-mini-stage:nth-child(3) {
+  margin-left: 24px;
+  border-left-color: var(--funnel-teal);
+}
+
+.sales-funnel-page .funnel-mini-stage:nth-child(4) {
+  margin-left: 36px;
+  border-left-color: #7a83a7;
+}
+
+.sales-funnel-page .funnel-mini-stage:nth-child(5) {
+  margin-left: 48px;
+  border-left-color: var(--funnel-orange-dark);
+}
+
+.sales-funnel-page .funnel-mini-stage > span {
+  color: var(--funnel-orange-dark);
+  font-family: var(--funnel-font-heading);
+  font-size: 10px;
+  font-weight: 800;
+}
+
+.sales-funnel-page .funnel-mini-stage strong {
+  color: var(--funnel-navy);
+  font-family: var(--funnel-font-heading);
+  font-size: 12px;
+  font-weight: 800;
+}
+
+.sales-funnel-page .funnel-mini-stage i {
+  width: 6px;
+  height: 6px;
+  margin-left: auto;
+
+  background: var(--funnel-orange);
+  border-radius: 50%;
+}
+
+.sales-funnel-page .funnel-hero-card-note {
+  margin: 22px 0 0;
+  padding-top: 18px;
+
+  color: var(--funnel-muted);
+  border-top: 1px solid var(--funnel-border);
+
+  font-size: 11px;
+  line-height: 1.6;
+}
+
+.sales-funnel-page .funnel-hero-aside-caption {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+
+  margin-top: 17px;
+
+  color: rgba(255, 255, 255, 0.55);
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+
+/* =========================================================
+   05. HERO STAGE NAVIGATION
+   ========================================================= */
+
+.sales-funnel-page .funnel-stage-nav {
+  position: relative;
+  z-index: 1;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 25px;
+
+  margin-top: 85px;
+  padding: 22px 0;
+
+  border-top: 1px solid rgba(255, 255, 255, 0.15);
+}
+
+.sales-funnel-page .funnel-stage-nav-label {
+  flex-shrink: 0;
+
+  color: rgba(255, 255, 255, 0.48);
+
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.sales-funnel-page .funnel-stage-nav-links {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  flex-wrap: wrap;
+  gap: 25px;
+}
+
+.sales-funnel-page .funnel-stage-nav a {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+
+  color: rgba(255, 255, 255, 0.76);
+
+  font-family: var(--funnel-font-heading);
+  font-size: 11px;
+  font-weight: 700;
+
+  transition: color 0.2s ease;
+}
+
+.sales-funnel-page .funnel-stage-nav a span {
+  color: var(--funnel-orange);
+}
+
+.sales-funnel-page .funnel-stage-nav a:hover {
+  color: var(--funnel-orange);
+}
+
+
+/* =========================================================
+   06. SHARED SECTION HEADINGS
+   ========================================================= */
+
+.sales-funnel-page .funnel-section-heading {
+  display: grid;
+  grid-template-columns: 1.1fr 0.7fr;
+  align-items: end;
+  gap: 60px;
+
+  margin-bottom: 55px;
+}
+
+.sales-funnel-page .funnel-section-heading .funnel-label {
+  margin-bottom: 17px;
+  color: var(--funnel-orange-dark);
+}
+
+.sales-funnel-page .funnel-section-heading h2 {
+  max-width: 650px;
+  margin: 0;
+
+  color: var(--funnel-navy);
+
+  font-family: var(--funnel-font-heading);
+  font-size: clamp(39px, 5vw, 61px);
+  font-weight: 800;
+  line-height: 1.1;
+  letter-spacing: -0.055em;
+}
+
+.sales-funnel-page .funnel-section-heading h2 span {
+  display: block;
+  color: var(--funnel-orange-dark);
+}
+
+.sales-funnel-page .funnel-heading-description {
+  max-width: 440px;
+  margin: 0 0 5px auto;
+
+  color: var(--funnel-muted);
+  font-size: 13px;
+  line-height: 1.9;
+}
+
+
+/* =========================================================
+   07. FUNNEL OVERVIEW SECTION
+   ========================================================= */
+
+.sales-funnel-page .funnel-overview {
+  padding: 110px 0 120px;
+  background: var(--funnel-cream);
+}
+
+.sales-funnel-page .funnel-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1.05fr) minmax(300px, 0.8fr);
+  align-items: start;
+  gap: 55px;
+}
+
+
+/* =========================================================
+   08. FUNNEL STAGE CARDS
+   ========================================================= */
+
+.sales-funnel-page .funnel-stages {
+  display: flex;
+  flex-direction: column;
+}
+
+.sales-funnel-page .funnel-stage {
+  position: relative;
+
+  display: grid;
+  grid-template-columns: 65px minmax(0, 1fr);
+  align-items: start;
+  gap: 22px;
+
+  padding: 30px;
+
+  background: var(--funnel-paper);
+  border: 1px solid var(--funnel-border);
+  border-left: 4px solid var(--funnel-orange);
+
+  transition:
+    transform 0.25s ease,
+    box-shadow 0.25s ease,
+    border-color 0.25s ease;
+}
+
+.sales-funnel-page .funnel-stage:hover {
+  transform: translateX(5px);
+  box-shadow: 0 12px 30px rgba(23, 32, 51, 0.07);
+}
+
+.sales-funnel-page .stage-attract {
+  border-left-color: var(--funnel-orange);
+}
+
+.sales-funnel-page .stage-engage {
+  border-left-color: #c99b58;
+}
+
+.sales-funnel-page .stage-capture {
+  border-left-color: var(--funnel-teal);
+}
+
+.sales-funnel-page .stage-nurture {
+  border-left-color: #7c83a8;
+}
+
+.sales-funnel-page .stage-convert {
+  border-left-color: var(--funnel-orange-dark);
+}
+
+.sales-funnel-page .stage-number {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  width: 58px;
+  height: 58px;
+
+  color: var(--funnel-orange-dark);
+  background: #f3e9dc;
+
+  font-family: var(--funnel-font-heading);
+  font-size: 16px;
+  font-weight: 800;
+}
+
+.sales-funnel-page .stage-engage .stage-number {
+  color: #946b2f;
+  background: #f2eadb;
+}
+
+.sales-funnel-page .stage-capture .stage-number {
+  color: #087e79;
+  background: #e1f0ec;
+}
+
+.sales-funnel-page .stage-nurture .stage-number {
+  color: #60698f;
+  background: #e9eaf2;
+}
+
+.sales-funnel-page .stage-convert .stage-number {
+  color: var(--funnel-orange-dark);
+  background: #f8e6d9;
+}
+
+.sales-funnel-page .stage-copy {
+  min-width: 0;
+}
+
+.sales-funnel-page .stage-kicker {
+  margin: 0 0 8px;
+
+  color: var(--funnel-orange-dark);
+
+  font-family: var(--funnel-font-heading);
+  font-size: 9px;
+  font-weight: 800;
+  letter-spacing: 0.13em;
+  text-transform: uppercase;
+}
+
+.sales-funnel-page .stage-engage .stage-kicker {
+  color: #946b2f;
+}
+
+.sales-funnel-page .stage-capture .stage-kicker {
+  color: #087e79;
+}
+
+.sales-funnel-page .stage-nurture .stage-kicker {
+  color: #60698f;
+}
+
+.sales-funnel-page .stage-convert .stage-kicker {
+  color: var(--funnel-orange-dark);
+}
+
+.sales-funnel-page .stage-copy h3 {
+  margin: 0;
+
+  color: var(--funnel-navy);
+
+  font-family: var(--funnel-font-heading);
+  font-size: 26px;
+  font-weight: 800;
+  letter-spacing: -0.035em;
+}
+
+.sales-funnel-page .stage-summary {
+  margin: 10px 0 0;
+
+  color: var(--funnel-ink);
+  font-size: 13px;
+  font-weight: 700;
+  line-height: 1.65;
+}
+
+.sales-funnel-page .stage-detail {
+  margin: 9px 0 0;
+
+  color: var(--funnel-muted);
+  font-size: 12px;
+  line-height: 1.85;
+}
+
+.sales-funnel-page .stage-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 7px;
+
+  margin-top: 19px;
+}
+
+.sales-funnel-page .stage-tags span {
+  display: inline-flex;
+  align-items: center;
+
+  padding: 7px 9px;
+
+  color: var(--funnel-navy-light);
+  background: #f0ece5;
+  border: 1px solid #e4ddd2;
+  border-radius: 3px;
+
+  font-size: 9px;
+  font-weight: 700;
+}
+
+.sales-funnel-page .stage-side-label {
+  position: absolute;
+  top: 32px;
+  right: 25px;
+
+  color: #a0a3aa;
+
+  font-size: 8px;
+  font-weight: 800;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+.sales-funnel-page .stage-connector {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  height: 44px;
+}
+
+.sales-funnel-page .stage-connector span {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  width: 25px;
+  height: 25px;
+
+  color: var(--funnel-orange-dark);
+  background: var(--funnel-cream);
+  border: 1px solid var(--funnel-border);
+  border-radius: 50%;
+
+  font-size: 14px;
+  font-weight: 700;
+}
+
+
+/* =========================================================
+   09. FUNNEL SIDE NOTES
+   ========================================================= */
+
+.sales-funnel-page .funnel-side-notes {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.sales-funnel-page .funnel-notes-heading {
+  padding-bottom: 10px;
+}
+
+.sales-funnel-page .funnel-notes-heading .funnel-label {
+  margin-bottom: 10px;
+  color: var(--funnel-orange-dark);
+}
+
+.sales-funnel-page .funnel-notes-heading h3 {
+  margin: 0;
+
+  color: var(--funnel-navy);
+
+  font-family: var(--funnel-font-heading);
+  font-size: 24px;
+  font-weight: 800;
+  letter-spacing: -0.035em;
+}
+
+.sales-funnel-page .funnel-note {
+  padding: 23px 25px;
+
+  background: var(--funnel-paper);
+  border: 1px solid var(--funnel-border);
+  border-top: 3px solid var(--funnel-orange);
+}
+
+.sales-funnel-page .note-blue {
+  border-top-color: var(--funnel-orange);
+}
+
+.sales-funnel-page .note-green {
+  border-top-color: var(--funnel-teal);
+}
+
+.sales-funnel-page .note-purple {
+  border-top-color: #7c83a8;
+}
+
+.sales-funnel-page .note-orange {
+  border-top-color: #d99a50;
+}
+
+.sales-funnel-page .note-teal {
+  border-top-color: var(--funnel-teal);
+}
+
+.sales-funnel-page .note-number {
+  margin: 0 0 10px;
+
+  color: var(--funnel-orange-dark);
+
+  font-family: var(--funnel-font-heading);
+  font-size: 9px;
+  font-weight: 800;
+  letter-spacing: 0.13em;
+  text-transform: uppercase;
+}
+
+.sales-funnel-page .note-green .note-number,
+.sales-funnel-page .note-teal .note-number {
+  color: #087e79;
+}
+
+.sales-funnel-page .note-purple .note-number {
+  color: #60698f;
+}
+
+.sales-funnel-page .note-orange .note-number {
+  color: #a86d2e;
+}
+
+.sales-funnel-page .funnel-note h3 {
+  margin: 0 0 15px;
+
+  color: var(--funnel-navy);
+
+  font-family: var(--funnel-font-heading);
+  font-size: 17px;
+  font-weight: 800;
+  line-height: 1.4;
+}
+
+.sales-funnel-page .funnel-note ul {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+
+  margin: 0;
+  padding-left: 17px;
+
+  color: var(--funnel-muted);
+
+  font-size: 11px;
+  line-height: 1.7;
+}
+
+.sales-funnel-page .funnel-note li {
+  padding-left: 3px;
+}
+
+.sales-funnel-page .funnel-note li::marker {
+  color: var(--funnel-orange);
+}
+
+.sales-funnel-page .funnel-note strong {
+  color: var(--funnel-ink);
+  font-weight: 700;
+}
+
+.sales-funnel-page .note-footnote {
+  margin: 15px 0 0;
+  padding: 12px;
+
+  color: var(--funnel-muted);
+  background: #f0ece5;
+  border-left: 2px solid var(--funnel-orange);
+
+  font-size: 10px;
+  line-height: 1.7;
+}
+
+
+/* =========================================================
+   10. IMPLEMENTATION SECTION
+   ========================================================= */
+
+.sales-funnel-page .funnel-implementation {
+  padding: 105px 0 115px;
+  background: var(--funnel-paper);
+}
+
+.sales-funnel-page .funnel-implementation-heading {
+  margin-bottom: 48px;
+}
+
+.sales-funnel-page .funnel-bottom-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.sales-funnel-page .funnel-bottom-card {
+  display: flex;
+  flex-direction: column;
+
+  min-width: 0;
+  padding: 27px;
+
+  background: var(--funnel-cream);
+  border: 1px solid var(--funnel-border);
+
+  transition:
+    transform 0.25s ease,
+    box-shadow 0.25s ease;
+}
+
+.sales-funnel-page .funnel-bottom-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 14px 35px rgba(23, 32, 51, 0.07);
+}
+
+.sales-funnel-page .bottom-card-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  margin-bottom: 27px;
+}
+
+.sales-funnel-page .bottom-card-number {
+  color: var(--funnel-orange-dark);
+
+  font-family: var(--funnel-font-heading);
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 0.13em;
+}
+
+.sales-funnel-page .bottom-card-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  width: 39px;
+  height: 39px;
+
+  color: var(--funnel-orange-dark);
+  background: #f3e4d5;
+  border-radius: 50%;
+
+  font-size: 19px;
+}
+
+.sales-funnel-page .metrics-card .bottom-card-icon {
+  color: #087e79;
+  background: #dceee9;
+}
+
+.sales-funnel-page .plan-card .bottom-card-icon {
+  color: #60698f;
+  background: #e5e7f0;
+}
+
+.sales-funnel-page .funnel-bottom-card h3 {
+  margin: 0;
+
+  color: var(--funnel-navy);
+
+  font-family: var(--funnel-font-heading);
+  font-size: 21px;
+  font-weight: 800;
+  letter-spacing: -0.035em;
+}
+
+.sales-funnel-page .bottom-card-intro {
+  margin: 10px 0 22px;
+
+  color: var(--funnel-muted);
+  font-size: 11px;
+  line-height: 1.7;
+}
+
+.sales-funnel-page .funnel-bottom-card ul {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.sales-funnel-page .funnel-bottom-card ul li {
+  position: relative;
+  padding-left: 17px;
+
+  color: var(--funnel-muted);
+  font-size: 11px;
+  line-height: 1.7;
+}
+
+.sales-funnel-page .funnel-bottom-card ul li::before {
+  content: "";
+  position: absolute;
+  top: 7px;
+  left: 0;
+
+  width: 6px;
+  height: 6px;
+
+  background: var(--funnel-orange);
+  border-radius: 50%;
+}
+
+.sales-funnel-page .funnel-bottom-card strong {
+  color: var(--funnel-ink);
+  font-weight: 700;
+}
+
+
+/* =========================================================
+   11. 30-DAY IMPLEMENTATION PLAN
+   ========================================================= */
+
+.sales-funnel-page .plan-card ol {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+
+  margin: 0;
+  padding: 0;
+  list-style: none;
+
+  counter-reset: funnel-week;
+}
+
+.sales-funnel-page .plan-card ol li {
+  display: grid;
+  grid-template-columns: 75px minmax(0, 1fr);
+  gap: 10px;
+
+  color: var(--funnel-muted);
+  font-size: 10px;
+  line-height: 1.65;
+
+  counter-increment: funnel-week;
+}
+
+.sales-funnel-page .plan-card ol li strong {
+  color: var(--funnel-orange-dark);
+  font-family: var(--funnel-font-heading);
+  font-size: 10px;
+  font-weight: 800;
+}
+
+.sales-funnel-page .plan-card ol li span {
+  color: var(--funnel-muted);
+}
+
+.sales-funnel-page .plan-callout {
+  margin: 25px 0 0;
+  padding: 14px;
+
+  color: var(--funnel-navy);
+  background: #eee7dc;
+  border-left: 3px solid var(--funnel-orange);
+
+  font-size: 10px;
+  font-weight: 700;
+  line-height: 1.7;
+}
+
+
+/* =========================================================
+   12. FINAL CTA
+   ========================================================= */
+
+.sales-funnel-page .funnel-final-cta {
+  position: relative;
+  overflow: hidden;
+
+  padding: 95px 0;
+
+  color: var(--funnel-white);
+  background: var(--funnel-navy);
+}
+
+.sales-funnel-page .funnel-final-cta::before {
+  content: "";
+  position: absolute;
+  top: -220px;
+  right: -100px;
+
+  width: 520px;
+  height: 520px;
+
+  border: 1px solid rgba(249, 115, 22, 0.22);
+  border-radius: 50%;
+
+  pointer-events: none;
+}
+
+.sales-funnel-page .funnel-final-cta-content {
+  position: relative;
+  z-index: 1;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 55px;
+}
+
+.sales-funnel-page .funnel-final-cta-copy {
+  max-width: 720px;
+}
+
+.sales-funnel-page .funnel-final-cta .funnel-eyebrow {
+  color: var(--funnel-orange);
+}
+
+.sales-funnel-page .funnel-final-cta h2 {
+  max-width: 700px;
+  margin: 0;
+
+  color: var(--funnel-white);
+
+  font-family: var(--funnel-font-heading);
+  font-size: clamp(38px, 5vw, 59px);
+  font-weight: 800;
+  line-height: 1.12;
+  letter-spacing: -0.055em;
+}
+
+.sales-funnel-page .funnel-final-cta-copy > p:last-child {
+  max-width: 580px;
+  margin: 22px 0 0;
+
+  color: rgba(255, 255, 255, 0.67);
+  font-size: 13px;
+  line-height: 1.9;
+}
+
+.sales-funnel-page .funnel-final-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 22px;
+
+  flex-shrink: 0;
+  min-height: 57px;
+  padding: 0 23px;
+
+  color: var(--funnel-navy);
+  background: var(--funnel-orange);
+  border: 1px solid var(--funnel-orange);
+
+  font-family: var(--funnel-font-heading);
+  font-size: 11px;
+  font-weight: 800;
+
+  transition:
+    color 0.25s ease,
+    background 0.25s ease,
+    transform 0.25s ease;
+}
+
+.sales-funnel-page .funnel-final-button:hover {
+  color: var(--funnel-orange);
+  background: transparent;
+  transform: translateY(-3px);
+}
+
+.sales-funnel-page .funnel-final-button span {
+  font-size: 18px;
+}
+
+
+/* =========================================================
+   13. SIGNATURE SECTION
+   ========================================================= */
+
+.sales-funnel-page .va-signature {
+  padding: 30px 0;
+  background: var(--funnel-cream);
+  border-bottom: 1px solid var(--funnel-border);
+}
+
+.sales-funnel-page .signature-content {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.sales-funnel-page .signature-name {
+  margin: 0;
+
+  color: var(--funnel-navy);
+
+  font-family: var(--funnel-font-heading);
+  font-size: 15px;
+  font-weight: 800;
+}
+
+.sales-funnel-page .signature-title {
+  margin: 0;
+
+  color: var(--funnel-muted);
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+}
+
+
+/* =========================================================
+   14. FOOTER
+   ========================================================= */
+
+.sales-funnel-page .footer {
+  padding: 24px 0;
+
+  color: rgba(255, 255, 255, 0.65);
+  background: var(--funnel-deep);
+}
+
+.sales-funnel-page .footer .container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.sales-funnel-page .footer p {
+  margin: 0;
+  font-size: 11px;
+  line-height: 1.7;
+}
+
+.sales-funnel-page .funnel-back-top {
+  color: var(--funnel-orange);
+  font-size: 11px;
+  font-weight: 700;
+  transition: color 0.2s ease;
+}
+
+.sales-funnel-page .funnel-back-top:hover {
+  color: var(--funnel-white);
+}
+
+
+/* =========================================================
+   15. TABLET RESPONSIVE
+   ========================================================= */
+
+@media (max-width: 1050px) {
+
+  .sales-funnel-page .nav {
+    gap: 17px;
+  }
+
+  .sales-funnel-page .nav > a:not(.brand),
+  .sales-funnel-page .nav-dropdown > a {
+    font-size: 12px;
+  }
+
+  .sales-funnel-page .funnel-hero-layout {
+    gap: 45px;
+  }
+
+  .sales-funnel-page .funnel-layout {
+    grid-template-columns: minmax(0, 1fr) minmax(270px, 0.8fr);
+    gap: 30px;
+  }
+
+  .sales-funnel-page .funnel-bottom-grid {
+    gap: 14px;
+  }
+
+  .sales-funnel-page .funnel-bottom-card {
+    padding: 22px;
+  }
+
+}
+
+
+/* =========================================================
+   16. MOBILE NAVIGATION
+   ========================================================= */
+
+@media (max-width: 760px) {
+
+  .sales-funnel-page .container,
+  .sales-funnel-page .site-header .container {
+    width: min(100% - 40px, 600px);
+  }
+
+  .sales-funnel-page .nav {
+    position: relative;
+    min-height: 75px;
+    flex-wrap: wrap;
+    justify-content: space-between;
+  }
+
+  .sales-funnel-page .brand {
+    margin-right: auto;
+  }
+
+  .sales-funnel-page .brand img {
+    width: 40px;
+    height: 40px;
+  }
+
+  .sales-funnel-page .mobile-toggle {
+    display: flex;
+    order: 2;
+  }
+
+  .sales-funnel-page .nav > a:not(.brand),
+  .sales-funnel-page .nav-dropdown,
+  .sales-funnel-page .socials {
+    display: none;
+  }
+
+  .sales-funnel-page .nav.open {
+    padding-bottom: 20px;
+  }
+
+  .sales-funnel-page .nav.open > a:not(.brand),
+  .sales-funnel-page .nav.open > .nav-dropdown,
+  .sales-funnel-page .nav.open > .socials {
+    display: flex;
+    order: 3;
+    width: 100%;
+  }
+
+  .sales-funnel-page .nav.open > a:not(.brand) {
+    min-height: 40px;
+  }
+
+  .sales-funnel-page .nav.open > .nav-dropdown {
+    height: auto;
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .sales-funnel-page .nav.open .dropdown-menu {
+    position: static;
+    display: none;
+    width: 100%;
+    margin-top: 10px;
+
+    opacity: 1;
+    visibility: visible;
+    transform: none;
+
+    box-shadow: none;
+  }
+
+  .sales-funnel-page .nav.open .nav-dropdown:hover .dropdown-menu,
+  .sales-funnel-page .nav.open .nav-dropdown:focus-within .dropdown-menu,
+  .sales-funnel-page .nav.open .nav-dropdown.open .dropdown-menu {
+    display: flex;
+  }
+
+  .sales-funnel-page .nav.open .socials {
+    padding-top: 10px;
+  }
+
+  .sales-funnel-page .nav.open .mobile-toggle {
+    position: absolute;
+    top: 16px;
+    right: 0;
+  }
+
+  .sales-funnel-page .nav.open .mobile-toggle span:first-child {
+    transform: translateY(7px) rotate(45deg);
+  }
+
+  .sales-funnel-page .nav.open .mobile-toggle span:nth-child(2) {
+    opacity: 0;
+  }
+
+  .sales-funnel-page .nav.open .mobile-toggle span:last-child {
+    transform: translateY(-7px) rotate(-45deg);
+  }
+
+  .sales-funnel-page .nav.open .btn,
+  .sales-funnel-page .nav.open .purple1 {
+    width: fit-content;
+    margin-top: 8px;
+  }
+
+}
+
+
+/* =========================================================
+   17. MOBILE HERO
+   ========================================================= */
+
+@media (max-width: 760px) {
+
+  .sales-funnel-page .funnel-hero {
+    padding-top: 70px;
+  }
+
+  .sales-funnel-page .funnel-hero-layout {
+    grid-template-columns: 1fr;
+    gap: 45px;
+  }
+
+  .sales-funnel-page .funnel-hero h1 {
+    font-size: clamp(44px, 10vw, 65px);
+  }
+
+  .sales-funnel-page .funnel-subtitle {
+    font-size: 13px;
+  }
+
+  .sales-funnel-page .funnel-intro {
+    font-size: 13px;
+  }
+
+  .sales-funnel-page .funnel-hero-card {
+    max-width: 480px;
+  }
+
+  .sales-funnel-page .funnel-stage-nav {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 17px;
+
+    margin-top: 55px;
+  }
+
+  .sales-funnel-page .funnel-stage-nav-links {
+    justify-content: flex-start;
+    gap: 17px 23px;
+  }
+
+}
+
+
+/* =========================================================
+   18. MOBILE FUNNEL OVERVIEW
+   ========================================================= */
+
+@media (max-width: 760px) {
+
+  .sales-funnel-page .funnel-overview {
+    padding: 75px 0;
+  }
+
+  .sales-funnel-page .funnel-section-heading {
+    grid-template-columns: 1fr;
+    gap: 20px;
+    margin-bottom: 35px;
+  }
+
+  .sales-funnel-page .funnel-section-heading h2 {
+    font-size: clamp(38px, 9vw, 50px);
+  }
+
+  .sales-funnel-page .funnel-heading-description {
+    margin: 0;
+    font-size: 12px;
+  }
+
+  .sales-funnel-page .funnel-layout {
+    grid-template-columns: 1fr;
+    gap: 45px;
+  }
+
+  .sales-funnel-page .funnel-stage {
+    grid-template-columns: 48px minmax(0, 1fr);
+    gap: 15px;
+    padding: 23px 19px;
+  }
+
+  .sales-funnel-page .stage-number {
+    width: 44px;
+    height: 44px;
+    font-size: 13px;
+  }
+
+  .sales-funnel-page .stage-copy h3 {
+    font-size: 23px;
+  }
+
+  .sales-funnel-page .stage-summary {
+    font-size: 12px;
+  }
+
+  .sales-funnel-page .stage-detail {
+    font-size: 11px;
+  }
+
+  .sales-funnel-page .stage-side-label {
+    display: none;
+  }
+
+  .sales-funnel-page .funnel-notes-heading h3 {
+    font-size: 22px;
+  }
+
+  .sales-funnel-page .funnel-note {
+    padding: 21px;
+  }
+
+}
+
+
+/* =========================================================
+   19. MOBILE IMPLEMENTATION
+   ========================================================= */
+
+@media (max-width: 900px) {
+
+  .sales-funnel-page .funnel-bottom-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .sales-funnel-page .plan-card {
+    grid-column: 1 / -1;
+  }
+
+}
+
+@media (max-width: 600px) {
+
+  .sales-funnel-page .funnel-implementation {
+    padding: 75px 0;
+  }
+
+  .sales-funnel-page .funnel-bottom-grid {
+    grid-template-columns: 1fr;
+    gap: 15px;
+  }
+
+  .sales-funnel-page .plan-card {
+    grid-column: auto;
+  }
+
+  .sales-funnel-page .funnel-bottom-card {
+    padding: 25px;
+  }
+
+}
+
+
+/* =========================================================
+   20. MOBILE CTA / SIGNATURE / FOOTER
+   ========================================================= */
+
+@media (max-width: 760px) {
+
+  .sales-funnel-page .funnel-final-cta {
+    padding: 75px 0;
+  }
+
+  .sales-funnel-page .funnel-final-cta-content {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 30px;
+  }
+
+  .sales-funnel-page .funnel-final-cta h2 {
+    font-size: clamp(36px, 9vw, 49px);
+  }
+
+  .sales-funnel-page .funnel-final-cta-copy > p:last-child {
+    font-size: 12px;
+  }
+
+  .sales-funnel-page .signature-content {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 8px;
+  }
+
+  .sales-funnel-page .footer .container {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 12px;
+  }
+
+}
+
+
+/* =========================================================
+   21. SMALL MOBILE
+   ========================================================= */
+
+@media (max-width: 420px) {
+
+  .sales-funnel-page .container,
+  .sales-funnel-page .site-header .container {
+    width: calc(100% - 32px);
+  }
+
+  .sales-funnel-page .funnel-hero {
+    padding-top: 58px;
+  }
+
+  .sales-funnel-page .funnel-hero h1 {
+    font-size: 43px;
+  }
+
+  .sales-funnel-page .funnel-hero-actions {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 19px;
+  }
+
+  .sales-funnel-page .funnel-hero-card {
+    padding: 21px;
+  }
+
+  .sales-funnel-page .funnel-mini-stage {
+    min-height: 43px;
+  }
+
+  .sales-funnel-page .funnel-mini-stage:nth-child(2) {
+    margin-left: 8px;
+  }
+
+  .sales-funnel-page .funnel-mini-stage:nth-child(3) {
+    margin-left: 16px;
+  }
+
+  .sales-funnel-page .funnel-mini-stage:nth-child(4) {
+    margin-left: 24px;
+  }
+
+  .sales-funnel-page .funnel-mini-stage:nth-child(5) {
+    margin-left: 32px;
+  }
+
+  .sales-funnel-page .funnel-stage-nav-links {
+    gap: 14px 18px;
+  }
+
+  .sales-funnel-page .funnel-stage-nav a {
+    font-size: 10px;
+  }
+
+  .sales-funnel-page .funnel-stage {
+    grid-template-columns: 1fr;
+    gap: 15px;
+    padding: 21px;
+  }
+
+  .sales-funnel-page .stage-number {
+    width: 40px;
+    height: 40px;
+  }
+
+  .sales-funnel-page .stage-copy h3 {
+    font-size: 22px;
+  }
+
+  .sales-funnel-page .stage-tags {
+    gap: 6px;
+  }
+
+  .sales-funnel-page .stage-tags span {
+    font-size: 8px;
+  }
+
+  .sales-funnel-page .funnel-final-button {
+    width: 100%;
+  }
+
+}
+
+
+/* =========================================================
+   22. REDUCED MOTION
+   ========================================================= */
+
+@media (prefers-reduced-motion: reduce) {
+
+  .sales-funnel-page *,
+  .sales-funnel-page *::before,
+  .sales-funnel-page *::after {
+    scroll-behavior: auto !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+
+}
