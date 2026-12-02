@@ -1,194 +1,603 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<!-- Google Tag Manager -->
-<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
-new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
-j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
-'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
-})(window,document,'script','dataLayer','GTM-WZJMSVTK');</script>
-<!-- End Google Tag Manager -->
-
-  <!-- Google Analytics -->
-  <script async src="https://www.googletagmanager.com/gtag/js?id=G-B9ND5P4EDS"></script>
-  <script>
-    window.dataLayer = window.dataLayer || [];
-    function gtag(){dataLayer.push(arguments);}
-    gtag('js', new Date());
-
-    gtag('config', 'G-B9ND5P4EDS');
-  </script>
-
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
   <title>Sales Funnel Design | Kevin Arevalo</title>
-  <meta name="description" content="Explore a practical sales funnel designed to help small businesses attract visitors, capture leads, nurture prospects, and convert them into clients.">
 
+  <meta
+    name="description"
+    content="Explore a practical sales funnel designed to help small businesses attract visitors, capture leads, nurture prospects, and convert them into clients."
+  >
+
+  <meta name="theme-color" content="#172033">
+
+  <!-- Google Analytics -->
+  <script
+    async
+    src="https://www.googletagmanager.com/gtag/js?id=G-B9ND5P4EDS"
+  ></script>
+
+  <script>
+    window.dataLayer = window.dataLayer || [];
+
+    function gtag() {
+      dataLayer.push(arguments);
+    }
+
+    gtag("js", new Date());
+    gtag("config", "G-B9ND5P4EDS");
+  </script>
+
+  <!-- Favicon -->
   <link rel="icon" type="image/png" href="assets/favicon-o.png">
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  >
+
+  <!-- Main Styles -->
   <link rel="stylesheet" href="styles.css">
+
+  <!-- Existing Shared Styles -->
   <link rel="stylesheet" href="homepage-warm.css">
   <link rel="stylesheet" href="projects.css">
+
+  <!-- Sales Funnel Page Redesign -->
   <link rel="stylesheet" href="sales-funnel-design.css">
+  <link rel="stylesheet" href="sales-funnel-redesign.css">
 </head>
 
-<body>
-  <!-- Google Tag Manager (noscript) -->
-<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-WZJMSVTK"
-height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
-<!-- End Google Tag Manager (noscript) -->
-  
-  <!-- Shared site header and navigation -->
+<body class="sales-funnel-page" id="top">
+
+  <!-- =====================================================
+       HEADER / NAVIGATION
+       ===================================================== -->
+
   <header class="site-header">
     <div class="container">
+
       <nav class="nav" aria-label="Primary navigation">
-        <a class="brand" href="index.html" aria-label="Kevin Arevalo home">
+
+        <!-- Brand -->
+        <a
+          class="brand"
+          href="index.html"
+          aria-label="Kevin Arevalo home"
+        >
           <img src="assets/favicon-w.png" alt="Kevin Arevalo">
         </a>
 
+        <!-- Main Navigation -->
         <a href="index.html">Home</a>
         <a href="index.html#services">Services</a>
         <a href="index.html#about">About</a>
         <a href="blog.html">Blog</a>
 
+        <!-- Projects Dropdown -->
         <div class="nav-dropdown">
-          <a href="projects.html" class="nav-dropdown-toggle" aria-haspopup="true">Projects</a>
+
+          <a
+            href="projects.html"
+            class="nav-dropdown-toggle"
+            aria-haspopup="true"
+          >
+            Projects
+          </a>
+
           <div class="dropdown-menu">
-            <a href="blackpoint-it.html" class="project-box blackpoint-it-box">BlackPoint IT</a>
-            <a href="digital-dealer.html" class="project-box digital-dealer-box">Digital Dealer</a>
-            <!--Temporarily Hidden <a href="other-brands.html" class="project-box">Other Brand Projects</a> -->
-            <a href="sales-funnel-design.html" class="project-box digital-dealer-box">Sales Funnel Design</a>
+
+            <a
+              href="blackpoint-it-page.html"
+              class="project-box blackpoint-it-box"
+            >
+              BlackPoint IT
+            </a>
+
+            <a
+              href="digital-dealer-page.html"
+              class="project-box digital-dealer-box"
+            >
+              Digital Dealer
+            </a>
+
+            <a
+              href="sales-funnel-design.html"
+              class="project-box digital-dealer-box"
+              aria-current="page"
+            >
+              Sales Funnel Design
+            </a>
+
           </div>
         </div>
 
         <a href="resume.html">Resume</a>
 
+        <!-- Contact -->
+        <a
+          class="btn purple1 funnel-nav-contact"
+          href="mailto:kevinarevalofreelanceph@gmail.com?subject=Sales%20Funnel%20Design%20Inquiry"
+          data-cta="Contact Me"
+        >
+          Contact Me
+        </a>
+
+        <!-- Social Links -->
         <div class="socials" aria-label="Social links">
-          <a href="https://www.linkedin.com/in/kevin-arevalo-44ba21239/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+
+          <a
+            href="https://www.linkedin.com/in/kevin-arevalo-44ba21239/"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="LinkedIn"
+          >
             <img src="assets/LinkedIn_Icon.svg" alt="">
           </a>
+
         </div>
 
-        <button class="mobile-toggle" type="button" aria-label="Open menu" aria-expanded="false">
-          ☰
+        <!-- Mobile Menu -->
+        <button
+          class="mobile-toggle"
+          type="button"
+          aria-label="Open menu"
+          aria-expanded="false"
+        >
+          <span></span>
+          <span></span>
+          <span></span>
         </button>
+
       </nav>
     </div>
   </header>
 
-  <main class="funnel-page">
-    <!-- Page introduction -->
-    <section class="funnel-hero">
-      <div class="container funnel-hero-content">
-        <p class="funnel-eyebrow">Marketing Strategy · Portfolio Concept</p>
-        <h1>Sales Funnel Design</h1>
-        <p class="funnel-subtitle">A practical, organic lead-generation funnel for small businesses</p>
-        <p class="funnel-intro">
-          A clear path that turns the right audience into interested leads, builds trust,
-          and helps move qualified prospects toward a sales conversation.
-        </p>
-        <a class="btn purple funnel-cta" href="https://kevinarevaloph.github.io/contact-us/contact-us">Discuss a Funnel for Your Business</a>
 
-        <div class="funnel-stage-nav" aria-label="Sales funnel stages">
-          <a href="#attract">Attract <span aria-hidden="true">→</span></a>
-          <a href="#engage">Engage <span aria-hidden="true">→</span></a>
-          <a href="#capture">Capture <span aria-hidden="true">→</span></a>
-          <a href="#nurture">Nurture <span aria-hidden="true">→</span></a>
-          <a href="#convert">Convert</a>
+  <!-- =====================================================
+       MAIN CONTENT
+       ===================================================== -->
+
+  <main class="funnel-page">
+
+    <!-- ===================================================
+         HERO
+         =================================================== -->
+
+    <section class="funnel-hero">
+      <div class="container">
+
+        <div class="funnel-hero-layout">
+
+          <div class="funnel-hero-content">
+
+            <p class="funnel-eyebrow">
+              <span></span>
+              Marketing Strategy / Portfolio Concept
+            </p>
+
+            <h1>
+              A smarter path
+              <span>from visitor to client.</span>
+            </h1>
+
+            <p class="funnel-subtitle">
+              Sales Funnel Design
+            </p>
+
+            <p class="funnel-intro">
+              A practical, organic lead-generation funnel for small
+              businesses. A clear path that turns the right audience
+              into interested leads, builds trust, and helps move
+              qualified prospects toward a sales conversation.
+            </p>
+
+            <div class="funnel-hero-actions">
+
+              <a
+                class="funnel-button funnel-button-primary"
+                href="mailto:kevinarevalofreelanceph@gmail.com?subject=Sales%20Funnel%20Design%20Inquiry"
+              >
+                Discuss Your Funnel
+                <span aria-hidden="true">↗</span>
+              </a>
+
+              <a class="funnel-hero-text-link" href="#funnel-journey">
+                Explore the process
+                <span aria-hidden="true">↓</span>
+              </a>
+
+            </div>
+
+          </div>
+
+
+          <!-- Hero Side Panel -->
+          <aside class="funnel-hero-aside">
+
+            <div class="funnel-hero-card">
+
+              <p class="funnel-hero-card-label">
+                The customer journey
+              </p>
+
+              <div class="funnel-mini-stages">
+
+                <div class="funnel-mini-stage">
+                  <span>01</span>
+                  <strong>Attract</strong>
+                  <i></i>
+                </div>
+
+                <div class="funnel-mini-stage">
+                  <span>02</span>
+                  <strong>Engage</strong>
+                  <i></i>
+                </div>
+
+                <div class="funnel-mini-stage">
+                  <span>03</span>
+                  <strong>Capture</strong>
+                  <i></i>
+                </div>
+
+                <div class="funnel-mini-stage">
+                  <span>04</span>
+                  <strong>Nurture</strong>
+                  <i></i>
+                </div>
+
+                <div class="funnel-mini-stage">
+                  <span>05</span>
+                  <strong>Convert</strong>
+                  <i></i>
+                </div>
+
+              </div>
+
+              <p class="funnel-hero-card-note">
+                One connected process. Five purposeful stages.
+              </p>
+
+            </div>
+
+            <div class="funnel-hero-aside-caption">
+              <span>Strategy</span>
+              <span>Execution</span>
+              <span>Conversion</span>
+            </div>
+
+          </aside>
+
         </div>
+
+
+        <!-- Funnel Stage Navigation -->
+        <nav class="funnel-stage-nav" aria-label="Sales funnel stages">
+
+          <span class="funnel-stage-nav-label">
+            Explore the stages
+          </span>
+
+          <div class="funnel-stage-nav-links">
+            <a href="#attract">Attract <span aria-hidden="true">↘</span></a>
+            <a href="#engage">Engage <span aria-hidden="true">↘</span></a>
+            <a href="#capture">Capture <span aria-hidden="true">↘</span></a>
+            <a href="#nurture">Nurture <span aria-hidden="true">↘</span></a>
+            <a href="#convert">Convert <span aria-hidden="true">↘</span></a>
+          </div>
+
+        </nav>
+
       </div>
     </section>
 
-    <!-- Funnel overview -->
-    <section class="funnel-overview section">
+
+    <!-- ===================================================
+         FUNNEL OVERVIEW
+         =================================================== -->
+
+    <section class="funnel-overview section" id="funnel-journey">
       <div class="container">
+
+        <!-- Section Heading -->
         <div class="funnel-section-heading">
-          <p class="funnel-label">The customer journey</p>
-          <h2>From First Visit to New Client</h2>
-          <p>Each stage has one main job and one clear next step. The example below uses organic content and a free consultation or audit as the lead offer.</p>
-        </div>
 
-        <div class="funnel-layout">
-          <div class="funnel-stages">
-            <article class="funnel-stage stage-attract" id="attract">
-              <div class="stage-number">01</div>
-              <div class="stage-copy">
-                <p class="stage-kicker">Top of funnel</p>
-                <h3>Attract</h3>
-                <p class="stage-summary">Help the right people discover your business.</p>
-                <p class="stage-detail">Share useful, relevant content that answers questions your potential customers are already asking.</p>
-                <div class="stage-tags"><span>LinkedIn</span><span>Instagram</span><span>Blog</span><span>Short videos</span></div>
-              </div>
-            </article>
+          <div>
+            <p class="funnel-label">01 / The Customer Journey</p>
 
-            <div class="stage-connector" aria-hidden="true">↓</div>
-
-            <article class="funnel-stage stage-engage" id="engage">
-              <div class="stage-number">02</div>
-              <div class="stage-copy">
-                <p class="stage-kicker">Build interest</p>
-                <h3>Engage</h3>
-                <p class="stage-summary">Give visitors a reason to learn more.</p>
-                <p class="stage-detail">Send interested people to a focused landing page that explains the problem, the solution, benefits, and what happens next.</p>
-                <div class="stage-tags"><span>Landing page</span><span>Clear message</span><span>Social proof</span></div>
-              </div>
-            </article>
-
-            <div class="stage-connector" aria-hidden="true">↓</div>
-
-            <article class="funnel-stage stage-capture" id="capture">
-              <div class="stage-number">03</div>
-              <div class="stage-copy">
-                <p class="stage-kicker">Become a lead</p>
-                <h3>Capture</h3>
-                <p class="stage-summary">Make it easy for prospects to raise their hand.</p>
-                <p class="stage-detail">Offer a free mini-audit or consultation and use a short form to collect the details needed to follow up.</p>
-                <div class="stage-tags"><span>Name</span><span>Email</span><span>Business</span><span>Main challenge</span></div>
-              </div>
-            </article>
-
-            <div class="stage-connector" aria-hidden="true">↓</div>
-
-            <article class="funnel-stage stage-nurture" id="nurture">
-              <div class="stage-number">04</div>
-              <div class="stage-copy">
-                <p class="stage-kicker">Build trust</p>
-                <h3>Nurture</h3>
-                <p class="stage-summary">Stay helpful while the prospect considers their options.</p>
-                <p class="stage-detail">Send a short follow-up sequence with useful advice, a relevant example, and a simple invitation to talk.</p>
-                <div class="stage-tags"><span>Thank-you email</span><span>Helpful tip</span><span>Case study</span><span>Call invitation</span></div>
-              </div>
-            </article>
-
-            <div class="stage-connector" aria-hidden="true">↓</div>
-
-            <article class="funnel-stage stage-convert" id="convert">
-              <div class="stage-number">05</div>
-              <div class="stage-copy">
-                <p class="stage-kicker">Sales conversation</p>
-                <h3>Convert</h3>
-                <p class="stage-summary">Turn a qualified lead into a paying client.</p>
-                <p class="stage-detail">Understand the business goal, recommend a suitable service, answer questions, and agree on the next step.</p>
-                <div class="stage-tags"><span>Discovery call</span><span>Proposal</span><span>Next steps</span></div>
-              </div>
-            </article>
+            <h2>
+              From first visit
+              <span>to new client.</span>
+            </h2>
           </div>
 
-          <aside class="funnel-side-notes" aria-label="Examples for each funnel stage">
-            <article class="funnel-note note-blue">
-              <p class="note-number">01 / Attract</p>
-              <h3>Example Channels &amp; Content</h3>
-              <ul>
-                <li><strong>LinkedIn:</strong> “5 Digital Marketing Tips for Small Businesses”</li>
-                <li><strong>Instagram:</strong> quick tips and behind-the-scenes posts</li>
-                <li><strong>Blog:</strong> helpful guides and industry insights</li>
-                <li><strong>Community:</strong> answer questions and join relevant discussions</li>
-              </ul>
+          <p class="funnel-heading-description">
+            Each stage has one main job and one clear next step.
+            This example uses organic content and a free consultation
+            or audit as the lead offer.
+          </p>
+
+        </div>
+
+
+        <!-- Funnel Layout -->
+        <div class="funnel-layout">
+
+
+          <!-- =================================================
+               LEFT COLUMN: FUNNEL STAGES
+               ================================================= -->
+
+          <div class="funnel-stages">
+
+
+            <!-- STAGE 01: ATTRACT -->
+            <article
+              class="funnel-stage stage-attract"
+              id="attract"
+            >
+
+              <div class="stage-number">01</div>
+
+              <div class="stage-copy">
+
+                <p class="stage-kicker">Top of Funnel / Awareness</p>
+
+                <h3>Attract</h3>
+
+                <p class="stage-summary">
+                  Help the right people discover your business.
+                </p>
+
+                <p class="stage-detail">
+                  Share useful, relevant content that answers
+                  questions your potential customers are already asking.
+                </p>
+
+                <div class="stage-tags">
+                  <span>LinkedIn</span>
+                  <span>Instagram</span>
+                  <span>Blog</span>
+                  <span>Short Videos</span>
+                </div>
+
+              </div>
+
+              <span class="stage-side-label">Awareness</span>
+
             </article>
 
+
+            <div class="stage-connector" aria-hidden="true">
+              <span>↓</span>
+            </div>
+
+
+            <!-- STAGE 02: ENGAGE -->
+            <article
+              class="funnel-stage stage-engage"
+              id="engage"
+            >
+
+              <div class="stage-number">02</div>
+
+              <div class="stage-copy">
+
+                <p class="stage-kicker">Build Interest / Consideration</p>
+
+                <h3>Engage</h3>
+
+                <p class="stage-summary">
+                  Give visitors a reason to learn more.
+                </p>
+
+                <p class="stage-detail">
+                  Send interested people to a focused landing page
+                  that explains the problem, the solution, benefits,
+                  and what happens next.
+                </p>
+
+                <div class="stage-tags">
+                  <span>Landing Page</span>
+                  <span>Clear Message</span>
+                  <span>Social Proof</span>
+                </div>
+
+              </div>
+
+              <span class="stage-side-label">Interest</span>
+
+            </article>
+
+
+            <div class="stage-connector" aria-hidden="true">
+              <span>↓</span>
+            </div>
+
+
+            <!-- STAGE 03: CAPTURE -->
+            <article
+              class="funnel-stage stage-capture"
+              id="capture"
+            >
+
+              <div class="stage-number">03</div>
+
+              <div class="stage-copy">
+
+                <p class="stage-kicker">Lead Generation / Action</p>
+
+                <h3>Capture</h3>
+
+                <p class="stage-summary">
+                  Make it easy for prospects to raise their hand.
+                </p>
+
+                <p class="stage-detail">
+                  Offer a free mini-audit or consultation and use
+                  a short form to collect the details needed to follow up.
+                </p>
+
+                <div class="stage-tags">
+                  <span>Name</span>
+                  <span>Email</span>
+                  <span>Business</span>
+                  <span>Main Challenge</span>
+                </div>
+
+              </div>
+
+              <span class="stage-side-label">Lead</span>
+
+            </article>
+
+
+            <div class="stage-connector" aria-hidden="true">
+              <span>↓</span>
+            </div>
+
+
+            <!-- STAGE 04: NURTURE -->
+            <article
+              class="funnel-stage stage-nurture"
+              id="nurture"
+            >
+
+              <div class="stage-number">04</div>
+
+              <div class="stage-copy">
+
+                <p class="stage-kicker">Relationship / Trust</p>
+
+                <h3>Nurture</h3>
+
+                <p class="stage-summary">
+                  Stay helpful while the prospect considers their options.
+                </p>
+
+                <p class="stage-detail">
+                  Send a short follow-up sequence with useful advice,
+                  a relevant example, and a simple invitation to talk.
+                </p>
+
+                <div class="stage-tags">
+                  <span>Thank-You Email</span>
+                  <span>Helpful Tip</span>
+                  <span>Case Study</span>
+                  <span>Call Invitation</span>
+                </div>
+
+              </div>
+
+              <span class="stage-side-label">Trust</span>
+
+            </article>
+
+
+            <div class="stage-connector" aria-hidden="true">
+              <span>↓</span>
+            </div>
+
+
+            <!-- STAGE 05: CONVERT -->
+            <article
+              class="funnel-stage stage-convert"
+              id="convert"
+            >
+
+              <div class="stage-number">05</div>
+
+              <div class="stage-copy">
+
+                <p class="stage-kicker">Sales Conversation / Decision</p>
+
+                <h3>Convert</h3>
+
+                <p class="stage-summary">
+                  Turn a qualified lead into a paying client.
+                </p>
+
+                <p class="stage-detail">
+                  Understand the business goal, recommend a suitable
+                  service, answer questions, and agree on the next step.
+                </p>
+
+                <div class="stage-tags">
+                  <span>Discovery Call</span>
+                  <span>Proposal</span>
+                  <span>Next Steps</span>
+                </div>
+
+              </div>
+
+              <span class="stage-side-label">Conversion</span>
+
+            </article>
+
+          </div>
+
+
+          <!-- =================================================
+               RIGHT COLUMN: STAGE EXAMPLES
+               ================================================= -->
+
+          <aside
+            class="funnel-side-notes"
+            aria-label="Examples for each funnel stage"
+          >
+
+            <div class="funnel-notes-heading">
+              <p class="funnel-label">Practical Examples</p>
+              <h3>What each stage looks like.</h3>
+            </div>
+
+
+            <!-- ATTRACT NOTE -->
+            <article class="funnel-note note-blue">
+
+              <p class="note-number">01 / Attract</p>
+
+              <h3>Example Channels &amp; Content</h3>
+
+              <ul>
+                <li>
+                  <strong>LinkedIn:</strong>
+                  “5 Digital Marketing Tips for Small Businesses”
+                </li>
+
+                <li>
+                  <strong>Instagram:</strong>
+                  Quick tips and behind-the-scenes posts
+                </li>
+
+                <li>
+                  <strong>Blog:</strong>
+                  Helpful guides and industry insights
+                </li>
+
+                <li>
+                  <strong>Community:</strong>
+                  Answer questions and join relevant discussions
+                </li>
+              </ul>
+
+            </article>
+
+
+            <!-- ENGAGE NOTE -->
             <article class="funnel-note note-green">
+
               <p class="note-number">02 / Engage</p>
+
               <h3>Landing Page Structure</h3>
+
               <ul>
                 <li>Clear headline and promise</li>
                 <li>Problem and solution</li>
@@ -196,116 +605,352 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                 <li>Testimonials or relevant examples</li>
                 <li>One clear call to action</li>
               </ul>
+
             </article>
 
+
+            <!-- CAPTURE NOTE -->
             <article class="funnel-note note-purple">
+
               <p class="note-number">03 / Capture</p>
+
               <h3>Example Form Fields</h3>
+
               <ul>
                 <li>Business name</li>
                 <li>Contact name and email</li>
                 <li>Business type</li>
                 <li>Main marketing challenge</li>
               </ul>
-              <p class="note-footnote">Keep the form short so it is easy to complete on mobile.</p>
+
+              <p class="note-footnote">
+                Keep the form short so it is easy to complete on mobile.
+              </p>
+
             </article>
 
+
+            <!-- NURTURE NOTE -->
             <article class="funnel-note note-orange">
+
               <p class="note-number">04 / Nurture</p>
+
               <h3>Example 5-Day Follow-Up</h3>
+
               <ul>
-                <li><strong>Day 0:</strong> confirmation and thank-you</li>
-                <li><strong>Day 1:</strong> useful tip or mini-audit</li>
-                <li><strong>Day 3:</strong> relevant case study or example</li>
-                <li><strong>Day 5:</strong> invite them to book a call</li>
-                <li><strong>Ongoing:</strong> helpful content, when appropriate</li>
+                <li>
+                  <strong>Day 0:</strong>
+                  Confirmation and thank-you
+                </li>
+
+                <li>
+                  <strong>Day 1:</strong>
+                  Useful tip or mini-audit
+                </li>
+
+                <li>
+                  <strong>Day 3:</strong>
+                  Relevant case study or example
+                </li>
+
+                <li>
+                  <strong>Day 5:</strong>
+                  Invite them to book a call
+                </li>
+
+                <li>
+                  <strong>Ongoing:</strong>
+                  Helpful content, when appropriate
+                </li>
               </ul>
+
             </article>
 
+
+            <!-- CONVERT NOTE -->
             <article class="funnel-note note-teal">
+
               <p class="note-number">05 / Convert</p>
+
               <h3>What Happens in the Call</h3>
+
               <ul>
                 <li>Understand goals and challenges</li>
                 <li>Recommend a suitable service</li>
                 <li>Answer questions and concerns</li>
                 <li>Send a proposal with clear next steps</li>
               </ul>
+
             </article>
+
           </aside>
+
         </div>
       </div>
     </section>
 
-    <!-- Supporting implementation panels -->
+
+    <!-- ===================================================
+         IMPLEMENTATION SECTION
+         =================================================== -->
+
     <section class="funnel-implementation">
       <div class="container">
+
+        <div class="funnel-section-heading funnel-implementation-heading">
+
+          <div>
+            <p class="funnel-label">02 / Putting It into Practice</p>
+
+            <h2>
+              From strategy
+              <span>to execution.</span>
+            </h2>
+          </div>
+
+          <p class="funnel-heading-description">
+            A funnel needs more than a good idea. It also needs
+            the right tools, measurable goals, and a manageable
+            implementation plan.
+          </p>
+
+        </div>
+
+
         <div class="funnel-bottom-grid">
+
+
+          <!-- TOOLS -->
           <article class="funnel-bottom-card tools-card">
-            <span class="bottom-card-icon" aria-hidden="true">↗</span>
-            <h2>Tools You Can Use</h2>
+
+            <div class="bottom-card-top">
+              <span class="bottom-card-number">01</span>
+              <span class="bottom-card-icon" aria-hidden="true">↗</span>
+            </div>
+
+            <h3>Tools You Can Use</h3>
+
+            <p class="bottom-card-intro">
+              A simple toolkit to help manage the process.
+            </p>
+
             <ul>
-              <li><strong>Google Sites or a website:</strong> landing page</li>
-              <li><strong>Tally or a website form:</strong> lead capture</li>
-              <li><strong>Google Sheets:</strong> simple lead tracking</li>
-              <li><strong>Google Analytics:</strong> traffic and conversions</li>
-              <li><strong>Email platform:</strong> follow-up messages</li>
+              <li>
+                <strong>Google Sites or a website:</strong>
+                Landing page
+              </li>
+
+              <li>
+                <strong>Tally or a website form:</strong>
+                Lead capture
+              </li>
+
+              <li>
+                <strong>Google Sheets:</strong>
+                Simple lead tracking
+              </li>
+
+              <li>
+                <strong>Google Analytics:</strong>
+                Traffic and conversions
+              </li>
+
+              <li>
+                <strong>Email platform:</strong>
+                Follow-up messages
+              </li>
             </ul>
+
           </article>
 
+
+          <!-- METRICS -->
           <article class="funnel-bottom-card metrics-card">
-            <span class="bottom-card-icon" aria-hidden="true">▥</span>
-            <h2>Key Metrics to Track</h2>
+
+            <div class="bottom-card-top">
+              <span class="bottom-card-number">02</span>
+              <span class="bottom-card-icon" aria-hidden="true">▥</span>
+            </div>
+
+            <h3>Key Metrics to Track</h3>
+
+            <p class="bottom-card-intro">
+              Measure what matters at every stage.
+            </p>
+
             <ul>
-              <li><strong>Reach:</strong> content views and website visitors</li>
-              <li><strong>Engagement:</strong> clicks, replies, and time on page</li>
-              <li><strong>Leads:</strong> form submissions and inquiries</li>
-              <li><strong>Quality:</strong> qualified leads and calls booked</li>
-              <li><strong>Revenue:</strong> clients won and sales value</li>
+              <li>
+                <strong>Reach:</strong>
+                Content views and website visitors
+              </li>
+
+              <li>
+                <strong>Engagement:</strong>
+                Clicks, replies, and time on page
+              </li>
+
+              <li>
+                <strong>Leads:</strong>
+                Form submissions and inquiries
+              </li>
+
+              <li>
+                <strong>Quality:</strong>
+                Qualified leads and calls booked
+              </li>
+
+              <li>
+                <strong>Revenue:</strong>
+                Clients won and sales value
+              </li>
             </ul>
+
           </article>
 
+
+          <!-- 30-DAY PLAN -->
           <article class="funnel-bottom-card plan-card">
-            <span class="bottom-card-icon" aria-hidden="true">✓</span>
-            <h2>First 30 Days Plan</h2>
+
+            <div class="bottom-card-top">
+              <span class="bottom-card-number">03</span>
+              <span class="bottom-card-icon" aria-hidden="true">✓</span>
+            </div>
+
+            <h3>First 30 Days Plan</h3>
+
+            <p class="bottom-card-intro">
+              A manageable starting point for implementation.
+            </p>
+
             <ol>
-              <li><strong>Week 1</strong><span>Define the offer, landing page, and form.</span></li>
-              <li><strong>Week 2</strong><span>Publish useful organic content three times.</span></li>
-              <li><strong>Week 3</strong><span>Follow up with leads and share helpful examples.</span></li>
-              <li><strong>Week 4</strong><span>Review results and improve the weakest step.</span></li>
+
+              <li>
+                <strong>Week 1</strong>
+                <span>
+                  Define the offer, landing page, and form.
+                </span>
+              </li>
+
+              <li>
+                <strong>Week 2</strong>
+                <span>
+                  Publish useful organic content three times.
+                </span>
+              </li>
+
+              <li>
+                <strong>Week 3</strong>
+                <span>
+                  Follow up with leads and share helpful examples.
+                </span>
+              </li>
+
+              <li>
+                <strong>Week 4</strong>
+                <span>
+                  Review results and improve the weakest step.
+                </span>
+              </li>
+
             </ol>
-            <p class="plan-callout">Keep it simple. Be consistent. Improve with real results.</p>
+
+            <p class="plan-callout">
+              Keep it simple. Be consistent. Improve with real results.
+            </p>
+
           </article>
+
         </div>
       </div>
     </section>
 
-    <!-- Final CTA -->
+
+    <!-- ===================================================
+         FINAL CTA
+         =================================================== -->
+
     <section class="funnel-final-cta">
       <div class="container">
-        <p class="funnel-eyebrow">A simple system, built around your goals</p>
-        <h2>Need a Clearer Path from Visitors to Leads?</h2>
-        <p>I can help map out the landing page, lead capture, follow-up, and tracking steps to fit your business and audience.</p>
-        <a class="btn purple" href="mailto:kevinarevalofreelanceph@gmail.com?subject=Sales%20Funnel%20Design%20Inquiry">Let's Discuss Your Funnel</a>
+
+        <div class="funnel-final-cta-content">
+
+          <div class="funnel-final-cta-copy">
+
+            <p class="funnel-eyebrow">
+              A Simple System / Built Around Your Goals
+            </p>
+
+            <h2>
+              Need a clearer path from visitors to leads?
+            </h2>
+
+            <p>
+              I can help map out the landing page, lead capture,
+              follow-up, and tracking steps to fit your business
+              and audience.
+            </p>
+
+          </div>
+
+          <a
+            class="funnel-final-button"
+            href="mailto:kevinarevalofreelanceph@gmail.com?subject=Sales%20Funnel%20Design%20Inquiry"
+            data-cta="Discuss Sales Funnel"
+          >
+            Let's Discuss Your Funnel
+            <span aria-hidden="true">↗</span>
+          </a>
+
+        </div>
+
       </div>
     </section>
+
   </main>
+
+
+  <!-- =====================================================
+       SIGNATURE
+       ===================================================== -->
 
   <section class="va-signature">
     <div class="container">
+
       <div class="signature-content">
+
         <p class="signature-name">Kevin Arevalo</p>
-        <p class="signature-title">Digital Marketing | Content Creation | Lead Generation</p>
+
+        <p class="signature-title">
+          Digital Marketing | Content Creation | Lead Generation
+        </p>
+
       </div>
+
     </div>
   </section>
 
+
+  <!-- =====================================================
+       FOOTER
+       ===================================================== -->
+
   <footer class="footer">
     <div class="container">
-      <p>&copy; 2026 Kevin Arevalo. All rights reserved.</p>
+
+      <p>
+        &copy; 2026 Kevin Arevalo. All rights reserved.
+      </p>
+
+      <a class="funnel-back-top" href="#top">
+        Back to top ↑
+      </a>
+
     </div>
   </footer>
 
+
+  <!-- Main JavaScript -->
   <script src="script.js"></script>
+
 </body>
 </html>
