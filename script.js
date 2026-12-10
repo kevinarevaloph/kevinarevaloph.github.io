@@ -283,6 +283,32 @@ ${message}
     });
   });
 
+
+
+  // =====================================================
+  // INTRODUCTION VIDEO - CLICK TO PLAY
+  // =====================================================
+
+  const playIntroVideo = document.getElementById("playIntroVideo");
+  const introVideoWrapper = document.getElementById("introVideoWrapper");
+
+  if (playIntroVideo && introVideoWrapper) {
+    playIntroVideo.addEventListener("click", function () {
+
+      const iframe = document.createElement("iframe");
+
+      iframe.src = "https://www.canva.com/design/DAHdRs57XFU/TN30XXFBzTbZfh6nmgJRQQ/watch?embed&autoplay=1";
+      iframe.title = "If You Disappeared for One Week, Would Your Marketing Still Run?";
+      iframe.allow = "autoplay; fullscreen";
+      iframe.allowFullscreen = true;
+      iframe.loading = "eager";
+
+      introVideoWrapper.replaceChildren(iframe);
+
+    });
+  }
+
+
   // =====================================================
   // AUTOMATIC COPYRIGHT YEAR
   // =====================================================
