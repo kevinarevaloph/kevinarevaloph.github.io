@@ -1826,3 +1826,136 @@ h2 em {
     transform: none;
   }
 }
+
+/* =====================================================
+   CANVA INTRODUCTION VIDEO
+   ===================================================== */
+
+.intro-video-section {
+  width: 100%;
+  padding: 32px 0 64px;
+}
+
+.intro-video-wrapper {
+  position: relative;
+  width: 100%;
+  max-width: 1000px;
+  height: 0;
+  padding-top: 57.1429%;
+  margin: 0 auto;
+  overflow: hidden;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(63, 69, 81, 0.16);
+  background: #172033;
+}
+
+.intro-video-wrapper iframe {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  border: 0;
+}
+
+/* Mobile spacing */
+@media (max-width: 768px) {
+  .intro-video-section {
+    padding: 24px 0 44px;
+  }
+
+  .intro-video-wrapper {
+    border-radius: 6px;
+  }
+}
+
+/* =====================================================
+   INTRODUCTION VIDEO THUMBNAIL
+   ===================================================== */
+
+.intro-video-wrapper {
+  position: relative;
+  width: 100%;
+  max-width: 1000px;
+  aspect-ratio: 16 / 9;
+  height: auto;
+  padding: 0;
+  margin: 0 auto;
+  overflow: hidden;
+  border-radius: 8px;
+  background: #101827;
+  box-shadow: 0 2px 8px rgba(63, 69, 81, 0.16);
+}
+
+.video-thumbnail {
+  position: absolute;
+  inset: 0;
+  display: block;
+  width: 100%;
+  height: 100%;
+  padding: 0;
+  border: 0;
+  cursor: pointer;
+  background: #101827;
+}
+
+.video-thumbnail img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.4s ease;
+}
+
+.video-thumbnail:hover img {
+  transform: scale(1.025);
+}
+
+.video-play-button {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 76px;
+  height: 76px;
+  border-radius: 50%;
+  background: #f97316;
+  transform: translate(-50%, -50%);
+  box-shadow: 0 6px 24px rgba(0, 0, 0, 0.25);
+  transition: transform 0.25s ease, background 0.25s ease;
+}
+
+.video-thumbnail:hover .video-play-button {
+  background: #ea580c;
+  transform: translate(-50%, -50%) scale(1.08);
+}
+
+.video-play-button span {
+  width: 0;
+  height: 0;
+  margin-left: 5px;
+  border-top: 11px solid transparent;
+  border-bottom: 11px solid transparent;
+  border-left: 17px solid #ffffff;
+}
+
+.intro-video-wrapper iframe {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  border: 0;
+}
+
+@media (max-width: 768px) {
+  .intro-video-wrapper {
+    border-radius: 6px;
+  }
+
+  .video-play-button {
+    width: 58px;
+    height: 58px;
+  }
+}
+
