@@ -5,10 +5,11 @@
    ========================================================= */
 
 /* =========================================================
-   1. ROOT VARIABLES
+   1. ARTICLE VARIABLES
+   Scoped to article pages only
    ========================================================= */
 
-:root {
+.ka-article-page {
   --ka-navy: #172033;
   --ka-navy-2: #202c43;
   --ka-orange: #f97316;
@@ -18,18 +19,16 @@
   --ka-ink: #20283a;
   --ka-muted: #697184;
   --ka-line: #e9e6df;
-}
 
-/* =========================================================
-   2. GLOBAL ARTICLE STYLES
-   ========================================================= */
-
-.ka-article-page {
   margin: 0;
   color: var(--ka-ink);
   background: var(--ka-paper);
   font-family: "Poppins", sans-serif;
 }
+
+/* =========================================================
+   2. GLOBAL ARTICLE STYLES
+   ========================================================= */
 
 .ka-article-page *,
 .ka-article-page *::before,
@@ -45,7 +44,7 @@
    3. READING PROGRESS INDICATOR
    ========================================================= */
 
-.ka-reading-progress {
+.ka-article-page .ka-reading-progress {
   position: fixed;
   z-index: 1100;
   inset: 0 auto auto 0;
@@ -55,7 +54,7 @@
 }
 
 /* =========================================================
-   4. HEADER / NAVIGATION
+   4. HEADER / LEGACY NAVIGATION
    Matches the Digital Dealer navigation design
    ========================================================= */
 
@@ -162,7 +161,7 @@
 }
 
 /* =========================================================
-   5. PROJECTS DROPDOWN
+   5. LEGACY PROJECTS DROPDOWN
    ========================================================= */
 
 .ka-article-page .nav-dropdown {
@@ -289,7 +288,8 @@
   position: relative;
   z-index: 1;
   width: min(900px, calc(100% - 48px));
-  margin: auto;
+  margin: 0 auto;
+  text-align: center;
 }
 
 /* Category */
@@ -297,6 +297,7 @@
 .ka-article-page .article-category {
   display: flex;
   align-items: center;
+  justify-content: center;
   gap: 10px;
   margin: 0 0 20px;
   color: #ffb17c;
@@ -310,29 +311,35 @@
   content: "";
   width: 25px;
   height: 2px;
+  flex: 0 0 25px;
   background: var(--ka-orange);
 }
 
 /* Article title */
 
 .ka-article-page .article-header h1 {
+  width: 100%;
   max-width: 850px;
-  margin: 0;
+  margin: 0 auto;
   color: #fff;
   font-size: clamp(36px, 5.2vw, 64px);
   line-height: 1.12;
   letter-spacing: -2.4px;
   font-weight: 700;
+  text-align: center;
+  text-wrap: balance;
 }
 
 /* Article description */
 
 .ka-article-page .article-meta {
+  width: 100%;
   max-width: 720px;
-  margin: 23px 0 0;
+  margin: 23px auto 0;
   color: #c4cad5;
   font-size: 14px;
   line-height: 1.9;
+  text-align: center;
 }
 
 /* =========================================================
@@ -676,9 +683,10 @@
 
 /* =========================================================
    16. REVEAL ANIMATIONS
+   Scoped to article pages only
    ========================================================= */
 
-.ka-reveal {
+.ka-article-page .ka-reveal {
   opacity: 0;
   transform: translateY(18px);
   transition:
@@ -686,7 +694,7 @@
     transform 0.6s ease;
 }
 
-.ka-reveal.ka-visible {
+.ka-article-page .ka-reveal.ka-visible {
   opacity: 1;
   transform: translateY(0);
 }
@@ -729,8 +737,7 @@
 }
 
 /* =========================================================
-   19. MOBILE NAVIGATION
-   Matches the Digital Dealer mobile navigation pattern
+   19. MOBILE NAVIGATION — LEGACY HEADER
    ========================================================= */
 
 @media (max-width: 760px) {
@@ -907,8 +914,22 @@
     width: calc(100% - 34px);
   }
 
+  .ka-article-page .article-header .container {
+    text-align: center;
+  }
+
+  .ka-article-page .article-category {
+    justify-content: center;
+  }
+
   .ka-article-page .article-header h1 {
+    font-size: clamp(34px, 8vw, 48px);
     letter-spacing: -1.5px;
+    text-align: center;
+  }
+
+  .ka-article-page .article-meta {
+    text-align: center;
   }
 
   /* Featured image */
@@ -976,7 +997,7 @@
     transition-duration: 0.01ms !important;
   }
 
-  .ka-reveal {
+  .ka-article-page .ka-reveal {
     opacity: 1;
     transform: none;
   }
@@ -984,7 +1005,7 @@
 }
 
 /* =========================================================
-   SHARED HEADER — MATCHES DIGITAL DEALER PAGE
+   22. MODERN HEADER — DIGITAL DEALER STYLE
    ========================================================= */
 
 .ka-article-page .dd-header {
@@ -993,6 +1014,7 @@
   z-index: 1000;
   background: rgba(23, 32, 51, 0.96);
   backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
   border-bottom: 1px solid rgba(255, 255, 255, 0.09);
 }
 
@@ -1002,6 +1024,7 @@
 }
 
 .ka-article-page .dd-nav {
+  position: relative;
   min-height: 76px;
   display: flex;
   align-items: center;
@@ -1013,9 +1036,11 @@
   display: flex;
   align-items: center;
   flex: 0 0 auto;
+  text-decoration: none;
 }
 
 .ka-article-page .dd-brand img {
+  display: block;
   width: 39px;
   height: 39px;
   object-fit: contain;
@@ -1058,10 +1083,13 @@
   color: #f97316;
 }
 
+/* Modern dropdown panel */
+
 .ka-article-page .dd-dropdown-menu {
   position: absolute;
   top: calc(100% + 8px);
   left: -18px;
+  z-index: 1200;
   min-width: 180px;
   padding: 9px;
   border: 1px solid rgba(255, 255, 255, 0.1);
@@ -1071,14 +1099,22 @@
   opacity: 0;
   visibility: hidden;
   transform: translateY(8px);
-  transition: 0.2s ease;
+  transition:
+    opacity 0.2s ease,
+    visibility 0.2s ease,
+    transform 0.2s ease;
 }
 
-.ka-article-page .dd-dropdown.open .dd-dropdown-menu,
-.ka-article-page .dd-dropdown:focus-within .dd-dropdown-menu {
-  opacity: 1;
-  visibility: visible;
-  transform: translateY(0);
+/* Desktop hover, keyboard and JS-controlled dropdown */
+
+@media (min-width: 761px) {
+  .ka-article-page .dd-dropdown:hover .dd-dropdown-menu,
+  .ka-article-page .dd-dropdown.open .dd-dropdown-menu,
+  .ka-article-page .dd-dropdown:focus-within .dd-dropdown-menu {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0);
+  }
 }
 
 .ka-article-page .dd-dropdown-menu a {
@@ -1095,6 +1131,8 @@
   background: rgba(249, 115, 22, 0.16);
   color: #ffad75;
 }
+
+/* Contact button */
 
 .ka-article-page .dd-nav-links .dd-contact {
   padding: 12px 17px;
@@ -1113,12 +1151,16 @@
   margin-left: 7px;
 }
 
+/* Social link */
+
 .ka-article-page .dd-social img {
+  display: block;
   width: 20px;
   height: 20px;
-  display: block;
   filter: brightness(0) invert(1);
 }
+
+/* Mobile menu toggle */
 
 .ka-article-page .dd-menu-toggle {
   display: none;
@@ -1138,10 +1180,11 @@
 }
 
 /* =========================================================
-   TABLET
+   23. MODERN HEADER — TABLET
    ========================================================= */
 
 @media (max-width: 900px) {
+
   .ka-article-page .dd-nav-links {
     gap: 16px;
   }
@@ -1150,13 +1193,15 @@
   .ka-article-page .dd-dropdown-toggle {
     font-size: 11px;
   }
+
 }
 
 /* =========================================================
-   MOBILE NAVIGATION
+   24. MODERN HEADER — MOBILE
    ========================================================= */
 
 @media (max-width: 760px) {
+
   .ka-article-page .dd-container {
     width: min(100% - 36px, 600px);
   }
@@ -1170,11 +1215,14 @@
     margin-left: auto;
   }
 
+  /* Mobile navigation panel */
+
   .ka-article-page .dd-nav-links {
     position: absolute;
     top: 68px;
     left: 0;
     right: 0;
+    z-index: 1100;
     display: none;
     flex-direction: column;
     align-items: stretch;
@@ -1198,16 +1246,22 @@
     font-size: 13px;
   }
 
+  /* Mobile contact button */
+
   .ka-article-page .dd-nav-links .dd-contact {
     margin-top: 10px;
     padding: 13px 15px;
     text-align: center;
   }
 
+  /* Social link */
+
   .ka-article-page .dd-social {
     align-self: flex-start;
     padding: 15px 3px !important;
   }
+
+  /* Mobile dropdown */
 
   .ka-article-page .dd-dropdown-menu {
     position: static;
@@ -1218,10 +1272,11 @@
     transform: none;
     box-shadow: none;
     background: #202c43;
+    transition: none;
   }
 
   .ka-article-page .dd-dropdown.open .dd-dropdown-menu {
     display: block;
   }
-}
 
+}
