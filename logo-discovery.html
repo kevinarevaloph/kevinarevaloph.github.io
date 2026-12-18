@@ -1,0 +1,1825 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Logo Discovery | Most Motivated | Kevin Arevalo</title>
+<meta name="description" content="Logo discovery and brand direction proposal for Most Motivated by Kevin Arevalo.">
+
+<link rel="icon" href="assets/favicon-o.png">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+:root {
+  --cream: #f5efe6;
+  --cream-dark: #eee6da;
+  --card: #faf7f2;
+  --border: #d8cec0;
+  --border-dark: #cfc3b4;
+  --muted: #59616d;
+  --navy: #172033;
+  --orange: #f97316;
+  --orange-dark: #ea580c;
+  --white: #ffffff;
+  --font-body: "DM Sans", sans-serif;
+  --font-heading: "Manrope", sans-serif;
+  --container: 900px;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--cream);
+  color: var(--navy);
+  font-family: var(--font-body);
+  font-size: 15px;
+  line-height: 1.7;
+  -webkit-font-smoothing: antialiased;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button {
+  font: inherit;
+}
+
+.container {
+  width: min(var(--container), calc(100% - 48px));
+  margin: 0 auto;
+}
+
+/* NAVIGATION */
+
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background: rgba(245, 239, 230, 0.94);
+  backdrop-filter: blur(14px);
+  border-bottom: 1px solid var(--border);
+}
+
+.nav-wrap {
+  width: min(1180px, calc(100% - 48px));
+  min-height: 76px;
+  margin: auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+}
+
+.brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  flex-shrink: 0;
+  text-decoration: none;
+}
+
+.brand-logo {
+  display: block;
+  width: 48px;
+  height: 48px;
+  object-fit: contain;
+  flex-shrink: 0;
+}
+
+.brand-copy {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.brand-copy strong {
+  color: var(--navy);
+  font-family: var(--font-heading);
+  font-size: 15px;
+  font-weight: 800;
+  line-height: 1.3;
+}
+
+.brand-copy span {
+  color: var(--muted);
+  font-size: 11px;
+  font-weight: 500;
+  line-height: 1.3;
+}
+
+.primary-nav {
+  display: flex;
+  align-items: center;
+  gap: 25px;
+}
+
+.primary-nav > a,
+.nav-dropdown-toggle {
+  color: var(--muted);
+  font-size: 12px;
+  font-weight: 600;
+  transition: color 0.2s ease;
+}
+
+.primary-nav > a:hover,
+.nav-dropdown-toggle:hover {
+  color: var(--orange-dark);
+}
+
+.primary-nav .nav-cta {
+  padding: 10px 17px;
+  border-radius: 7px;
+  background: var(--navy);
+  color: var(--white);
+}
+
+.primary-nav .nav-cta:hover {
+  background: var(--orange-dark);
+  color: var(--white);
+}
+
+.nav-dropdown {
+  position: relative;
+}
+
+.nav-dropdown-toggle {
+  background: none;
+  border: 0;
+  cursor: pointer;
+}
+
+.nav-dropdown-menu {
+  position: absolute;
+  top: calc(100% + 14px);
+  left: 0;
+  min-width: 190px;
+  padding: 9px;
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  box-shadow: 0 12px 35px rgba(23, 32, 51, 0.1);
+  display: none;
+}
+
+.nav-dropdown.open .nav-dropdown-menu {
+  display: block;
+}
+
+.nav-dropdown-menu a {
+  display: block;
+  padding: 9px 11px;
+  border-radius: 6px;
+  color: var(--muted);
+  font-size: 12px;
+}
+
+.nav-dropdown-menu a:hover {
+  background: var(--cream-dark);
+  color: var(--navy);
+}
+
+.menu-toggle {
+  display: none;
+  width: 40px;
+  height: 40px;
+  background: transparent;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.menu-toggle span {
+  display: block;
+  width: 17px;
+  height: 2px;
+  margin: 4px auto;
+  background: var(--navy);
+}
+
+/* HERO */
+
+.proposal-main {
+  padding: 76px 0 100px;
+}
+
+.hero {
+  padding-bottom: 58px;
+  border-bottom: 1px solid var(--border);
+}
+
+.eyebrow {
+  margin-bottom: 19px;
+  color: var(--orange-dark);
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+
+.hero h1 {
+  max-width: 750px;
+  margin-bottom: 22px;
+  font-family: var(--font-heading);
+  font-size: clamp(38px, 6vw, 66px);
+  font-weight: 800;
+  letter-spacing: -3.5px;
+  line-height: 1.08;
+}
+
+.hero-description {
+  max-width: 650px;
+  color: var(--muted);
+  font-size: 16px;
+  line-height: 1.9;
+}
+
+.proposal-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px 30px;
+  margin-top: 32px;
+  padding-top: 25px;
+  border-top: 1px solid var(--border);
+}
+
+.meta-item {
+  font-size: 12px;
+  color: var(--muted);
+}
+
+.meta-item strong {
+  display: block;
+  margin-bottom: 3px;
+  color: var(--navy);
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+/* BUTTONS */
+
+.button {
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  gap: 9px;
+  padding: 13px 20px;
+  border: 0;
+  border-radius: 7px;
+  background: var(--orange);
+  color: white;
+  font-size: 12px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.button:hover {
+  background: var(--orange-dark);
+  transform: translateY(-2px);
+}
+
+.button svg {
+  width: 17px;
+  height: 17px;
+}
+
+.button-dark {
+  background: var(--navy);
+}
+
+.button-dark:hover {
+  background: var(--orange-dark);
+}
+
+.hero-actions {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 15px;
+  margin-top: 30px;
+}
+
+.helper-text {
+  color: var(--muted);
+  font-size: 11px;
+}
+
+/* SECTIONS */
+
+.proposal-section {
+  padding: 55px 0;
+  border-bottom: 1px solid var(--border);
+}
+
+.section-label {
+  margin-bottom: 12px;
+  color: var(--orange-dark);
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1.7px;
+  text-transform: uppercase;
+}
+
+.section-title {
+  margin-bottom: 17px;
+  font-family: var(--font-heading);
+  font-size: clamp(25px, 4vw, 36px);
+  font-weight: 800;
+  letter-spacing: -1.4px;
+  line-height: 1.2;
+}
+
+.section-description {
+  max-width: 680px;
+  color: var(--muted);
+  line-height: 1.9;
+}
+
+.highlight {
+  margin-top: 25px;
+  padding: 25px 28px;
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-left: 4px solid var(--orange);
+  border-radius: 9px;
+  color: var(--navy);
+  font-family: var(--font-heading);
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 1.8;
+}
+
+/* DISCOVERY CARDS */
+
+.package-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 14px;
+  margin-top: 30px;
+}
+
+.package-card {
+  padding: 24px;
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  transition: transform 0.2s ease, border-color 0.2s ease;
+}
+
+.package-card:hover {
+  transform: translateY(-3px);
+  border-color: var(--orange);
+}
+
+.card-number {
+  display: inline-block;
+  margin-bottom: 17px;
+  color: var(--orange-dark);
+  font-family: var(--font-heading);
+  font-size: 11px;
+  font-weight: 800;
+}
+
+.package-card h3 {
+  margin-bottom: 8px;
+  font-family: var(--font-heading);
+  font-size: 16px;
+  font-weight: 800;
+}
+
+.package-card > p {
+  margin-bottom: 15px;
+  color: var(--muted);
+  font-size: 13px;
+  line-height: 1.8;
+}
+
+.card-questions {
+  padding-top: 14px;
+  border-top: 1px solid var(--border);
+}
+
+.card-questions li {
+  position: relative;
+  margin-bottom: 8px;
+  padding-left: 15px;
+  color: var(--muted);
+  font-size: 12px;
+  line-height: 1.7;
+  list-style: none;
+}
+
+.card-questions li::before {
+  content: "";
+  position: absolute;
+  top: 9px;
+  left: 0;
+  width: 5px;
+  height: 5px;
+  border-radius: 50%;
+  background: var(--orange);
+}
+
+/* INTERACTIVE DISCOVERY CHECKBOX CARDS */
+
+.discovery-check-card {
+  display: block;
+  position: relative;
+  padding: 28px;
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  cursor: pointer;
+  transition: all 0.25s ease;
+}
+
+.discovery-check-card:hover {
+  border-color: var(--orange);
+  transform: translateY(-3px);
+}
+
+.discovery-check-card input {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  opacity: 0;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+}
+
+.check-card-content {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.check-card-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.check-card-number {
+  color: var(--orange-dark);
+  font-family: var(--font-heading);
+  font-size: 11px;
+  font-weight: 800;
+}
+
+.check-card-check {
+  width: 25px;
+  height: 25px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  border: 1.5px solid var(--border-dark);
+  border-radius: 6px;
+  background: transparent;
+  transition: all 0.2s ease;
+}
+
+.check-card-check svg {
+  width: 16px;
+  height: 16px;
+  fill: none;
+  stroke: white;
+  stroke-width: 2.5;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  opacity: 0;
+  transition: opacity 0.2s ease;
+}
+
+.check-card-title {
+  color: var(--navy);
+  font-family: var(--font-heading);
+  font-size: 17px;
+  font-weight: 800;
+  line-height: 1.4;
+}
+
+.check-card-description {
+  color: var(--muted);
+  font-size: 13px;
+  line-height: 1.8;
+}
+
+/* Checked state */
+
+.discovery-check-card:has(input:checked) {
+  border-color: var(--orange);
+  background: #fff8f1;
+  box-shadow: 0 5px 18px rgba(249, 115, 22, 0.08);
+}
+
+.discovery-check-card:has(input:checked) .check-card-check {
+  background: var(--orange);
+  border-color: var(--orange);
+}
+
+.discovery-check-card:has(input:checked) .check-card-check svg {
+  opacity: 1;
+}
+
+/* Keyboard accessibility */
+
+.discovery-check-card:has(input:focus-visible) {
+  outline: 3px solid rgba(249, 115, 22, 0.35);
+  outline-offset: 3px;
+}
+
+
+/* LOGO TYPES */
+
+.logo-type-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 14px;
+  margin-top: 28px;
+}
+
+/* LOGO SAMPLE PREVIEWS */
+
+.logo-sample {
+  width: 100%;
+  min-height: 145px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 22px;
+  margin-bottom: 5px;
+  overflow: hidden;
+  background: #f1e9dd;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+}
+
+.logo-sample svg {
+  display: block;
+  width: 100%;
+  max-width: 230px;
+  height: 100px;
+  overflow: visible;
+}
+
+.logo-sample .sample-navy {
+  fill: var(--navy);
+}
+
+.logo-sample .sample-orange {
+  fill: var(--orange);
+}
+
+.logo-sample .sample-outline {
+  fill: none;
+  stroke: var(--navy);
+  stroke-width: 3;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.logo-sample .sample-text {
+  fill: var(--navy);
+  font-family: Arial, sans-serif;
+  font-weight: 800;
+}
+
+.logo-sample .sample-small-text {
+  fill: var(--muted);
+  font-family: Arial, sans-serif;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.discovery-check-card:has(.logo-sample) {
+  padding: 20px;
+}
+
+.discovery-check-card:has(.logo-sample) .check-card-content {
+  gap: 12px;
+}
+
+.discovery-check-card:has(.logo-sample) .logo-sample {
+  transition: background 0.2s ease, border-color 0.2s ease;
+}
+
+.discovery-check-card:has(input:checked) .logo-sample {
+  background: #fff1e5;
+  border-color: #f7b27e;
+}
+
+@media (max-width: 760px) {
+  .logo-type-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .logo-sample {
+    min-height: 130px;
+  }
+}
+
+@media print {
+  .logo-sample {
+    background: #f1e9dd !important;
+    -webkit-print-color-adjust: exact !important;
+    print-color-adjust: exact !important;
+  }
+}
+
+/* TIMELINE */
+
+.timeline {
+  margin-top: 28px;
+}
+
+.timeline-item {
+  display: grid;
+  grid-template-columns: 125px 1fr;
+  gap: 22px;
+  padding: 21px 0;
+  border-bottom: 1px solid var(--border);
+}
+
+.timeline-item:last-child {
+  border-bottom: 0;
+}
+
+.timeline-day {
+  color: var(--orange-dark);
+  font-family: var(--font-heading);
+  font-size: 13px;
+  font-weight: 800;
+}
+
+.timeline-content h3 {
+  margin-bottom: 5px;
+  font-family: var(--font-heading);
+  font-size: 15px;
+}
+
+.timeline-content p {
+  color: var(--muted);
+  font-size: 13px;
+  line-height: 1.8;
+}
+
+/* NOTES */
+
+.notes-list {
+  margin-top: 20px;
+  padding-left: 20px;
+  color: var(--muted);
+}
+
+.notes-list li {
+  margin-bottom: 12px;
+  padding-left: 5px;
+  font-size: 13px;
+  line-height: 1.8;
+}
+
+.notes-list li::marker {
+  color: var(--orange-dark);
+}
+
+/* NEXT STEP */
+
+.next-step-card {
+  margin-top: 25px;
+  padding: 32px;
+  background: var(--navy);
+  color: white;
+  border-radius: 12px;
+}
+
+.next-step-card h3 {
+  margin-bottom: 12px;
+  font-family: var(--font-heading);
+  font-size: 21px;
+}
+
+.next-step-card p {
+  max-width: 650px;
+  color: #d7dce5;
+  font-size: 13px;
+  line-height: 1.9;
+}
+
+/* CLOSING */
+
+.closing {
+  padding: 60px 0 0;
+}
+
+.closing-card {
+  padding: 42px;
+  background: var(--cream-dark);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+}
+
+.closing-card h2 {
+  max-width: 650px;
+  margin-bottom: 16px;
+  font-family: var(--font-heading);
+  font-size: clamp(27px, 4vw, 39px);
+  font-weight: 800;
+  letter-spacing: -1.5px;
+  line-height: 1.2;
+}
+
+.closing-card > p {
+  max-width: 620px;
+  color: var(--muted);
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+.signature {
+  margin-top: 30px;
+  padding-top: 23px;
+  border-top: 1px solid var(--border-dark);
+  color: var(--muted);
+  font-size: 12px;
+  line-height: 1.9;
+}
+
+.signature strong {
+  display: block;
+  color: var(--navy);
+  font-family: var(--font-heading);
+  font-size: 15px;
+}
+
+.signature a {
+  color: var(--orange-dark);
+}
+
+/* FOOTER */
+
+.footer {
+  padding: 25px 0;
+  border-top: 1px solid var(--border);
+}
+
+.footer-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+  color: var(--muted);
+  font-size: 11px;
+}
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 900px) {
+  .primary-nav {
+    gap: 15px;
+  }
+
+  .primary-nav > a,
+  .nav-dropdown-toggle {
+    font-size: 11px;
+  }
+}
+
+@media (max-width: 760px) {
+  .nav-wrap {
+    min-height: 68px;
+  }
+
+  .brand-logo {
+    width: 42px;
+    height: 42px;
+  }
+
+  .brand-copy strong {
+    font-size: 14px;
+  }
+
+  .brand-copy span {
+    font-size: 10px;
+  }
+
+  .menu-toggle {
+    display: block;
+  }
+
+  .primary-nav {
+    position: absolute;
+    top: 68px;
+    left: 0;
+    right: 0;
+    display: none;
+    align-items: stretch;
+    flex-direction: column;
+    gap: 0;
+    padding: 14px 24px 22px;
+    background: var(--cream);
+    border-bottom: 1px solid var(--border);
+  }
+
+  .primary-nav.active {
+    display: flex;
+  }
+
+  .primary-nav > a,
+  .nav-dropdown-toggle {
+    display: block;
+    width: 100%;
+    padding: 12px 0;
+    text-align: left;
+    font-size: 13px;
+  }
+
+  .primary-nav .nav-cta {
+    margin-top: 8px;
+    padding: 12px 15px;
+    text-align: center;
+  }
+
+  .nav-dropdown-menu {
+    position: static;
+    display: none;
+    margin: 0 0 8px;
+    box-shadow: none;
+  }
+
+  .nav-dropdown.open .nav-dropdown-menu {
+    display: block;
+  }
+
+  .proposal-main {
+    padding-top: 48px;
+  }
+
+  .hero h1 {
+    letter-spacing: -2px;
+  }
+
+  .package-grid,
+  .deliverable-list,
+  .logo-type-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .proposal-section {
+    padding: 42px 0;
+  }
+
+  .closing-card {
+    padding: 28px;
+  }
+
+  .footer-inner {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
+
+@media (max-width: 480px) {
+  .container {
+    width: calc(100% - 36px);
+  }
+
+  .nav-wrap {
+    width: calc(100% - 36px);
+  }
+
+  .hero h1 {
+    font-size: 39px;
+  }
+
+  .hero-description {
+    font-size: 14px;
+  }
+
+  .proposal-meta {
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .timeline-item {
+    grid-template-columns: 1fr;
+    gap: 5px;
+  }
+
+  .next-step-card {
+    padding: 25px;
+  }
+
+  .closing-card {
+    padding: 23px;
+  }
+}
+
+/* PRINT / PDF */
+
+@page {
+  size: A4;
+  margin: 16mm;
+}
+
+@media print {
+  html,
+  body {
+    background: #fff !important;
+    color: #172033 !important;
+    font-size: 10pt;
+    -webkit-print-color-adjust: exact !important;
+    print-color-adjust: exact !important;
+  }
+
+  .site-header,
+  .footer,
+  .hero-actions {
+    display: none !important;
+  }
+
+  .proposal-main {
+    padding: 0 !important;
+  }
+
+  .container {
+    width: 100% !important;
+    max-width: none !important;
+  }
+
+  .hero {
+    padding-bottom: 25px;
+  }
+
+  .hero h1 {
+    font-size: 35pt;
+  }
+
+  .proposal-section {
+    padding: 28px 0;
+    break-inside: auto;
+  }
+
+  .package-card,
+  .discovery-check-card,
+  .deliverable,
+  .timeline-item,
+  .highlight,
+  .next-step-card,
+  .closing-card {
+    break-inside: avoid;
+    page-break-inside: avoid;
+  }
+
+  .package-card,
+  .deliverable {
+    background: #faf7f2 !important;
+  }
+
+  /* Preserve selected checkbox styling in PDF */
+
+  .discovery-check-card:has(input:checked) {
+    border-color: #f97316 !important;
+    background: #fff8f1 !important;
+  }
+
+  .discovery-check-card:has(input:checked) .check-card-check {
+    background: #f97316 !important;
+    border-color: #f97316 !important;
+  }
+
+  .discovery-check-card:has(input:checked) .check-card-check svg {
+    opacity: 1 !important;
+  }
+
+  .next-step-card {
+    background: #172033 !important;
+    color: white !important;
+  }
+
+  .next-step-card p {
+    color: #e5e7eb !important;
+  }
+
+  .closing-card {
+    background: #eee6da !important;
+  }
+
+  a {
+    color: inherit !important;
+    text-decoration: none !important;
+  }
+
+  h1,
+  h2,
+  h3 {
+    break-after: avoid;
+    page-break-after: avoid;
+  }
+
+  p,
+  li {
+    orphans: 3;
+    widows: 3;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<!-- NAVIGATION -->
+
+<header class="site-header">
+  <div class="nav-wrap">
+
+    <a href="index.html" class="brand" aria-label="Kevin Arevalo Home">
+
+      <img
+        src="assets/favicon-o.png"
+        alt="Kevin Arevalo Logo"
+        class="brand-logo"
+      >
+
+      <span class="brand-copy">
+        <strong>Kevin Arevalo</strong>
+        <span>Digital Marketing Specialist</span>
+      </span>
+
+    </a>
+
+    <button class="menu-toggle" id="menuToggle"
+      type="button"
+      aria-label="Toggle navigation"
+      aria-expanded="false"
+      aria-controls="primaryNav">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+
+    <nav class="primary-nav" id="primaryNav">
+
+      <a href="index.html#about">About</a>
+      <a href="index.html#services">What I do</a>
+      <a href="blog.html">Blogs</a>
+      <a href="projects.html">Selected work</a>
+
+      <div class="nav-dropdown" id="projectDropdown">
+        <button class="nav-dropdown-toggle" type="button"
+          aria-expanded="false"
+          aria-haspopup="true">
+          Projects ▾
+        </button>
+
+        <div class="nav-dropdown-menu">
+          <a href="blackpoint-it-page.html">BlackPoint IT</a>
+          <a href="digital-dealer-page.html">Digital Dealer</a>
+          <a href="sales-funnel-design.html">Sales Funnel Design</a>
+        </div>
+      </div>
+
+      <a href="resume.html">My resume</a>
+      <a href="index.html#contact" class="nav-cta">Let's talk</a>
+
+    </nav>
+  </div>
+</header>
+
+<!-- MAIN DISCOVERY DOCUMENT -->
+
+<main class="proposal-main">
+<div class="container">
+
+  <!-- HERO -->
+
+  <section class="hero">
+
+    <p class="eyebrow">BRAND DISCOVERY / MOST MOTIVATED</p>
+
+    <h1>Finding the Right Visual Direction for Your Company</h1>
+
+    <p class="hero-description">
+      Before starting the logo design, I want to understand how you
+      envision your company as a brand. This discovery phase will
+      help us identify your preferences, explore suitable logo styles,
+      and establish a clear creative direction that reflects your business.
+    </p>
+
+    <div class="proposal-meta">
+
+      <div class="meta-item">
+        <strong>Prepared for</strong>
+        Company Name
+      </div>
+
+      <div class="meta-item">
+        <strong>Prepared by</strong>
+        Kevin Arevalo
+      </div>
+
+      <div class="meta-item">
+        <strong>Phase</strong>
+        Logo Discovery
+      </div>
+
+      <div class="meta-item">
+        <strong>Estimated timeline</strong>
+        1–2 Business Days
+      </div>
+
+    </div>
+
+    <div class="hero-actions">
+
+      <button class="button" id="downloadPdf" type="button">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
+          stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
+          <polyline points="7 10 12 15 17 10"/>
+          <line x1="12" y1="15" x2="12" y2="3"/>
+        </svg>
+        Download Discovery PDF
+      </button>
+
+      <span class="helper-text">
+        Save a printable PDF copy of this discovery document.
+      </span>
+
+    </div>
+
+  </section>
+
+  <!-- PROJECT OBJECTIVE -->
+
+  <section class="proposal-section">
+
+    <p class="section-label">01 / PROJECT OBJECTIVE</p>
+
+    <h2 class="section-title">Understanding Your Brand Before We Design</h2>
+
+    <p class="section-description">
+      Before creating any logo concepts, we need to understand what
+      Most Motivated stands for and how you want your brand to be
+      recognized.
+    </p>
+
+    <p class="section-description" style="margin-top: 15px;">
+      This discovery phase will help us identify your preferences,
+      understand your expectations, and explore visual directions
+      that are appropriate for your business.
+    </p>
+
+    <div class="highlight">
+      The goal is to establish a clear creative direction before
+      moving into the actual logo design process.
+    </div>
+
+  </section>
+
+  <!-- BRAND PERSONALITY -->
+
+  <section class="proposal-section">
+
+    <p class="section-label">02 / WHAT WE'LL EXPLORE</p>
+
+    <h2 class="section-title">Brand Personality</h2>
+
+    <p class="section-description">
+      First, we'll get to know the personality and message behind
+      Most Motivated. This will help ensure that the logo communicates
+      the right impression to your audience.
+    </p>
+
+    <div class="package-grid">
+
+      <!-- CHECKBOX CARD 01 -->
+
+      <label class="discovery-check-card">
+        <input
+          type="checkbox"
+          class="discovery-checkbox"
+          name="brand-personality"
+          value="brand-description"
+          aria-label="Select How Would You Describe Most Motivated"
+        >
+
+        <span class="check-card-content">
+          <span class="check-card-top">
+            <span class="check-card-number">01</span>
+            <span class="check-card-check">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="m5 12 4 4L19 6"></path>
+              </svg>
+            </span>
+          </span>
+
+          <span class="check-card-title">
+            How Would You Describe Most Motivated?
+          </span>
+
+          <span class="check-card-description">
+            We'll identify the qualities, characteristics, and values
+            that best represent your business.
+          </span>
+        </span>
+      </label>
+
+      <!-- CHECKBOX CARD 02 -->
+
+      <label class="discovery-check-card">
+        <input
+          type="checkbox"
+          class="discovery-checkbox"
+          name="brand-personality"
+          value="logo-communication"
+          aria-label="Select What Should Your Logo Communicate"
+        >
+
+        <span class="check-card-content">
+          <span class="check-card-top">
+            <span class="check-card-number">02</span>
+            <span class="check-card-check">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="m5 12 4 4L19 6"></path>
+              </svg>
+            </span>
+          </span>
+
+          <span class="check-card-title">
+            What Should Your Logo Communicate?
+          </span>
+
+          <span class="check-card-description">
+            We'll explore the message, feeling, and impression you want
+            people to associate with your brand.
+          </span>
+        </span>
+      </label>
+
+      <!-- CHECKBOX CARD 03 -->
+
+      <label class="discovery-check-card">
+        <input
+          type="checkbox"
+          class="discovery-checkbox"
+          name="brand-personality"
+          value="brand-perception"
+          aria-label="Select How Should People Perceive Your Brand"
+        >
+
+        <span class="check-card-content">
+          <span class="check-card-top">
+            <span class="check-card-number">03</span>
+            <span class="check-card-check">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="m5 12 4 4L19 6"></path>
+              </svg>
+            </span>
+          </span>
+
+          <span class="check-card-title">
+            How Should People Perceive Your Brand?
+          </span>
+
+          <span class="check-card-description">
+            We'll identify how you want Most Motivated to be recognized
+            and remembered by its audience.
+          </span>
+        </span>
+      </label>
+
+      <!-- CHECKBOX CARD 04 -->
+
+      <label class="discovery-check-card">
+        <input
+          type="checkbox"
+          class="discovery-checkbox"
+          name="brand-personality"
+          value="target-audience"
+          aria-label="Select Who Are You Trying to Reach"
+        >
+
+        <span class="check-card-content">
+          <span class="check-card-top">
+            <span class="check-card-number">04</span>
+            <span class="check-card-check">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="m5 12 4 4L19 6"></path>
+              </svg>
+            </span>
+          </span>
+
+          <span class="check-card-title">
+            Who Are You Trying to Reach?
+          </span>
+
+          <span class="check-card-description">
+            We'll consider your target audience and the type of people
+            your visual identity needs to connect with.
+          </span>
+        </span>
+      </label>
+
+    </div>
+
+  </section>
+
+ 
+
+<!-- LOGO PREFERENCES -->
+
+<section class="proposal-section">
+
+  <p class="section-label">03 / LOGO PREFERENCES</p>
+
+  <h2 class="section-title">Exploring Different Logo Types</h2>
+
+  <p class="section-description">
+    Not every logo style works for every business. We'll explore
+    different logo types to identify which approach best suits
+    Kevin Arevalo. Select the styles that appeal to you.
+  </p>
+
+  <div class="logo-type-grid">
+
+    <!-- 01 WORDMARK -->
+
+    <label class="discovery-check-card">
+      <input type="checkbox" class="discovery-checkbox"
+        name="logo-types" value="wordmark"
+        aria-label="Select Wordmark">
+
+      <span class="check-card-content">
+        <span class="check-card-top">
+          <span class="check-card-number">01</span>
+          <span class="check-card-check">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path d="m5 12 4 4L19 6"></path>
+            </svg>
+          </span>
+        </span>
+
+        <span class="logo-sample">
+          <svg viewBox="0 0 260 100" role="img"
+            aria-label="Kevin Arevalo wordmark logo example">
+            <text x="130" y="43" text-anchor="middle"
+              font-size="25" class="sample-text"
+              letter-spacing="1">KEVIN</text>
+            <text x="130" y="72" text-anchor="middle"
+              font-size="25" class="sample-orange"
+              font-weight="800" letter-spacing="1">AREVALO</text>
+          </svg>
+        </span>
+
+        <span class="check-card-title">Wordmark</span>
+        <span class="check-card-description">
+          A logo built around the brand name using distinctive
+          or custom typography.
+        </span>
+      </span>
+    </label>
+
+    <!-- 02 LETTERMARK -->
+
+    <label class="discovery-check-card">
+      <input type="checkbox" class="discovery-checkbox"
+        name="logo-types" value="lettermark"
+        aria-label="Select Lettermark">
+
+      <span class="check-card-content">
+        <span class="check-card-top">
+          <span class="check-card-number">02</span>
+          <span class="check-card-check">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path d="m5 12 4 4L19 6"></path>
+            </svg>
+          </span>
+        </span>
+
+        <span class="logo-sample">
+          <svg viewBox="0 0 260 100" role="img"
+            aria-label="KA lettermark logo example">
+            <text x="130" y="72" text-anchor="middle"
+              font-size="72" class="sample-text"
+              letter-spacing="-8">KA</text>
+            <circle cx="183" cy="22" r="7"
+              class="sample-orange"/>
+          </svg>
+        </span>
+
+        <span class="check-card-title">Lettermark</span>
+        <span class="check-card-description">
+          A design based on initials or a monogram,
+          using the letters K and A.
+        </span>
+      </span>
+    </label>
+
+    <!-- 03 BRANDMARK -->
+
+    <label class="discovery-check-card">
+      <input type="checkbox" class="discovery-checkbox"
+        name="logo-types" value="brandmark"
+        aria-label="Select Brandmark">
+
+      <span class="check-card-content">
+        <span class="check-card-top">
+          <span class="check-card-number">03</span>
+          <span class="check-card-check">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path d="m5 12 4 4L19 6"></path>
+            </svg>
+          </span>
+        </span>
+
+        <span class="logo-sample">
+          <svg viewBox="0 0 260 100" role="img"
+            aria-label="Kevin Arevalo standalone brandmark example">
+            <path d="M85 78 L130 17 L175 78 L151 78 L130 48 L109 78 Z"
+              class="sample-navy"/>
+            <path d="M130 17 L175 78 L151 78 L130 48 Z"
+              class="sample-orange"/>
+            <path d="M113 84 L147 84"
+              stroke="#172033" stroke-width="5"
+              stroke-linecap="round"/>
+          </svg>
+        </span>
+
+        <span class="check-card-title">Brandmark</span>
+        <span class="check-card-description">
+          A standalone symbol or icon that represents
+          the personal brand without relying on its name.
+        </span>
+      </span>
+    </label>
+
+    <!-- 04 ABSTRACT -->
+
+    <label class="discovery-check-card">
+      <input type="checkbox" class="discovery-checkbox"
+        name="logo-types" value="abstract"
+        aria-label="Select Abstract">
+
+      <span class="check-card-content">
+        <span class="check-card-top">
+          <span class="check-card-number">04</span>
+          <span class="check-card-check">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path d="m5 12 4 4L19 6"></path>
+            </svg>
+          </span>
+        </span>
+
+        <span class="logo-sample">
+          <svg viewBox="0 0 260 100" role="img"
+            aria-label="Abstract KA-inspired logo example">
+            <path d="M90 76 L130 12 L170 76 L148 76 L130 47 L112 76 Z"
+              class="sample-navy"/>
+            <path d="M130 12 L170 76 L148 76 L130 47 Z"
+              class="sample-orange"/>
+            <circle cx="130" cy="49" r="10"
+              fill="#f5efe6"/>
+            <path d="M183 28 L198 13"
+              stroke="#f97316" stroke-width="5"
+              stroke-linecap="round"/>
+          </svg>
+        </span>
+
+        <span class="check-card-title">Abstract</span>
+        <span class="check-card-description">
+          A unique, conceptual symbol designed to communicate
+          the personal brand through shapes and forms.
+        </span>
+      </span>
+    </label>
+
+    <!-- 05 COMBINATION MARK -->
+
+    <label class="discovery-check-card">
+      <input type="checkbox" class="discovery-checkbox"
+        name="logo-types" value="combination-mark"
+        aria-label="Select Combination Mark">
+
+      <span class="check-card-content">
+        <span class="check-card-top">
+          <span class="check-card-number">05</span>
+          <span class="check-card-check">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path d="m5 12 4 4L19 6"></path>
+            </svg>
+          </span>
+        </span>
+
+        <span class="logo-sample">
+          <svg viewBox="0 0 260 100" role="img"
+            aria-label="KA combination mark logo example">
+            <path d="M27 22 L58 12 L89 22 L89 68 L58 87 L27 68 Z"
+              class="sample-navy"/>
+            <path d="M58 28 L77 66 L64 66 L58 53 L52 66 L39 66 Z"
+              class="sample-orange"/>
+            <text x="105" y="45" font-size="18"
+              class="sample-text">KEVIN</text>
+            <text x="105" y="66" font-size="18"
+              class="sample-orange" font-weight="800">
+              AREVALO
+            </text>
+          </svg>
+        </span>
+
+        <span class="check-card-title">Combination Mark</span>
+        <span class="check-card-description">
+          A symbol or icon paired with the personal brand name,
+          creating a combined visual identity.
+        </span>
+      </span>
+    </label>
+
+    <!-- 06 EMBLEM -->
+
+    <label class="discovery-check-card">
+      <input type="checkbox" class="discovery-checkbox"
+        name="logo-types" value="emblem"
+        aria-label="Select Emblem">
+
+      <span class="check-card-content">
+        <span class="check-card-top">
+          <span class="check-card-number">06</span>
+          <span class="check-card-check">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path d="m5 12 4 4L19 6"></path>
+            </svg>
+          </span>
+        </span>
+
+        <span class="logo-sample">
+          <svg viewBox="0 0 260 100" role="img"
+            aria-label="Kevin Arevalo emblem logo example">
+            <circle cx="130" cy="49" r="43"
+              class="sample-outline"/>
+            <circle cx="130" cy="49" r="36"
+              fill="none" stroke="#f97316"
+              stroke-width="2"/>
+            <text x="130" y="57" text-anchor="middle"
+              font-size="34" class="sample-text"
+              letter-spacing="-3">KA</text>
+            <path d="M100 76 L160 76"
+              stroke="#f97316" stroke-width="2"/>
+          </svg>
+        </span>
+
+        <span class="check-card-title">Emblem</span>
+        <span class="check-card-description">
+          Text and graphics combined inside a badge,
+          seal, or enclosed shape.
+        </span>
+      </span>
+    </label>
+
+    <!-- 07 MASCOT -->
+
+    <label class="discovery-check-card">
+      <input type="checkbox" class="discovery-checkbox"
+        name="logo-types" value="mascot"
+        aria-label="Select Mascot">
+
+      <span class="check-card-content">
+        <span class="check-card-top">
+          <span class="check-card-number">07</span>
+          <span class="check-card-check">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path d="m5 12 4 4L19 6"></path>
+            </svg>
+          </span>
+        </span>
+
+        <span class="logo-sample">
+          <svg viewBox="0 0 260 100" role="img"
+            aria-label="Kevin Arevalo mascot logo example">
+            <circle cx="130" cy="42" r="31"
+              class="sample-orange"/>
+            <path d="M108 17 L113 5 L125 15
+              M135 15 L147 5 L152 18"
+              class="sample-outline"/>
+            <circle cx="119" cy="39" r="4"
+              fill="#172033"/>
+            <circle cx="141" cy="39" r="4"
+              fill="#172033"/>
+            <path d="M120 53 Q130 63 140 53"
+              fill="none" stroke="#172033"
+              stroke-width="3" stroke-linecap="round"/>
+            <path d="M109 76 Q130 88 151 76"
+              fill="none" stroke="#172033"
+              stroke-width="5" stroke-linecap="round"/>
+          </svg>
+        </span>
+
+        <span class="check-card-title">Mascot</span>
+        <span class="check-card-description">
+          An illustrated character that gives the personal
+          brand a recognizable and distinctive personality.
+        </span>
+      </span>
+    </label>
+
+  </div>
+
+</section>
+
+  <!-- TIMELINE -->
+
+  <section class="proposal-section">
+
+    <p class="section-label">06 / PROJECT TIMELINE</p>
+
+    <h2 class="section-title">1–2 Business Days</h2>
+
+    <p class="section-description">
+      A short discovery process to gather your preferences,
+      discuss possible directions, and confirm the creative
+      direction for your logo.
+    </p>
+
+    <div class="timeline">
+
+      <div class="timeline-item">
+        <div class="timeline-day">STEP 01</div>
+        <div class="timeline-content">
+          <h3>Discovery Discussion</h3>
+          <p>
+            Discuss your business, brand personality, audience,
+            expectations, and overall vision.
+          </p>
+        </div>
+      </div>
+
+      <div class="timeline-item">
+        <div class="timeline-day">STEP 02</div>
+        <div class="timeline-content">
+          <h3>Preference Gathering</h3>
+          <p>
+            Explore logo types, preferred styles, colors,
+            typography, and visual references.
+          </p>
+        </div>
+      </div>
+
+      <div class="timeline-item">
+        <div class="timeline-day">STEP 03</div>
+        <div class="timeline-content">
+          <h3>Creative Direction</h3>
+          <p>
+            Review the findings, align on the preferred direction,
+            and confirm the approach for the actual logo design.
+          </p>
+        </div>
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- NEXT STEP -->
+
+  <section class="proposal-section">
+
+    <p class="section-label">07 / MOVING FORWARD</p>
+
+    <h2 class="section-title">From Discovery to Logo Design</h2>
+
+    <p class="section-description">
+      Once the direction is agreed upon, we can proceed with
+      the actual logo design and concept development.
+    </p>
+
+    <div class="next-step-card">
+
+      <h3>Next Step: Logo Design & Concept Development</h3>
+
+      <p>
+        With a clear understanding of your preferences and an
+        agreed creative direction, we'll be ready to start
+        developing the initial logo concepts for Most Motivated.
+      </p>
+
+    </div>
+
+  </section>
+
+  <!-- CLOSING -->
+
+  <section class="closing">
+
+    <div class="closing-card">
+
+      <p class="section-label">THE GOAL</p>
+
+      <h2>Let's find the right direction for Most Motivated.</h2>
+
+      <p>
+        The goal is simple: understand what you want, guide you
+        toward what works best, and create a logo that represents
+        your business.
+      </p>
+
+      <div class="signature">
+        <strong>Kevin Arevalo</strong>
+        Graphic Design & Digital Marketing Services<br>
+        <a href="mailto:kevinarevalofreelanceph@gmail.com">
+          kevinarevalofreelanceph@gmail.com
+        </a>
+        <br>
+        <a href="https://kevinarevaloph.github.io/" target="_blank" rel="noopener noreferrer">
+          kevinarevaloph.github.io
+        </a>
+      </div>
+
+    </div>
+
+  </section>
+
+</div>
+</main>
+
+<!-- FOOTER -->
+
+<footer class="footer">
+  <div class="container footer-inner">
+    <p>© <span id="currentYear"></span> Kevin Arevalo. All rights reserved.</p>
+    <p>Digital Marketing & Creative Support</p>
+  </div>
+</footer>
+
+<!-- JAVASCRIPT -->
+
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+
+  // Current year
+  document.getElementById("currentYear").textContent =
+    new Date().getFullYear();
+
+  // Mobile navigation
+  const menuToggle = document.getElementById("menuToggle");
+  const primaryNav = document.getElementById("primaryNav");
+
+  menuToggle.addEventListener("click", function () {
+    const isOpen = primaryNav.classList.toggle("active");
+    menuToggle.setAttribute("aria-expanded", String(isOpen));
+  });
+
+  // Projects dropdown
+  const projectDropdown = document.getElementById("projectDropdown");
+  const dropdownToggle = projectDropdown.querySelector(".nav-dropdown-toggle");
+
+  dropdownToggle.addEventListener("click", function (event) {
+    event.stopPropagation();
+
+    const isOpen = projectDropdown.classList.toggle("open");
+    dropdownToggle.setAttribute("aria-expanded", String(isOpen));
+  });
+
+  // Close dropdown when clicking elsewhere
+  document.addEventListener("click", function (event) {
+    if (!projectDropdown.contains(event.target)) {
+      projectDropdown.classList.remove("open");
+      dropdownToggle.setAttribute("aria-expanded", "false");
+    }
+  });
+
+  // Close mobile navigation when a link is clicked
+  primaryNav.querySelectorAll("a").forEach(function (link) {
+    link.addEventListener("click", function () {
+      primaryNav.classList.remove("active");
+      menuToggle.setAttribute("aria-expanded", "false");
+    });
+  });
+
+  // PDF / Print button
+  const downloadPdf = document.getElementById("downloadPdf");
+
+  downloadPdf.addEventListener("click", function () {
+    window.print();
+  });
+
+});
+</script>
+
+</body>
+</html>
