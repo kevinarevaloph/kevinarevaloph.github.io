@@ -15,10 +15,6 @@
 <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 
 <style>
-/* =========================================
-   BRAND VARIABLES
-========================================= */
-
 :root {
   --cream: #f5efe6;
   --cream-dark: #eee6da;
@@ -30,16 +26,10 @@
   --orange: #f97316;
   --orange-dark: #ea580c;
   --white: #ffffff;
-
   --font-body: "DM Sans", sans-serif;
   --font-heading: "Manrope", sans-serif;
-
   --container: 900px;
 }
-
-/* =========================================
-   RESET & GLOBAL
-========================================= */
 
 * {
   box-sizing: border-box;
@@ -74,9 +64,7 @@ button {
   margin: 0 auto;
 }
 
-/* =========================================
-   NAVIGATION
-========================================= */
+/* NAVIGATION */
 
 .site-header {
   position: sticky;
@@ -97,38 +85,43 @@ button {
   gap: 24px;
 }
 
+/* BRAND LOGO + NAME */
+
 .brand {
-  display: flex;
+  display: inline-flex;
   align-items: center;
-  gap: 11px;
+  gap: 12px;
+  flex-shrink: 0;
+  text-decoration: none;
+}
+
+.brand-logo {
+  display: block;
+  width: 48px;
+  height: 48px;
+  object-fit: contain;
   flex-shrink: 0;
 }
 
-.brand-mark {
-  width: 38px;
-  height: 38px;
-  display: grid;
-  place-items: center;
-  border-radius: 10px;
-  background: var(--navy);
-  color: var(--cream);
-  font-family: var(--font-heading);
-  font-size: 13px;
-  font-weight: 800;
-  letter-spacing: -1px;
+.brand-copy {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
 }
 
 .brand-copy strong {
-  display: block;
+  color: var(--navy);
   font-family: var(--font-heading);
-  font-size: 13px;
+  font-size: 15px;
+  font-weight: 800;
   line-height: 1.3;
 }
 
 .brand-copy span {
-  display: block;
   color: var(--muted);
   font-size: 11px;
+  font-weight: 500;
+  line-height: 1.3;
 }
 
 .primary-nav {
@@ -220,9 +213,7 @@ button {
   background: var(--navy);
 }
 
-/* =========================================
-   HERO
-========================================= */
+/* HERO */
 
 .proposal-main {
   padding: 76px 0 100px;
@@ -282,9 +273,7 @@ button {
   letter-spacing: 0.5px;
 }
 
-/* =========================================
-   BUTTONS
-========================================= */
+/* BUTTONS */
 
 .button {
   display: inline-flex;
@@ -333,9 +322,7 @@ button {
   font-size: 11px;
 }
 
-/* =========================================
-   SECTIONS
-========================================= */
+/* SECTIONS */
 
 .proposal-section {
   padding: 55px 0;
@@ -380,9 +367,7 @@ button {
   line-height: 1.8;
 }
 
-/* =========================================
-   PACKAGE CARDS
-========================================= */
+/* PACKAGE CARDS */
 
 .package-grid {
   display: grid;
@@ -426,9 +411,7 @@ button {
   line-height: 1.8;
 }
 
-/* =========================================
-   DELIVERABLES
-========================================= */
+/* DELIVERABLES */
 
 .deliverable-list {
   display: grid;
@@ -472,9 +455,7 @@ button {
   line-height: 1.6;
 }
 
-/* =========================================
-   TIMELINE
-========================================= */
+/* TIMELINE */
 
 .timeline {
   margin-top: 28px;
@@ -511,9 +492,7 @@ button {
   line-height: 1.8;
 }
 
-/* =========================================
-   INVESTMENT
-========================================= */
+/* INVESTMENT */
 
 .investment-card {
   margin-top: 25px;
@@ -552,9 +531,7 @@ button {
   line-height: 1.8;
 }
 
-/* =========================================
-   NOTES
-========================================= */
+/* NOTES */
 
 .notes-list {
   margin-top: 20px;
@@ -573,9 +550,7 @@ button {
   color: var(--orange-dark);
 }
 
-/* =========================================
-   CLOSING
-========================================= */
+/* CLOSING */
 
 .closing {
   padding: 60px 0 0;
@@ -625,9 +600,7 @@ button {
   color: var(--orange-dark);
 }
 
-/* =========================================
-   FOOTER
-========================================= */
+/* FOOTER */
 
 .footer {
   padding: 25px 0;
@@ -643,9 +616,7 @@ button {
   font-size: 11px;
 }
 
-/* =========================================
-   RESPONSIVE DESIGN
-========================================= */
+/* RESPONSIVE DESIGN */
 
 @media (max-width: 900px) {
   .primary-nav {
@@ -661,6 +632,19 @@ button {
 @media (max-width: 760px) {
   .nav-wrap {
     min-height: 68px;
+  }
+
+  .brand-logo {
+    width: 42px;
+    height: 42px;
+  }
+
+  .brand-copy strong {
+    font-size: 14px;
+  }
+
+  .brand-copy span {
+    font-size: 10px;
   }
 
   .menu-toggle {
@@ -774,9 +758,7 @@ button {
   }
 }
 
-/* =========================================
-   PRINT / PDF
-========================================= */
+/* PRINT / PDF */
 
 @page {
   size: A4;
@@ -872,24 +854,32 @@ button {
 
 <body>
 
-<!-- =========================================
-     NAVIGATION
-========================================= -->
+<!-- NAVIGATION -->
 
 <header class="site-header">
   <div class="nav-wrap">
 
-    <a href="index.html" class="brand">
-      <span class="brand-mark">K/A</span>
+    <!-- BRAND LOGO + NAME -->
+    <a href="index.html" class="brand" aria-label="Kevin Arevalo Home">
+
+      <img
+        src="assets/favicon-o.png"
+        alt="Kevin Arevalo Logo"
+        class="brand-logo"
+      >
+
       <span class="brand-copy">
         <strong>Kevin Arevalo</strong>
-        <span>Digital Marketing</span>
+        <span>Digital Marketing Specialist</span>
       </span>
+
     </a>
 
     <button class="menu-toggle" id="menuToggle"
+      type="button"
       aria-label="Toggle navigation"
-      aria-expanded="false">
+      aria-expanded="false"
+      aria-controls="primaryNav">
       <span></span>
       <span></span>
       <span></span>
@@ -903,7 +893,9 @@ button {
       <a href="projects.html">Selected work</a>
 
       <div class="nav-dropdown" id="projectDropdown">
-        <button class="nav-dropdown-toggle" type="button">
+        <button class="nav-dropdown-toggle" type="button"
+          aria-expanded="false"
+          aria-haspopup="true">
           Projects ▾
         </button>
 
@@ -921,15 +913,11 @@ button {
   </div>
 </header>
 
-
-<!-- =========================================
-     MAIN PROPOSAL
-========================================= -->
+<!-- MAIN PROPOSAL -->
 
 <main class="proposal-main">
 <div class="container">
 
-  <!-- HERO -->
   <section class="hero">
 
     <p class="eyebrow">DESIGN PROPOSAL / 2026</p>
@@ -970,7 +958,7 @@ button {
 
     <div class="hero-actions">
 
-      <button class="button" id="downloadPdf">
+      <button class="button" id="downloadPdf" type="button">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
           stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
           <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
@@ -988,8 +976,8 @@ button {
 
   </section>
 
-
   <!-- OVERVIEW -->
+
   <section class="proposal-section">
 
     <p class="section-label">01 / THE OPPORTUNITY</p>
@@ -1009,8 +997,8 @@ button {
 
   </section>
 
-
   <!-- PACKAGE -->
+
   <section class="proposal-section">
 
     <p class="section-label">02 / THE PACKAGE</p>
@@ -1027,63 +1015,45 @@ button {
       <article class="package-card">
         <span class="card-number">01</span>
         <h3>Brand Discovery & Research</h3>
-        <p>
-          A discovery process to understand your business,
-          target audience, competitors, and visual direction.
-        </p>
+        <p>A discovery process to understand your business, target audience, competitors, and visual direction.</p>
       </article>
 
       <article class="package-card">
         <span class="card-number">02</span>
         <h3>Initial Logo Concepts</h3>
-        <p>
-          Two initial logo concepts exploring different visual
-          directions for your brand.
-        </p>
+        <p>Two initial logo concepts exploring different visual directions for your brand.</p>
       </article>
 
       <article class="package-card">
         <span class="card-number">03</span>
         <h3>Logo Refinement</h3>
-        <p>
-          One selected concept refined through up to two rounds
-          of revisions.
-        </p>
+        <p>One selected concept refined through up to two rounds of revisions.</p>
       </article>
 
       <article class="package-card">
         <span class="card-number">04</span>
         <h3>Logo Variations</h3>
-        <p>
-          Primary logo, secondary logo, and brand icon, including
-          full-color, black, and white versions.
-        </p>
+        <p>Primary logo, secondary logo, and brand icon, including full-color, black, and white versions.</p>
       </article>
 
       <article class="package-card">
         <span class="card-number">05</span>
         <h3>Basic Color Direction</h3>
-        <p>
-          A simple color palette recommendation to support the
-          logo's visual direction.
-        </p>
+        <p>A simple color palette recommendation to support the logo's visual direction.</p>
       </article>
 
       <article class="package-card">
         <span class="card-number">06</span>
         <h3>Presentation Mockup</h3>
-        <p>
-          A final visual presentation showing how the logo can
-          appear in selected brand applications.
-        </p>
+        <p>A final visual presentation showing how the logo can appear in selected brand applications.</p>
       </article>
 
     </div>
 
   </section>
 
-
   <!-- DELIVERABLES -->
+
   <section class="proposal-section">
 
     <p class="section-label">03 / FINAL FILES</p>
@@ -1133,8 +1103,8 @@ button {
 
   </section>
 
-
   <!-- TIMELINE -->
+
   <section class="proposal-section">
 
     <p class="section-label">04 / THE PROCESS</p>
@@ -1152,10 +1122,7 @@ button {
         <div class="timeline-day">DAY 01</div>
         <div class="timeline-content">
           <h3>Discovery & Research</h3>
-          <p>
-            Gather brand information, discuss expectations,
-            and establish the creative direction.
-          </p>
+          <p>Gather brand information, discuss expectations, and establish the creative direction.</p>
         </div>
       </div>
 
@@ -1163,10 +1130,7 @@ button {
         <div class="timeline-day">DAY 02</div>
         <div class="timeline-content">
           <h3>Concept Development</h3>
-          <p>
-            Develop two initial logo concepts based on the
-            agreed creative direction.
-          </p>
+          <p>Develop two initial logo concepts based on the agreed creative direction.</p>
         </div>
       </div>
 
@@ -1174,10 +1138,7 @@ button {
         <div class="timeline-day">DAY 03</div>
         <div class="timeline-content">
           <h3>Presentation & Selection</h3>
-          <p>
-            Present the concepts, gather feedback, and select
-            one direction for refinement.
-          </p>
+          <p>Present the concepts, gather feedback, and select one direction for refinement.</p>
         </div>
       </div>
 
@@ -1185,10 +1146,7 @@ button {
         <div class="timeline-day">DAY 04</div>
         <div class="timeline-content">
           <h3>Refinement & Revisions</h3>
-          <p>
-            Refine the selected logo and apply the agreed
-            revision requests.
-          </p>
+          <p>Refine the selected logo and apply the agreed revision requests.</p>
         </div>
       </div>
 
@@ -1196,10 +1154,7 @@ button {
         <div class="timeline-day">DAY 05</div>
         <div class="timeline-content">
           <h3>Finalization & Delivery</h3>
-          <p>
-            Prepare the final logo variations, export the
-            deliverables, and hand over the files.
-          </p>
+          <p>Prepare the final logo variations, export the deliverables, and hand over the files.</p>
         </div>
       </div>
 
@@ -1207,8 +1162,8 @@ button {
 
   </section>
 
-
   <!-- INVESTMENT -->
+
   <section class="proposal-section">
 
     <p class="section-label">05 / PROJECT INVESTMENT</p>
@@ -1237,8 +1192,8 @@ button {
 
   </section>
 
-
   <!-- NOTES -->
+
   <section class="proposal-section">
 
     <p class="section-label">06 / IMPORTANT DETAILS</p>
@@ -1246,32 +1201,16 @@ button {
     <h2 class="section-title">Project Notes</h2>
 
     <ul class="notes-list">
-      <li>
-        The timeline assumes feedback and approvals are provided
-        within 24 hours at each review stage.
-      </li>
-
-      <li>
-        This package covers logo design and basic color direction.
-        It does not include a complete brand identity system.
-      </li>
-
-      <li>
-        Additional concepts, revisions beyond the included rounds,
-        or requests outside the agreed scope may require an
-        additional fee.
-      </li>
-
-      <li>
-        Work will begin once the proposal is approved and the
-        required brand information has been provided.
-      </li>
+      <li>The timeline assumes feedback and approvals are provided within 24 hours at each review stage.</li>
+      <li>This package covers logo design and basic color direction. It does not include a complete brand identity system.</li>
+      <li>Additional concepts, revisions beyond the included rounds, or requests outside the agreed scope may require an additional fee.</li>
+      <li>Work will begin once the proposal is approved and the required brand information has been provided.</li>
     </ul>
 
   </section>
 
-
   <!-- CLOSING -->
+
   <section class="closing">
 
     <div class="closing-card">
@@ -1311,10 +1250,7 @@ button {
 </div>
 </main>
 
-
-<!-- =========================================
-     FOOTER
-========================================= -->
+<!-- FOOTER -->
 
 <footer class="footer">
   <div class="container footer-inner">
@@ -1323,10 +1259,7 @@ button {
   </div>
 </footer>
 
-
-<!-- =========================================
-     JAVASCRIPT
-========================================= -->
+<!-- JAVASCRIPT -->
 
 <script>
 document.addEventListener("DOMContentLoaded", function () {
@@ -1350,13 +1283,16 @@ document.addEventListener("DOMContentLoaded", function () {
 
   dropdownToggle.addEventListener("click", function (event) {
     event.stopPropagation();
-    projectDropdown.classList.toggle("open");
+
+    const isOpen = projectDropdown.classList.toggle("open");
+    dropdownToggle.setAttribute("aria-expanded", String(isOpen));
   });
 
   // Close dropdown when clicking elsewhere
   document.addEventListener("click", function (event) {
     if (!projectDropdown.contains(event.target)) {
       projectDropdown.classList.remove("open");
+      dropdownToggle.setAttribute("aria-expanded", "false");
     }
   });
 
@@ -1380,5 +1316,3 @@ document.addEventListener("DOMContentLoaded", function () {
 
 </body>
 </html>
-
-
