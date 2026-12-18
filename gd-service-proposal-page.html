@@ -1,0 +1,1384 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Logo Design Proposal | Kevin Arevalo</title>
+<meta name="description" content="Professional logo design proposal by Kevin Arevalo.">
+
+<link rel="icon" href="assets/favicon-o.png">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+/* =========================================
+   BRAND VARIABLES
+========================================= */
+
+:root {
+  --cream: #f5efe6;
+  --cream-dark: #eee6da;
+  --card: #faf7f2;
+  --border: #d8cec0;
+  --border-dark: #cfc3b4;
+  --muted: #59616d;
+  --navy: #172033;
+  --orange: #f97316;
+  --orange-dark: #ea580c;
+  --white: #ffffff;
+
+  --font-body: "DM Sans", sans-serif;
+  --font-heading: "Manrope", sans-serif;
+
+  --container: 900px;
+}
+
+/* =========================================
+   RESET & GLOBAL
+========================================= */
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--cream);
+  color: var(--navy);
+  font-family: var(--font-body);
+  font-size: 15px;
+  line-height: 1.7;
+  -webkit-font-smoothing: antialiased;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button {
+  font: inherit;
+}
+
+.container {
+  width: min(var(--container), calc(100% - 48px));
+  margin: 0 auto;
+}
+
+/* =========================================
+   NAVIGATION
+========================================= */
+
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background: rgba(245, 239, 230, 0.94);
+  backdrop-filter: blur(14px);
+  border-bottom: 1px solid var(--border);
+}
+
+.nav-wrap {
+  width: min(1180px, calc(100% - 48px));
+  min-height: 76px;
+  margin: auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  flex-shrink: 0;
+}
+
+.brand-mark {
+  width: 38px;
+  height: 38px;
+  display: grid;
+  place-items: center;
+  border-radius: 10px;
+  background: var(--navy);
+  color: var(--cream);
+  font-family: var(--font-heading);
+  font-size: 13px;
+  font-weight: 800;
+  letter-spacing: -1px;
+}
+
+.brand-copy strong {
+  display: block;
+  font-family: var(--font-heading);
+  font-size: 13px;
+  line-height: 1.3;
+}
+
+.brand-copy span {
+  display: block;
+  color: var(--muted);
+  font-size: 11px;
+}
+
+.primary-nav {
+  display: flex;
+  align-items: center;
+  gap: 25px;
+}
+
+.primary-nav > a,
+.nav-dropdown-toggle {
+  color: var(--muted);
+  font-size: 12px;
+  font-weight: 600;
+  transition: color 0.2s ease;
+}
+
+.primary-nav > a:hover,
+.nav-dropdown-toggle:hover {
+  color: var(--orange-dark);
+}
+
+.primary-nav .nav-cta {
+  padding: 10px 17px;
+  border-radius: 7px;
+  background: var(--navy);
+  color: var(--white);
+}
+
+.primary-nav .nav-cta:hover {
+  background: var(--orange-dark);
+  color: var(--white);
+}
+
+.nav-dropdown {
+  position: relative;
+}
+
+.nav-dropdown-toggle {
+  background: none;
+  border: 0;
+  cursor: pointer;
+}
+
+.nav-dropdown-menu {
+  position: absolute;
+  top: calc(100% + 14px);
+  left: 0;
+  min-width: 190px;
+  padding: 9px;
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  box-shadow: 0 12px 35px rgba(23, 32, 51, 0.1);
+  display: none;
+}
+
+.nav-dropdown.open .nav-dropdown-menu {
+  display: block;
+}
+
+.nav-dropdown-menu a {
+  display: block;
+  padding: 9px 11px;
+  border-radius: 6px;
+  color: var(--muted);
+  font-size: 12px;
+}
+
+.nav-dropdown-menu a:hover {
+  background: var(--cream-dark);
+  color: var(--navy);
+}
+
+.menu-toggle {
+  display: none;
+  width: 40px;
+  height: 40px;
+  background: transparent;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.menu-toggle span {
+  display: block;
+  width: 17px;
+  height: 2px;
+  margin: 4px auto;
+  background: var(--navy);
+}
+
+/* =========================================
+   HERO
+========================================= */
+
+.proposal-main {
+  padding: 76px 0 100px;
+}
+
+.hero {
+  padding-bottom: 58px;
+  border-bottom: 1px solid var(--border);
+}
+
+.eyebrow {
+  margin-bottom: 19px;
+  color: var(--orange-dark);
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+
+.hero h1 {
+  max-width: 750px;
+  margin-bottom: 22px;
+  font-family: var(--font-heading);
+  font-size: clamp(38px, 6vw, 66px);
+  font-weight: 800;
+  letter-spacing: -3.5px;
+  line-height: 1.08;
+}
+
+.hero-description {
+  max-width: 650px;
+  color: var(--muted);
+  font-size: 16px;
+  line-height: 1.9;
+}
+
+.proposal-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px 30px;
+  margin-top: 32px;
+  padding-top: 25px;
+  border-top: 1px solid var(--border);
+}
+
+.meta-item {
+  font-size: 12px;
+  color: var(--muted);
+}
+
+.meta-item strong {
+  display: block;
+  margin-bottom: 3px;
+  color: var(--navy);
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+/* =========================================
+   BUTTONS
+========================================= */
+
+.button {
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  gap: 9px;
+  padding: 13px 20px;
+  border: 0;
+  border-radius: 7px;
+  background: var(--orange);
+  color: white;
+  font-size: 12px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.button:hover {
+  background: var(--orange-dark);
+  transform: translateY(-2px);
+}
+
+.button svg {
+  width: 17px;
+  height: 17px;
+}
+
+.button-dark {
+  background: var(--navy);
+}
+
+.button-dark:hover {
+  background: var(--orange-dark);
+}
+
+.hero-actions {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 15px;
+  margin-top: 30px;
+}
+
+.helper-text {
+  color: var(--muted);
+  font-size: 11px;
+}
+
+/* =========================================
+   SECTIONS
+========================================= */
+
+.proposal-section {
+  padding: 55px 0;
+  border-bottom: 1px solid var(--border);
+}
+
+.section-label {
+  margin-bottom: 12px;
+  color: var(--orange-dark);
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1.7px;
+  text-transform: uppercase;
+}
+
+.section-title {
+  margin-bottom: 17px;
+  font-family: var(--font-heading);
+  font-size: clamp(25px, 4vw, 36px);
+  font-weight: 800;
+  letter-spacing: -1.4px;
+  line-height: 1.2;
+}
+
+.section-description {
+  max-width: 680px;
+  color: var(--muted);
+  line-height: 1.9;
+}
+
+.highlight {
+  margin-top: 25px;
+  padding: 25px 28px;
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-left: 4px solid var(--orange);
+  border-radius: 9px;
+  color: var(--navy);
+  font-family: var(--font-heading);
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 1.8;
+}
+
+/* =========================================
+   PACKAGE CARDS
+========================================= */
+
+.package-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 14px;
+  margin-top: 30px;
+}
+
+.package-card {
+  padding: 24px;
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  transition: transform 0.2s ease, border-color 0.2s ease;
+}
+
+.package-card:hover {
+  transform: translateY(-3px);
+  border-color: var(--orange);
+}
+
+.card-number {
+  display: inline-block;
+  margin-bottom: 17px;
+  color: var(--orange-dark);
+  font-family: var(--font-heading);
+  font-size: 11px;
+  font-weight: 800;
+}
+
+.package-card h3 {
+  margin-bottom: 8px;
+  font-family: var(--font-heading);
+  font-size: 15px;
+  font-weight: 800;
+}
+
+.package-card p {
+  color: var(--muted);
+  font-size: 13px;
+  line-height: 1.8;
+}
+
+/* =========================================
+   DELIVERABLES
+========================================= */
+
+.deliverable-list {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 12px;
+  margin-top: 28px;
+}
+
+.deliverable {
+  display: flex;
+  align-items: flex-start;
+  gap: 13px;
+  padding: 18px;
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 9px;
+}
+
+.check-icon {
+  width: 23px;
+  height: 23px;
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+  border-radius: 50%;
+  background: #fce6d5;
+  color: var(--orange-dark);
+  font-weight: 800;
+  font-size: 12px;
+}
+
+.deliverable h3 {
+  margin-bottom: 4px;
+  font-family: var(--font-heading);
+  font-size: 13px;
+}
+
+.deliverable p {
+  color: var(--muted);
+  font-size: 12px;
+  line-height: 1.6;
+}
+
+/* =========================================
+   TIMELINE
+========================================= */
+
+.timeline {
+  margin-top: 28px;
+}
+
+.timeline-item {
+  display: grid;
+  grid-template-columns: 105px 1fr;
+  gap: 22px;
+  padding: 21px 0;
+  border-bottom: 1px solid var(--border);
+}
+
+.timeline-item:last-child {
+  border-bottom: 0;
+}
+
+.timeline-day {
+  color: var(--orange-dark);
+  font-family: var(--font-heading);
+  font-size: 13px;
+  font-weight: 800;
+}
+
+.timeline-content h3 {
+  margin-bottom: 5px;
+  font-family: var(--font-heading);
+  font-size: 15px;
+}
+
+.timeline-content p {
+  color: var(--muted);
+  font-size: 13px;
+  line-height: 1.8;
+}
+
+/* =========================================
+   INVESTMENT
+========================================= */
+
+.investment-card {
+  margin-top: 25px;
+  padding: 36px;
+  background: var(--navy);
+  color: white;
+  border-radius: 12px;
+}
+
+.investment-label {
+  color: #fbbf8a;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+}
+
+.investment-card h3 {
+  margin-top: 12px;
+  font-family: var(--font-heading);
+  font-size: 21px;
+}
+
+.investment-price {
+  margin: 14px 0;
+  font-family: var(--font-heading);
+  font-size: clamp(30px, 5vw, 43px);
+  font-weight: 800;
+  letter-spacing: -1.5px;
+}
+
+.investment-card p {
+  max-width: 600px;
+  color: #d7dce5;
+  font-size: 13px;
+  line-height: 1.8;
+}
+
+/* =========================================
+   NOTES
+========================================= */
+
+.notes-list {
+  margin-top: 20px;
+  padding-left: 20px;
+  color: var(--muted);
+}
+
+.notes-list li {
+  margin-bottom: 12px;
+  padding-left: 5px;
+  font-size: 13px;
+  line-height: 1.8;
+}
+
+.notes-list li::marker {
+  color: var(--orange-dark);
+}
+
+/* =========================================
+   CLOSING
+========================================= */
+
+.closing {
+  padding: 60px 0 0;
+}
+
+.closing-card {
+  padding: 42px;
+  background: var(--cream-dark);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+}
+
+.closing-card h2 {
+  max-width: 650px;
+  margin-bottom: 16px;
+  font-family: var(--font-heading);
+  font-size: clamp(27px, 4vw, 39px);
+  font-weight: 800;
+  letter-spacing: -1.5px;
+  line-height: 1.2;
+}
+
+.closing-card > p {
+  max-width: 620px;
+  color: var(--muted);
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+.signature {
+  margin-top: 30px;
+  padding-top: 23px;
+  border-top: 1px solid var(--border-dark);
+  color: var(--muted);
+  font-size: 12px;
+  line-height: 1.9;
+}
+
+.signature strong {
+  display: block;
+  color: var(--navy);
+  font-family: var(--font-heading);
+  font-size: 15px;
+}
+
+.signature a {
+  color: var(--orange-dark);
+}
+
+/* =========================================
+   FOOTER
+========================================= */
+
+.footer {
+  padding: 25px 0;
+  border-top: 1px solid var(--border);
+}
+
+.footer-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+  color: var(--muted);
+  font-size: 11px;
+}
+
+/* =========================================
+   RESPONSIVE DESIGN
+========================================= */
+
+@media (max-width: 900px) {
+  .primary-nav {
+    gap: 15px;
+  }
+
+  .primary-nav > a,
+  .nav-dropdown-toggle {
+    font-size: 11px;
+  }
+}
+
+@media (max-width: 760px) {
+  .nav-wrap {
+    min-height: 68px;
+  }
+
+  .menu-toggle {
+    display: block;
+  }
+
+  .primary-nav {
+    position: absolute;
+    top: 68px;
+    left: 0;
+    right: 0;
+    display: none;
+    align-items: stretch;
+    flex-direction: column;
+    gap: 0;
+    padding: 14px 24px 22px;
+    background: var(--cream);
+    border-bottom: 1px solid var(--border);
+  }
+
+  .primary-nav.active {
+    display: flex;
+  }
+
+  .primary-nav > a,
+  .nav-dropdown-toggle {
+    display: block;
+    width: 100%;
+    padding: 12px 0;
+    text-align: left;
+    font-size: 13px;
+  }
+
+  .primary-nav .nav-cta {
+    margin-top: 8px;
+    padding: 12px 15px;
+    text-align: center;
+  }
+
+  .nav-dropdown-menu {
+    position: static;
+    display: none;
+    margin: 0 0 8px;
+    box-shadow: none;
+  }
+
+  .nav-dropdown.open .nav-dropdown-menu {
+    display: block;
+  }
+
+  .proposal-main {
+    padding-top: 48px;
+  }
+
+  .hero h1 {
+    letter-spacing: -2px;
+  }
+
+  .package-grid,
+  .deliverable-list {
+    grid-template-columns: 1fr;
+  }
+
+  .proposal-section {
+    padding: 42px 0;
+  }
+
+  .closing-card {
+    padding: 28px;
+  }
+
+  .footer-inner {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
+
+@media (max-width: 480px) {
+  .container {
+    width: calc(100% - 36px);
+  }
+
+  .nav-wrap {
+    width: calc(100% - 36px);
+  }
+
+  .hero h1 {
+    font-size: 39px;
+  }
+
+  .hero-description {
+    font-size: 14px;
+  }
+
+  .proposal-meta {
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .timeline-item {
+    grid-template-columns: 1fr;
+    gap: 5px;
+  }
+
+  .investment-card {
+    padding: 25px;
+  }
+
+  .closing-card {
+    padding: 23px;
+  }
+}
+
+/* =========================================
+   PRINT / PDF
+========================================= */
+
+@page {
+  size: A4;
+  margin: 16mm;
+}
+
+@media print {
+  html,
+  body {
+    background: #fff !important;
+    color: #172033 !important;
+    font-size: 10pt;
+    -webkit-print-color-adjust: exact !important;
+    print-color-adjust: exact !important;
+  }
+
+  .site-header,
+  .footer,
+  .hero-actions {
+    display: none !important;
+  }
+
+  .proposal-main {
+    padding: 0 !important;
+  }
+
+  .container {
+    width: 100% !important;
+    max-width: none !important;
+  }
+
+  .hero {
+    padding-bottom: 25px;
+  }
+
+  .hero h1 {
+    font-size: 35pt;
+  }
+
+  .proposal-section {
+    padding: 28px 0;
+    break-inside: auto;
+  }
+
+  .package-card,
+  .deliverable,
+  .timeline-item,
+  .highlight,
+  .investment-card,
+  .closing-card {
+    break-inside: avoid;
+    page-break-inside: avoid;
+  }
+
+  .package-card,
+  .deliverable {
+    background: #faf7f2 !important;
+  }
+
+  .investment-card {
+    background: #172033 !important;
+    color: white !important;
+  }
+
+  .investment-card p {
+    color: #e5e7eb !important;
+  }
+
+  .closing-card {
+    background: #eee6da !important;
+  }
+
+  a {
+    color: inherit !important;
+    text-decoration: none !important;
+  }
+
+  h1,
+  h2,
+  h3 {
+    break-after: avoid;
+    page-break-after: avoid;
+  }
+
+  p,
+  li {
+    orphans: 3;
+    widows: 3;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<!-- =========================================
+     NAVIGATION
+========================================= -->
+
+<header class="site-header">
+  <div class="nav-wrap">
+
+    <a href="index.html" class="brand">
+      <span class="brand-mark">K/A</span>
+      <span class="brand-copy">
+        <strong>Kevin Arevalo</strong>
+        <span>Digital Marketing</span>
+      </span>
+    </a>
+
+    <button class="menu-toggle" id="menuToggle"
+      aria-label="Toggle navigation"
+      aria-expanded="false">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+
+    <nav class="primary-nav" id="primaryNav">
+
+      <a href="index.html#about">About</a>
+      <a href="index.html#services">What I do</a>
+      <a href="blog.html">Blogs</a>
+      <a href="projects.html">Selected work</a>
+
+      <div class="nav-dropdown" id="projectDropdown">
+        <button class="nav-dropdown-toggle" type="button">
+          Projects ▾
+        </button>
+
+        <div class="nav-dropdown-menu">
+          <a href="blackpoint-it-page.html">BlackPoint IT</a>
+          <a href="digital-dealer-page.html">Digital Dealer</a>
+          <a href="sales-funnel-design.html">Sales Funnel Design</a>
+        </div>
+      </div>
+
+      <a href="resume.html">My resume</a>
+      <a href="index.html#contact" class="nav-cta">Let's talk</a>
+
+    </nav>
+  </div>
+</header>
+
+
+<!-- =========================================
+     MAIN PROPOSAL
+========================================= -->
+
+<main class="proposal-main">
+<div class="container">
+
+  <!-- HERO -->
+  <section class="hero">
+
+    <p class="eyebrow">DESIGN PROPOSAL / 2026</p>
+
+    <h1>A Stronger Identity for Company</h1>
+
+    <p class="hero-description">
+      A logo is more than just a visual mark. It's the foundation of
+      how people recognize, remember, and connect with your brand.
+      This proposal outlines a focused logo design process to create
+      an identity that reflects your company's personality, values,
+      and direction.
+    </p>
+
+    <div class="proposal-meta">
+
+      <div class="meta-item">
+        <strong>Prepared for</strong>
+        Company
+      </div>
+
+      <div class="meta-item">
+        <strong>Prepared by</strong>
+        Kevin Arevalo
+      </div>
+
+      <div class="meta-item">
+        <strong>Service</strong>
+        Logo Design
+      </div>
+
+      <div class="meta-item">
+        <strong>Project duration</strong>
+        1 Week
+      </div>
+
+    </div>
+
+    <div class="hero-actions">
+
+      <button class="button" id="downloadPdf">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
+          stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
+          <polyline points="7 10 12 15 17 10"/>
+          <line x1="12" y1="15" x2="12" y2="3"/>
+        </svg>
+        Download Proposal PDF
+      </button>
+
+      <span class="helper-text">
+        Save a printable PDF copy of this proposal.
+      </span>
+
+    </div>
+
+  </section>
+
+
+  <!-- OVERVIEW -->
+  <section class="proposal-section">
+
+    <p class="section-label">01 / THE OPPORTUNITY</p>
+
+    <h2 class="section-title">Building a Recognizable Brand</h2>
+
+    <p class="section-description">
+      A strong logo gives your company a consistent visual identity
+      across your website, social media, marketing materials, and
+      customer touchpoints.
+    </p>
+
+    <div class="highlight">
+      The goal is to create a logo that is clear, memorable,
+      versatile, and aligned with your brand's personality.
+    </div>
+
+  </section>
+
+
+  <!-- PACKAGE -->
+  <section class="proposal-section">
+
+    <p class="section-label">02 / THE PACKAGE</p>
+
+    <h2 class="section-title">Logo Design Package</h2>
+
+    <p class="section-description">
+      A focused one-week design process, from initial discovery
+      to final logo delivery.
+    </p>
+
+    <div class="package-grid">
+
+      <article class="package-card">
+        <span class="card-number">01</span>
+        <h3>Brand Discovery & Research</h3>
+        <p>
+          A discovery process to understand your business,
+          target audience, competitors, and visual direction.
+        </p>
+      </article>
+
+      <article class="package-card">
+        <span class="card-number">02</span>
+        <h3>Initial Logo Concepts</h3>
+        <p>
+          Two initial logo concepts exploring different visual
+          directions for your brand.
+        </p>
+      </article>
+
+      <article class="package-card">
+        <span class="card-number">03</span>
+        <h3>Logo Refinement</h3>
+        <p>
+          One selected concept refined through up to two rounds
+          of revisions.
+        </p>
+      </article>
+
+      <article class="package-card">
+        <span class="card-number">04</span>
+        <h3>Logo Variations</h3>
+        <p>
+          Primary logo, secondary logo, and brand icon, including
+          full-color, black, and white versions.
+        </p>
+      </article>
+
+      <article class="package-card">
+        <span class="card-number">05</span>
+        <h3>Basic Color Direction</h3>
+        <p>
+          A simple color palette recommendation to support the
+          logo's visual direction.
+        </p>
+      </article>
+
+      <article class="package-card">
+        <span class="card-number">06</span>
+        <h3>Presentation Mockup</h3>
+        <p>
+          A final visual presentation showing how the logo can
+          appear in selected brand applications.
+        </p>
+      </article>
+
+    </div>
+
+  </section>
+
+
+  <!-- DELIVERABLES -->
+  <section class="proposal-section">
+
+    <p class="section-label">03 / FINAL FILES</p>
+
+    <h2 class="section-title">What You'll Receive</h2>
+
+    <p class="section-description">
+      Once the design is approved, you'll receive the final logo
+      files in formats suitable for digital and print use.
+    </p>
+
+    <div class="deliverable-list">
+
+      <div class="deliverable">
+        <span class="check-icon">✓</span>
+        <div>
+          <h3>Vector Files</h3>
+          <p>SVG and PDF formats for scalable use.</p>
+        </div>
+      </div>
+
+      <div class="deliverable">
+        <span class="check-icon">✓</span>
+        <div>
+          <h3>Transparent Images</h3>
+          <p>PNG files with transparent backgrounds.</p>
+        </div>
+      </div>
+
+      <div class="deliverable">
+        <span class="check-icon">✓</span>
+        <div>
+          <h3>Standard Images</h3>
+          <p>JPG files for everyday digital applications.</p>
+        </div>
+      </div>
+
+      <div class="deliverable">
+        <span class="check-icon">✓</span>
+        <div>
+          <h3>Editable Source Files</h3>
+          <p>AI or EPS files where applicable.</p>
+        </div>
+      </div>
+
+    </div>
+
+  </section>
+
+
+  <!-- TIMELINE -->
+  <section class="proposal-section">
+
+    <p class="section-label">04 / THE PROCESS</p>
+
+    <h2 class="section-title">One-Week Project Timeline</h2>
+
+    <p class="section-description">
+      A simple, structured process designed to keep the project
+      moving efficiently.
+    </p>
+
+    <div class="timeline">
+
+      <div class="timeline-item">
+        <div class="timeline-day">DAY 01</div>
+        <div class="timeline-content">
+          <h3>Discovery & Research</h3>
+          <p>
+            Gather brand information, discuss expectations,
+            and establish the creative direction.
+          </p>
+        </div>
+      </div>
+
+      <div class="timeline-item">
+        <div class="timeline-day">DAY 02</div>
+        <div class="timeline-content">
+          <h3>Concept Development</h3>
+          <p>
+            Develop two initial logo concepts based on the
+            agreed creative direction.
+          </p>
+        </div>
+      </div>
+
+      <div class="timeline-item">
+        <div class="timeline-day">DAY 03</div>
+        <div class="timeline-content">
+          <h3>Presentation & Selection</h3>
+          <p>
+            Present the concepts, gather feedback, and select
+            one direction for refinement.
+          </p>
+        </div>
+      </div>
+
+      <div class="timeline-item">
+        <div class="timeline-day">DAY 04</div>
+        <div class="timeline-content">
+          <h3>Refinement & Revisions</h3>
+          <p>
+            Refine the selected logo and apply the agreed
+            revision requests.
+          </p>
+        </div>
+      </div>
+
+      <div class="timeline-item">
+        <div class="timeline-day">DAY 05</div>
+        <div class="timeline-content">
+          <h3>Finalization & Delivery</h3>
+          <p>
+            Prepare the final logo variations, export the
+            deliverables, and hand over the files.
+          </p>
+        </div>
+      </div>
+
+    </div>
+
+  </section>
+
+
+  <!-- INVESTMENT -->
+  <section class="proposal-section">
+
+    <p class="section-label">05 / PROJECT INVESTMENT</p>
+
+    <h2 class="section-title">Investment</h2>
+
+    <div class="investment-card">
+
+      <span class="investment-label">Logo Design Package</span>
+
+      <h3>One-Time Project Fee</h3>
+
+      <div class="investment-price">$100</div>
+
+      <p>
+        Includes the logo design process, selected revisions,
+        final logo variations, and agreed deliverable files.
+      </p>
+
+      <p style="margin-top: 12px;">
+        Project duration: Approximately one week, subject to
+        timely feedback and approvals.
+      </p>
+
+    </div>
+
+  </section>
+
+
+  <!-- NOTES -->
+  <section class="proposal-section">
+
+    <p class="section-label">06 / IMPORTANT DETAILS</p>
+
+    <h2 class="section-title">Project Notes</h2>
+
+    <ul class="notes-list">
+      <li>
+        The timeline assumes feedback and approvals are provided
+        within 24 hours at each review stage.
+      </li>
+
+      <li>
+        This package covers logo design and basic color direction.
+        It does not include a complete brand identity system.
+      </li>
+
+      <li>
+        Additional concepts, revisions beyond the included rounds,
+        or requests outside the agreed scope may require an
+        additional fee.
+      </li>
+
+      <li>
+        Work will begin once the proposal is approved and the
+        required brand information has been provided.
+      </li>
+    </ul>
+
+  </section>
+
+
+  <!-- CLOSING -->
+  <section class="closing">
+
+    <div class="closing-card">
+
+      <p class="section-label">LET'S GET STARTED</p>
+
+      <h2>Let's build a visual identity that represents your brand.</h2>
+
+      <p>
+        I'd be glad to help bring your company's visual identity
+        to life through a thoughtful and well-structured design process.
+      </p>
+
+      <div class="hero-actions">
+        <a href="mailto:kevinarevalofreelanceph@gmail.com"
+          class="button button-dark">
+          Let's work together
+        </a>
+      </div>
+
+      <div class="signature">
+        <strong>Kevin Arevalo</strong>
+        Graphic Design & Digital Marketing Services<br>
+        <a href="mailto:kevinarevalofreelanceph@gmail.com">
+          kevinarevalofreelanceph@gmail.com
+        </a>
+        <br>
+        <a href="https://kevinarevaloph.github.io/" target="_blank" rel="noopener noreferrer">
+          kevinarevaloph.github.io
+        </a>
+      </div>
+
+    </div>
+
+  </section>
+
+</div>
+</main>
+
+
+<!-- =========================================
+     FOOTER
+========================================= -->
+
+<footer class="footer">
+  <div class="container footer-inner">
+    <p>© <span id="currentYear"></span> Kevin Arevalo. All rights reserved.</p>
+    <p>Digital Marketing & Creative Support</p>
+  </div>
+</footer>
+
+
+<!-- =========================================
+     JAVASCRIPT
+========================================= -->
+
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+
+  // Current year
+  document.getElementById("currentYear").textContent =
+    new Date().getFullYear();
+
+  // Mobile navigation
+  const menuToggle = document.getElementById("menuToggle");
+  const primaryNav = document.getElementById("primaryNav");
+
+  menuToggle.addEventListener("click", function () {
+    const isOpen = primaryNav.classList.toggle("active");
+    menuToggle.setAttribute("aria-expanded", String(isOpen));
+  });
+
+  // Projects dropdown
+  const projectDropdown = document.getElementById("projectDropdown");
+  const dropdownToggle = projectDropdown.querySelector(".nav-dropdown-toggle");
+
+  dropdownToggle.addEventListener("click", function (event) {
+    event.stopPropagation();
+    projectDropdown.classList.toggle("open");
+  });
+
+  // Close dropdown when clicking elsewhere
+  document.addEventListener("click", function (event) {
+    if (!projectDropdown.contains(event.target)) {
+      projectDropdown.classList.remove("open");
+    }
+  });
+
+  // Close mobile navigation when a link is clicked
+  primaryNav.querySelectorAll("a").forEach(function (link) {
+    link.addEventListener("click", function () {
+      primaryNav.classList.remove("active");
+      menuToggle.setAttribute("aria-expanded", "false");
+    });
+  });
+
+  // PDF / Print button
+  const downloadPdf = document.getElementById("downloadPdf");
+
+  downloadPdf.addEventListener("click", function () {
+    window.print();
+  });
+
+});
+</script>
+
+</body>
+</html>
+
+
